@@ -59,8 +59,7 @@ export function CourseDetailHero({ bundle, heroImage }: CourseDetailHeroProps) {
               src={resolvedHeroImage}
               alt={`${program.name} — ${university.name}`}
               fill
-              priority
-              unoptimized
+              preload
               sizes="(min-width: 1024px) 720px, 100vw"
               className="cdh-photo-img"
             />

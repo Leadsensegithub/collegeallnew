@@ -105,10 +105,9 @@ export function MobileNavigation({
           <div className="relative isolate shrink-0 overflow-hidden bg-linear-to-b from-surface-sky via-brand-50 to-surface pt-[env(safe-area-inset-top)]">
             <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
               <Image
-                src="/images/home/hero-campus-bg.jpg"
+                src="/images/home/hero-campus-bg.webp"
                 alt=""
                 fill
-                unoptimized
                 sizes="100vw"
                 className="object-cover object-[86%_45%] opacity-55"
               />

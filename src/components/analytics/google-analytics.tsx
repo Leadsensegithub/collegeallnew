@@ -74,7 +74,7 @@ if (!window.__gaInitialized) {
       <Script
         id="ga4-gtag"
         src={`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(gaId)}`}
-        strategy="afterInteractive"
+        strategy="lazyOnload"
       />
       <Suspense fallback={null}>
         <AnalyticsPageView />

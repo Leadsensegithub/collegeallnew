@@ -310,10 +310,9 @@ export function AboutUsPage() {
             <MotionReveal className="ab-story-photo-wrap">
               <div className="ab-story-photo">
                 <Image
-                  src="/images/about/our-story.jpg"
+                  src="/images/about/our-story.webp"
                   alt="Academic counsellor guiding university students with course options and admission plans"
                   fill
-                  unoptimized
                   sizes="(max-width: 768px) 100vw, 520px"
                   className="object-cover object-center"
                 />

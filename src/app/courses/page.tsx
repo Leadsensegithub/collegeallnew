@@ -15,7 +15,7 @@ export async function generateMetadata({ searchParams }: PageProps<"/courses">):
     description:
       "Browse verified UG, PG, and 100% online courses across partner universities. Compare tuition fees, eligibility, and study modes on CollegeAll.",
     path: "/courses/",
-    image: "/images/heroes/hero-courses.jpg",
+    image: "/images/heroes/hero-courses.webp",
     imageAlt: "Students exploring courses on CollegeAll",
     ...(isFiltered ? { noindex: true, follow: true } : {}),
   });

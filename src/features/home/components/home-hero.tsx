@@ -95,12 +95,12 @@ function DefaultHeroSlide({ isActive }: { isActive: boolean }) {
         className="pointer-events-none relative hidden xl:absolute xl:inset-0 xl:-z-2 xl:block"
       >
         <Image
-          src="/images/home/banner-n.png"
+          src="/images/home/banner-n.webp"
           alt=""
           fill
-          unoptimized
-          priority
-          sizes="100vw"
+          loading="lazy"
+          fetchPriority="high"
+          sizes="(min-width: 1280px) 100vw, 1px"
           className="object-cover object-right-bottom"
         />
       </div>
@@ -180,17 +180,17 @@ function DefaultHeroSlide({ isActive }: { isActive: boolean }) {
               src="/images/home/Ls-group-t.webp"
               alt="CollegeAll admissions counsellors and student guidance team"
               fallbackLabel="CollegeAll team group image unavailable"
-              width={4119}
-              height={1475}
-              priority
-              unoptimized
-              sizes="(max-width: 1023px) 100vw, 55vw"
+              width={1280}
+              height={458}
+              loading="lazy"
+              fetchPriority="high"
+              sizes="(max-width: 1023px) 100vw, (max-width: 1279px) 55vw, 1px"
               className="h-auto w-full object-contain object-bottom drop-shadow-[0_10px_22px_rgba(8,36,92,0.16)]"
             />
           </div>
         </div>
 
-        {/* Desktop spacer column matching banner-n.png composition (xl+) */}
+        {/* Desktop spacer column matching banner-n.webp composition (xl+) */}
         <div className="hidden xl:block xl:pb-12" />
       </div>
 
@@ -246,10 +246,10 @@ function VideoHeroSlide({
             playsInline
             autoPlay={isActive && !reducedMotion}
             loop
-            preload={isActive ? "auto" : "metadata"}
+            preload={isActive ? "metadata" : "none"}
             width={resolvedDimensions?.width}
             height={resolvedDimensions?.height}
-            poster={`${slide.video}#t=0.1`}
+            poster={slide.poster ?? `${slide.video}#t=0.1`}
             aria-hidden="true"
             onLoadedMetadata={(event) => onLoadedMetadata(event.currentTarget)}
             onPlaying={(event) => onPlaying(event.currentTarget)}

@@ -89,12 +89,12 @@ export function CoursesMobile({
       <section aria-labelledby="m-crs-hero-title" className="m-crs-hero">
         <div className="m-crs-hero-bg relative" aria-hidden="true">
           <Image
-            src="/images/heroes/hero-courses.jpg"
+            src="/images/heroes/hero-courses.webp"
             alt=""
             fill
-            unoptimized
-            priority
-            sizes="100vw"
+            loading="lazy"
+            fetchPriority="high"
+            sizes="(max-width: 1023px) 100vw, 1px"
             className="object-cover object-center"
           />
         </div>

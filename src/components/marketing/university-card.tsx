@@ -64,7 +64,7 @@ export function UniversityCard({
             alt={logo.alt}
             width={logo.width}
             height={logo.height}
-            unoptimized
+            sizes="160px"
             className="h-auto max-h-16 w-auto max-w-full object-contain"
           />
         ) : (

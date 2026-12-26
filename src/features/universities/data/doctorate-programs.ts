@@ -198,21 +198,21 @@ export const DOCTORATE_PROGRAMS: DoctorateProgram[] = [
         title: "For Unstoppable Leaders",
         description:
           "Experienced leaders seeking advanced expertise and greater business impact.",
-        image: "/images/courses/audience-leaders.jpg",
+        image: "/images/courses/audience-leaders.webp",
         alt: "Senior business leader working with executives in a boardroom meeting",
       },
       {
         title: "For Managerial Mentors",
         description:
           "Experienced professionals interested in sharing their knowledge and guiding future leaders.",
-        image: "/images/courses/audience-mentors.jpg",
+        image: "/images/courses/audience-mentors.webp",
         alt: "Experienced mentor guiding a professional team around laptops",
       },
       {
         title: "For Independent Veterans",
         description:
           "Experienced professionals exploring consulting, entrepreneurship and advisory careers.",
-        image: "/images/courses/audience-veterans.jpg",
+        image: "/images/courses/audience-veterans.webp",
         alt: "Mature independent business consultant in a corporate office",
       },
     ],

@@ -97,6 +97,8 @@ export function AdmissionJourneyDesktop() {
   const [revealed, setRevealed] = useState(false);
   const [started, setStarted] = useState(false);
   const [inView, setInView] = useState(false);
+  const [nearViewport, setNearViewport] = useState(false);
+  const [isDesktopViewport, setIsDesktopViewport] = useState(false);
   const [tabVisible, setTabVisible] = useState(true);
   const [reducedMotion, setReducedMotion] = useState(false);
   const [scale, setScale] = useState(1);
@@ -154,9 +156,11 @@ export function AdmissionJourneyDesktop() {
         : null;
 
     if (mqReduced?.matches) {
-      setReducedMotion(true);
-      setRevealed(true);
-      setStarted(true);
+      queueMicrotask(() => {
+        setReducedMotion(true);
+        setRevealed(true);
+        setStarted(true);
+      });
     }
 
     const handleReducedChange = (event: MediaQueryListEvent) => {
@@ -177,8 +181,33 @@ export function AdmissionJourneyDesktop() {
     let revealTimer: ReturnType<typeof setTimeout> | null = null;
     let revealObserver: IntersectionObserver | null = null;
     let playObserver: IntersectionObserver | null = null;
+    let nearObserver: IntersectionObserver | null = null;
+
+    const mqDesktop =
+      typeof window.matchMedia === "function" ? window.matchMedia("(min-width: 1024px)") : null;
+    queueMicrotask(() => {
+      setIsDesktopViewport(mqDesktop ? mqDesktop.matches : true);
+    });
+    const handleDesktopChange = (event: MediaQueryListEvent) => {
+      setIsDesktopViewport(event.matches);
+    };
+    mqDesktop?.addEventListener("change", handleDesktopChange);
 
     if (typeof IntersectionObserver !== "undefined") {
+      nearObserver = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              setNearViewport(true);
+              nearObserver?.disconnect();
+              break;
+            }
+          }
+        },
+        { rootMargin: "350px 0px" },
+      );
+      nearObserver.observe(wrapperEl);
+
       if (!mqReduced?.matches) {
         revealObserver = new IntersectionObserver(
           (entries) => {
@@ -208,15 +237,20 @@ export function AdmissionJourneyDesktop() {
       );
       playObserver.observe(wrapperEl);
     } else {
-      setRevealed(true);
-      setStarted(true);
-      setInView(true);
+      queueMicrotask(() => {
+        setRevealed(true);
+        setStarted(true);
+        setInView(true);
+        setNearViewport(true);
+      });
     }
 
     return () => {
       if (revealTimer !== null) clearTimeout(revealTimer);
+      nearObserver?.disconnect();
       revealObserver?.disconnect();
       playObserver?.disconnect();
+      mqDesktop?.removeEventListener("change", handleDesktopChange);
       mqReduced?.removeEventListener("change", handleReducedChange);
       document.removeEventListener("visibilitychange", handleVisibilityChange);
     };
@@ -319,7 +353,16 @@ export function AdmissionJourneyDesktop() {
         }
       }
     };
-  }, [reducedMotion, restartNonce, safeIndex, shouldPlay, totalStages, usingVideoPlayback]);
+  }, [
+    isDesktopViewport,
+    nearViewport,
+    reducedMotion,
+    restartNonce,
+    safeIndex,
+    shouldPlay,
+    totalStages,
+    usingVideoPlayback,
+  ]);
 
   const jumpToStep = (targetIndex: number) => {
     const nextIndex = Math.min(Math.max(targetIndex, 0), totalStages - 1);
@@ -515,14 +558,15 @@ export function AdmissionJourneyDesktop() {
                     {isActive ? (
                       <>
                         <div className="aj-f-media-frame">
-                          {media?.kind === "video" && !isVideoErrored ? (
+                          {isDesktopViewport && nearViewport && media?.kind === "video" && !isVideoErrored ? (
                             <video
                               ref={videoRef}
                               autoPlay
                               loop
                               muted
                               playsInline
-                              preload="metadata"
+                              preload="none"
+                              poster={media.poster}
                               aria-hidden="true"
                               className="aj-f-video"
                               onError={() => setVideoErrorStep(stage.number)}
@@ -533,8 +577,8 @@ export function AdmissionJourneyDesktop() {
                                 onError={() => setVideoErrorStep(stage.number)}
                               />
                             </video>
-                          ) : media?.kind === "gif" ? (
-                            /* Native <img> preserves animated GIF playback inside active card frame */
+                          ) : isDesktopViewport && nearViewport && media?.kind === "gif" ? (
+                            /* Native <img> preserves animated WebP playback inside active card frame */
                             /* eslint-disable-next-line @next/next/no-img-element */
                             <img
                               key={`${stage.number}-${restartNonce}`}
@@ -542,7 +586,7 @@ export function AdmissionJourneyDesktop() {
                               alt={media.alt}
                               width={media.width}
                               height={media.height}
-                              loading="eager"
+                              loading="lazy"
                               decoding="async"
                               className="aj-f-gif"
                             />

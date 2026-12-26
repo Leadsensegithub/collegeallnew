@@ -105,9 +105,9 @@ export function UniversityProfileView({ bundle }: UniversityProfileViewProps) {
                       src={resolvedCampusImage}
                       alt={`${university.name} campus`}
                       fill
-                      unoptimized
-                      priority
-                      sizes="(min-width: 1024px) 50vw, 100vw"
+                      loading="lazy"
+                      fetchPriority="high"
+                      sizes="(min-width: 1024px) 50vw, 1px"
                       className="object-cover object-[center_35%]"
                     />
                   </div>
@@ -248,7 +248,6 @@ export function UniversityProfileView({ bundle }: UniversityProfileViewProps) {
                       src={resolvedCampusImage}
                       alt={`${university.name} campus`}
                       fill
-                      unoptimized
                       sizes="(max-width: 1023px) 100vw, 1px"
                       className="object-cover object-center"
                     />

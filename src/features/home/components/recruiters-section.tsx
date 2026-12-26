@@ -282,11 +282,11 @@ export function RecruitersSection({
                   <div className="hp-rec-panel-gold" />
                   <div className={cn("hp-rec-panel", `is-${variant}`)}>
                     <Image
-                      src="/images/heroes/hero-campus.jpg"
+                      src="/images/heroes/hero-campus.webp"
                       alt=""
                       width={210}
                       height={150}
-                      unoptimized
+                      sizes="210px"
                       className="hp-rec-panel-photo"
                     />
 

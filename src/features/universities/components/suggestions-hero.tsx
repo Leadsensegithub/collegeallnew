@@ -94,7 +94,6 @@ export function SuggestionsHero() {
                     src={campus.src}
                     alt={campus.alt}
                     fill
-                    unoptimized
                     sizes="(min-width: 1024px) 20vw, 45vw"
                     className="object-cover object-center transition-transform duration-300 group-hover:scale-105"
                   />

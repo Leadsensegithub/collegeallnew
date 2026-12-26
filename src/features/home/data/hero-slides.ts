@@ -4,6 +4,7 @@ export type HeroSlide =
       readonly id: string;
       readonly kind: "video";
       readonly video: string;
+      readonly poster?: string | undefined;
       readonly eyebrow: string;
       readonly titleLead: string;
       readonly titleAccent: string;
@@ -22,6 +23,7 @@ export const HERO_SLIDES: readonly HeroSlide[] = [
     id: "featured-universities",
     kind: "video",
     video: "/videos/hero/hero-universities.mp4",
+    poster: "/videos/hero/hero-universities-poster.webp",
     eyebrow: "FEATURED UNIVERSITIES",
     titleLead: "Compare top universities for your",
     titleAccent: "online degree",

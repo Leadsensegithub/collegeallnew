@@ -1,13 +1,13 @@
 import { notoSansTamil } from "@/app/fonts";
 import { cn } from "@/utils/cn";
 
-import { CounsellorAvatar, CounsellorCtaButton } from "./counsellor-cta-strip-client";
+import { CounsellorCtaButton } from "./counsellor-cta-strip-client";
 import "./counsellor-cta-strip.css";
 
-const COUNSELLORS: readonly { src: string }[] = [
-  { src: "/images/counsellors/counsellor-1.jpg" },
-  { src: "/images/counsellors/counsellor-2.jpg" },
-  { src: "/images/counsellors/counsellor-3.jpg" },
+const COUNSELLORS: readonly { id: string }[] = [
+  { id: "counsellor-1" },
+  { id: "counsellor-2" },
+  { id: "counsellor-3" },
 ] as const;
 
 const CTA_COPY = {
@@ -31,9 +31,15 @@ export function CounsellorCtaStrip() {
         <div className="ccs-strip">
           <div className="ccs-avatars" aria-hidden="true">
             {COUNSELLORS.map((counsellor, index) => (
-              <div key={counsellor.src} className="ccs-avatar-slot">
+              <div key={counsellor.id} className="ccs-avatar-slot">
                 <div className="ccs-avatar-circle">
-                  <CounsellorAvatar src={counsellor.src} />
+                  {/* Uses inline avatar glyph directly until counsellor headshots are added to public/images/counsellors/ */}
+                  <span className="ccs-avatar-fallback" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width={26} height={26} fill="currentColor">
+                      <circle cx="12" cy="8.5" r="4" />
+                      <path d="M4.5 20.5a7.5 7.5 0 0 1 15 0z" />
+                    </svg>
+                  </span>
                 </div>
                 {index === COUNSELLORS.length - 1 ? <span className="ccs-online-dot" /> : null}
               </div>

@@ -13,6 +13,7 @@ import {
 export interface AdmissionStageMedia {
   readonly kind: "video" | "gif";
   readonly src: string;
+  readonly poster?: string | undefined;
   readonly alt: string;
   readonly width: number;
   readonly height: number;
@@ -59,6 +60,7 @@ export const ADMISSION_JOURNEY_STAGES: readonly AdmissionJourneyStage[] = [
     media: {
       kind: "video",
       src: "/images/admission/step-1-query.mp4",
+      poster: "/images/admission/step-1-query-poster.webp",
       alt: "A person types a query, taps Submit and sees it sent",
       width: 576,
       height: 384,
@@ -79,7 +81,7 @@ export const ADMISSION_JOURNEY_STAGES: readonly AdmissionJourneyStage[] = [
     icon: Users,
     media: {
       kind: "gif",
-      src: "/images/admission/step-2-query.gif",
+      src: "/images/admission/step-2-query.webp",
       alt: "Animated personalized university counselling guidance",
       width: 576,
       height: 384,
@@ -100,7 +102,7 @@ export const ADMISSION_JOURNEY_STAGES: readonly AdmissionJourneyStage[] = [
     icon: ClipboardCheck,
     media: {
       kind: "gif",
-      src: "/images/admission/step-3-query.gif",
+      src: "/images/admission/step-3-query.webp",
       alt: "Animated university application form completion",
       width: 576,
       height: 384,
@@ -121,7 +123,7 @@ export const ADMISSION_JOURNEY_STAGES: readonly AdmissionJourneyStage[] = [
     icon: BadgePercent,
     media: {
       kind: "gif",
-      src: "/images/admission/step-4-query.gif",
+      src: "/images/admission/step-4-query.webp",
       alt: "Animated scholarship eligibility verification",
       width: 576,
       height: 384,
@@ -143,7 +145,7 @@ export const ADMISSION_JOURNEY_STAGES: readonly AdmissionJourneyStage[] = [
     iconStrokeWidth: 1.8,
     media: {
       kind: "gif",
-      src: "/images/admission/step-5-query.gif",
+      src: "/images/admission/step-5-query.webp",
       alt: "Animated education loan application assistance",
       width: 576,
       height: 384,
@@ -164,7 +166,7 @@ export const ADMISSION_JOURNEY_STAGES: readonly AdmissionJourneyStage[] = [
     icon: FileCheck,
     media: {
       kind: "gif",
-      src: "/images/admission/step-6-query.gif",
+      src: "/images/admission/step-6-query.webp",
       alt: "Animated document submission and enrolment confirmation",
       width: 576,
       height: 384,

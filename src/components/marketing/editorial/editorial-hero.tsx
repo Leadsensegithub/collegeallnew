@@ -169,8 +169,7 @@ export function EditorialHero({
                 src={image.src}
                 alt={image.alt}
                 fill
-                unoptimized
-                priority
+                preload
                 sizes="(max-width: 1023px) 100vw, 45vw"
                 className={cn("object-cover", image.objectPositionClass ?? "object-center")}
               />

@@ -441,7 +441,7 @@ export function PopularCoursesSection({ courses }: PopularCoursesSectionProps) {
                                         alt={uni.name}
                                         width={64}
                                         height={64}
-                                        unoptimized
+                                        sizes="64px"
                                         className="tc-uni-logo-img"
                                       />
                                     ) : (

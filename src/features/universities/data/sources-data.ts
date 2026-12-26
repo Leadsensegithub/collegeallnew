@@ -71,7 +71,7 @@ export function formatImmersionFeeDisplay(
 const DOCTORATE_PROFILE_SUPPLEMENTS: Partial<Record<string, Partial<UniversityProfile>>> = {
   "golden-gate-university": {
     heroBadgeText: "WASC Accredited US University",
-    heroImage: "/images/universities/ggu-hero.jpg",
+    heroImage: "/images/universities/ggu-hero.webp",
     heroSummary:
       "A 27-month online Doctor of Business Administration (DBA) with immersion, from a WASC accredited US university.",
     recognitionFullName: "Senior College and University Commission",
@@ -85,7 +85,7 @@ const DOCTORATE_PROFILE_SUPPLEMENTS: Partial<Record<string, Partial<UniversityPr
       {
         name: "Prof. Geoffrey Ngene",
         role: "Associate Professor, Finance",
-        photo: "/images/faculty/ggu/geoffrey-ngene.jpg",
+        photo: "/images/faculty/ggu/geoffrey-ngene.webp",
         organization: "Golden Gate University",
         companyLogo: "/images/faculty/logos/ggu.jpg",
         background:
@@ -146,7 +146,7 @@ const DOCTORATE_PROFILE_SUPPLEMENTS: Partial<Record<string, Partial<UniversityPr
       {
         name: "Dr. Mick Mcgee",
         role: "Director, DBA Program",
-        photo: "/images/faculty/ggu/mick-mcgee.jpg",
+        photo: "/images/faculty/ggu/mick-mcgee.webp",
         organization: "Golden Gate University",
         companyLogo: "/images/faculty/logos/ggu.jpg",
         background:
@@ -267,7 +267,7 @@ export const UNIVERSITY_PROFILES: readonly UniversityProfile[] = [
     director: {
       name: "Rev. Dr. C. Joe Arun, SJ",
       title: "Director, LIBA",
-      photoUrl: "/images/universities/Dr.C.Joe-Arun.jpg",
+      photoUrl: "/images/universities/Dr.C.Joe-Arun.webp",
       message: [
         "LIBA is a Jesuit business school guided by Ignatian values. We prepare leaders who excel in the fields they choose, and we keep our teaching relevant, innovative and dynamic.",
         "Every learning experience should shape character as well as skills. Students learn to discern, collaborate and network, and to do it with integrity and ethics.",

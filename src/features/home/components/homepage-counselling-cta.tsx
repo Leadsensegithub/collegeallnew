@@ -74,10 +74,9 @@ export function HomepageCounsellingCta() {
               {/* Right Student Campus Visual */}
               <div className="relative h-52 w-full overflow-hidden sm:h-64 lg:h-full lg:min-h-[11.5rem]">
                 <Image
-                  src="/images/heroes/hero-courses.jpg"
+                  src="/images/heroes/hero-courses.webp"
                   alt="Smiling university students collaborating with laptops on campus"
                   fill
-                  unoptimized
                   sizes="(max-width: 1023px) 100vw, 38vw"
                   className="object-cover object-[74%_26%]"
                 />

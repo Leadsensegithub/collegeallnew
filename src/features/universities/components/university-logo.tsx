@@ -96,8 +96,8 @@ export function UniversityLogo({
           alt={resolvedAlt}
           width={200}
           height={200}
-          unoptimized
-          priority={priority}
+          sizes="96px"
+          preload={priority}
           onError={() => setFailedSrc(src ?? null)}
           className={cn("h-auto max-h-full w-auto max-w-full object-contain", imageClassName)}
         />
@@ -117,8 +117,8 @@ export function UniversityLogo({
         alt={resolvedAlt}
         width={200}
         height={200}
-        unoptimized
-        priority={priority}
+        sizes="128px"
+        preload={priority}
         onError={() => setFailedSrc(src ?? null)}
         className={cn("h-auto max-h-8 w-auto max-w-28 object-contain", imageClassName)}
       />

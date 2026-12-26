@@ -81,7 +81,6 @@ export function HomePage() {
                 src="/images/home/admission-banner.webp"
                 alt=""
                 fill
-                unoptimized
                 sizes="(max-width: 1023px) 100vw, 65vw"
                 className="object-cover object-center"
               />
@@ -129,7 +128,6 @@ export function HomePage() {
                 src="/images/home/admission-banner.webp"
                 alt=""
                 fill
-                unoptimized
                 sizes="45vw"
                 className="object-cover object-bottom"
               />

@@ -183,9 +183,9 @@ export function UniversityProfileMobile({ bundle, videoSlot }: UniversityProfile
               src={resolvedCampusImage}
               alt=""
               fill
-              unoptimized
-              priority
-              sizes="100vw"
+              loading="lazy"
+              fetchPriority="high"
+              sizes="(max-width: 1023px) 100vw, 1px"
               className="object-cover object-center"
             />
           </div>

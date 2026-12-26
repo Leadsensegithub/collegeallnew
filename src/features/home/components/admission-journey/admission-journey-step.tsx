@@ -1,7 +1,7 @@
 "use client";
 
 import { Check } from "lucide-react";
-import { type RefObject, useEffect, useRef } from "react";
+import { type RefObject, useEffect, useRef, useState } from "react";
 
 import { ADMISSION_JOURNEY_ENDPOINTS, type AdmissionStageMedia } from "./admission-journey-data";
 
@@ -11,12 +11,69 @@ interface EndpointBadgeProps {
 }
 
 /**
+ * Tracks whether the element is on the mobile layout (<1024px) and has
+ * approached the viewport so desktop never downloads mobile media and
+ * off-screen animations defer until scrolled near.
+ */
+function useMobileNearViewport(ref: RefObject<HTMLElement | null>): boolean {
+  const [shouldLoad, setShouldLoad] = useState(false);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof window === "undefined") return;
+
+    const mqMobile =
+      typeof window.matchMedia === "function" ? window.matchMedia("(max-width: 1023px)") : null;
+    if (mqMobile && !mqMobile.matches) {
+      return;
+    }
+
+    if (typeof IntersectionObserver === "undefined") {
+      const id = window.setTimeout(() => setShouldLoad(true), 0);
+      return () => window.clearTimeout(id);
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            setShouldLoad(true);
+            observer.disconnect();
+            break;
+          }
+        }
+      },
+      { rootMargin: "250px 0px" },
+    );
+
+    observer.observe(el);
+
+    const handleChange = () => {
+      if (mqMobile?.matches) {
+        observer.observe(el);
+      }
+    };
+    mqMobile?.addEventListener("change", handleChange);
+
+    return () => {
+      observer.disconnect();
+      mqMobile?.removeEventListener("change", handleChange);
+    };
+  }, [ref]);
+
+  return shouldLoad;
+}
+
+/**
  * Visibility-triggered muted looping MP4 video with reduced-motion guard.
  */
 function AdmissionStepVideo({ media }: { media: AdmissionStageMedia }) {
+  const containerRef = useRef<HTMLDivElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
+  const shouldLoad = useMobileNearViewport(containerRef);
 
   useEffect(() => {
+    if (!shouldLoad) return;
     const video = videoRef.current;
     if (!video) return;
 
@@ -104,34 +161,50 @@ function AdmissionStepVideo({ media }: { media: AdmissionStageMedia }) {
       mqReduced?.removeEventListener("change", handleReducedMotionChange);
       pauseSafely();
     };
-  }, []);
+  }, [shouldLoad]);
 
   return (
-    <div className="step-media">
-      <video ref={videoRef} autoPlay muted loop playsInline preload="metadata" aria-hidden="true">
-        <source src={`${media.src}#t=0.1`} type="video/mp4" />
-      </video>
+    <div ref={containerRef} className="step-media">
+      {shouldLoad ? (
+        <video
+          ref={videoRef}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="none"
+          poster={media.poster}
+          aria-hidden="true"
+        >
+          <source src={media.src} type="video/mp4" />
+        </video>
+      ) : null}
     </div>
   );
 }
 
 /**
- * Renders an admission journey step animation (looping MP4 for step 1 or native animated GIF for steps 2–6).
+ * Renders an admission journey step animation (looping MP4 for step 1 or animated WebP for steps 2–6).
  */
 export function AdmissionStepMedia({ media }: { media: AdmissionStageMedia }) {
+  const containerRef = useRef<HTMLDivElement | null>(null);
+  const shouldLoad = useMobileNearViewport(containerRef);
+
   if (media.kind === "gif") {
     return (
-      <div className="step-media">
-        {/* Native <img> preserves animated GIF frames without next/image static conversion */}
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={media.src}
-          alt={media.alt}
-          width={media.width}
-          height={media.height}
-          loading="lazy"
-          decoding="async"
-        />
+      <div ref={containerRef} className="step-media">
+        {shouldLoad ? (
+          /* Native <img> preserves animated WebP frames without static optimization */
+          /* eslint-disable-next-line @next/next/no-img-element */
+          <img
+            src={media.src}
+            alt={media.alt}
+            width={media.width}
+            height={media.height}
+            loading="lazy"
+            decoding="async"
+          />
+        ) : null}
       </div>
     );
   }

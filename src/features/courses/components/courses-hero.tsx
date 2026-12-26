@@ -32,12 +32,12 @@ export function CoursesHero({
         className="pointer-events-none relative hidden lg:absolute lg:inset-0 lg:block"
       >
         <Image
-          src="/images/heroes/hero-courses.jpg"
+          src="/images/heroes/hero-courses.webp"
           alt=""
           fill
-          unoptimized
-          priority
-          sizes="100vw"
+          loading="lazy"
+          fetchPriority="high"
+          sizes="(min-width: 1024px) 100vw, 1px"
           className="object-cover object-right"
         />
         <div className="absolute inset-y-0 left-0 w-[68%] bg-linear-to-r from-surface-page via-surface/94 to-transparent xl:w-[64%] xl:via-surface/90" />
@@ -111,10 +111,9 @@ export function CoursesHero({
         {/* Mobile / Tablet Visual Preview (cropped cleanly to student subjects without left fade void) */}
         <div className="relative mt-5 aspect-16/10 w-full overflow-hidden rounded-2xl border border-border bg-surface-sky shadow-card sm:aspect-16/7 lg:hidden">
           <Image
-            src="/images/heroes/hero-courses.jpg"
+            src="/images/heroes/hero-courses.webp"
             alt="College students studying together on campus"
             fill
-            unoptimized
             sizes="100vw"
             className="origin-[94%_56%] scale-[1.52] object-cover object-right sm:origin-[94%_56%] sm:scale-[1.48]"
           />
