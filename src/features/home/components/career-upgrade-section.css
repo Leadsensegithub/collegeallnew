@@ -1,0 +1,352 @@
+/* Career Upgrade Banner Section (Brand-Blue Banner with Floating 3D Scene) */
+
+.cu-section {
+  background-color: #ffffff;
+  padding: 32px 16px;
+}
+
+.cu-container {
+  max-width: 1280px;
+  margin-inline: auto;
+}
+
+.cu-card {
+  position: relative;
+  border-radius: 24px;
+  padding: 26px 18px 18px;
+  border: 0;
+  background:
+    radial-gradient(480px 300px at 92% 10%, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0) 70%),
+    radial-gradient(320px 220px at 0 100%, rgba(255, 194, 42, 0.28), rgba(255, 194, 42, 0) 70%),
+    linear-gradient(120deg, #0b57d0, #0a2a7a);
+  box-shadow: 0 22px 50px rgba(10, 42, 122, 0.32);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.cu-copy {
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+}
+
+.cu-heading {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.9px;
+  color: #ffffff;
+  text-wrap: balance;
+}
+
+.cu-heading-highlight {
+  color: #ffd45a;
+}
+
+.cu-sub {
+  margin: 12px 0 0;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #d4e0ff;
+}
+
+.cu-cta-btn {
+  margin-top: 16px;
+  width: 100%;
+  height: 48px;
+  padding: 0 26px;
+  border-radius: 13px;
+  background-color: #ffc22a;
+  color: #0a1230;
+  font-size: 14.5px;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  box-shadow: 0 12px 22px rgba(255, 194, 42, 0.35);
+  transition:
+    transform 150ms ease,
+    background-color 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.cu-cta-btn:hover {
+  transform: translateY(-2px);
+  background-color: #ffd45a;
+  box-shadow: 0 16px 26px rgba(255, 194, 42, 0.42);
+}
+
+.cu-cta-btn:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+/* ----------------------------------------------------------- Floating Scene */
+.cu-scene-wrap {
+  width: 280px;
+  height: 170px;
+  margin: 14px auto 0;
+  flex-shrink: 0;
+}
+
+.cu-scene {
+  position: relative;
+  width: 560px;
+  height: 340px;
+  transform: scale(0.5);
+  transform-origin: 0 0;
+}
+
+.cu-scene-circle {
+  position: absolute;
+  left: 150px;
+  top: 40px;
+  width: 260px;
+  height: 260px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.cu-scene-path {
+  position: absolute;
+  inset: 0;
+  width: 560px;
+  height: 340px;
+  pointer-events: none;
+}
+
+.cu-scene-icon {
+  position: absolute;
+  display: block;
+  filter: drop-shadow(0 8px 10px rgba(10, 40, 120, 0.14));
+  animation: cuFloatSlow 6s ease-in-out infinite;
+}
+
+.cu-icon-job {
+  left: 10px;
+  top: 130px;
+  width: 150px;
+  height: 150px;
+  animation-delay: 0s;
+}
+
+.cu-icon-degree {
+  left: 185px;
+  top: 30px;
+  width: 200px;
+  height: 200px;
+  animation-delay: -2s;
+}
+
+.cu-icon-growth {
+  left: 390px;
+  top: 96px;
+  width: 150px;
+  height: 150px;
+  animation-delay: -4s;
+}
+
+.cu-pill {
+  position: absolute;
+  background-color: #ffffff;
+  color: #0b1b4d;
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+.cu-pill-job {
+  left: 52px;
+  top: 278px;
+}
+
+.cu-pill-degree {
+  left: 236px;
+  top: 206px;
+}
+
+.cu-pill-growth {
+  left: 426px;
+  top: 244px;
+}
+
+@keyframes cuFloatSlow {
+  0%,
+  100% {
+    transform: translateY(4px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+/* ------------------------------------------- Mobile >= 380px & Tablet */
+@media (min-width: 380px) {
+  .cu-scene-wrap {
+    width: 319px;
+    height: 194px;
+  }
+
+  .cu-scene {
+    transform: scale(0.57);
+  }
+}
+
+@media (min-width: 600px) {
+  .cu-scene-wrap {
+    width: 448px;
+    height: 272px;
+  }
+
+  .cu-scene {
+    transform: scale(0.8);
+  }
+}
+
+/* ------------------------------------------------- Desktop (>= 1024px) */
+@media (min-width: 1024px) {
+  .cu-section {
+    padding: 36px 32px;
+  }
+
+  .cu-card {
+    min-height: 250px;
+    border-radius: 28px;
+    padding: 20px 0;
+    box-shadow: 0 16px 38px rgba(10, 42, 122, 0.28);
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .cu-copy {
+    padding-left: 52px;
+    width: calc(100% - 410px);
+    max-width: 652px;
+  }
+
+  .cu-heading {
+    font-size: 32px;
+    line-height: 1.2;
+    letter-spacing: -0.8px;
+  }
+
+  .cu-sub {
+    margin-top: 10px;
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .cu-cta-btn {
+    margin-top: 18px;
+    width: fit-content;
+    height: 44px;
+    padding: 0 22px;
+    font-size: 14px;
+  }
+
+  .cu-scene-wrap {
+    position: absolute;
+    right: 36px;
+    top: 0;
+    width: 412px;
+    height: 250px;
+    margin: 0;
+    transform: scale(0.85);
+    transform-origin: right center;
+  }
+
+  .cu-scene {
+    width: 412px;
+    height: 250px;
+    transform: none;
+  }
+
+  .cu-scene-circle {
+    left: 111px;
+    top: 30px;
+    width: 190px;
+    height: 190px;
+  }
+
+  .cu-scene-path {
+    width: 412px;
+    height: 250px;
+  }
+
+  .cu-scene-path path {
+    stroke-width: 3;
+  }
+
+  .cu-icon-job {
+    left: 7px;
+    top: 96px;
+    width: 110px;
+    height: 110px;
+  }
+
+  .cu-icon-degree {
+    left: 136px;
+    top: 22px;
+    width: 147px;
+    height: 147px;
+  }
+
+  .cu-icon-growth {
+    left: 287px;
+    top: 71px;
+    width: 110px;
+    height: 110px;
+  }
+
+  .cu-pill {
+    padding: 4px 12px;
+    font-size: 12px;
+  }
+
+  .cu-pill-job {
+    left: 38px;
+    top: 204px;
+  }
+
+  .cu-pill-degree {
+    left: 173px;
+    top: 151px;
+  }
+
+  .cu-pill-growth {
+    left: 313px;
+    top: 179px;
+  }
+}
+
+@media (min-width: 1181px) {
+  .cu-copy {
+    width: min(652px, calc(100% - 466px));
+  }
+
+  .cu-scene-wrap {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cu-cta-btn {
+    transition: none;
+  }
+
+  .cu-cta-btn:hover {
+    transform: none;
+  }
+
+  .cu-scene-icon {
+    animation: none;
+  }
+}

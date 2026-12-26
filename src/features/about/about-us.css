@@ -1,0 +1,1299 @@
+/*
+ * Scoped styles for the About Us page (/about-us).
+ * All selectors are scoped under `.about-page` and `.ab-*` prefixes.
+ */
+
+.about-page {
+  background-color: #f4f7fd;
+  color: #0b1b4d;
+  overflow-x: clip;
+}
+
+.about-page .ab-container {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.about-page .ab-eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #0b57d0;
+}
+
+.about-page .ab-section-title {
+  margin-top: 8px;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.6px;
+  color: #0b1b4d;
+}
+
+.about-page .ab-card {
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  border-radius: 24px;
+  box-shadow: 0 10px 26px rgba(10, 40, 120, 0.06);
+}
+
+.about-page .ab-section {
+  margin-top: 84px;
+}
+
+/* Focus rings */
+.about-page a:focus-visible,
+.about-page button:focus-visible {
+  outline: 3px solid #0b57d0;
+  outline-offset: 2px;
+}
+
+/* Responsive element visibility switches (CSS-only) */
+.about-page .ab-mob-only,
+.about-page .ab-mob-only-btn {
+  display: none;
+}
+
+/* ------------------------------------------------------------------- Hero */
+.about-page .ab-hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 540px;
+  background-color: #f4f7fd;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 36px 0;
+}
+
+.about-page .ab-hero-glow {
+  position: absolute;
+  top: -120px;
+  right: -80px;
+  width: 680px;
+  height: 680px;
+  border-radius: 9999px;
+  background: radial-gradient(circle, #dbe8ff 0%, rgba(219, 232, 255, 0) 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.about-page .ab-hero-dots {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(#cfdcff 1.6px, transparent 1.6px);
+  background-size: 22px 22px;
+  opacity: 0.5;
+  -webkit-mask-image: linear-gradient(270deg, #000000 18%, transparent 72%);
+  mask-image: linear-gradient(270deg, #000000 18%, transparent 72%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.about-page .ab-hero-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 580px;
+  gap: 64px;
+  align-items: center;
+}
+
+.about-page .ab-breadcrumb {
+  font-size: 13px;
+  font-weight: 500;
+  color: #55657f;
+}
+
+.about-page .ab-breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.about-page .ab-breadcrumb a {
+  color: #55657f;
+  text-decoration: none;
+}
+
+.about-page .ab-breadcrumb a:hover {
+  color: #0b57d0;
+  text-decoration: underline;
+}
+
+.about-page .ab-breadcrumb-current {
+  color: #0b1b4d;
+  font-weight: 600;
+}
+
+.about-page .ab-hero-h1 {
+  position: relative;
+  z-index: 1;
+  margin-top: 16px;
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -1.6px;
+  color: #0b1b4d;
+}
+
+.about-page .ab-hero-highlight {
+  position: relative;
+  display: inline-block;
+  color: #0b57d0;
+  z-index: 1;
+}
+
+.about-page .ab-hero-underline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 4px;
+  height: 14px;
+  border-radius: 7px;
+  background-color: rgba(255, 194, 42, 0.5);
+  z-index: -1;
+}
+
+.about-page .ab-hero-desc {
+  margin-top: 20px;
+  max-width: 520px;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #4a5878;
+}
+
+.about-page .ab-hero-actions {
+  margin-top: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.about-page .ab-btn-primary {
+  height: 56px;
+  padding: 0 26px;
+  border-radius: 9999px;
+  background-color: #0b57d0;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  box-shadow: 0 10px 22px rgba(11, 87, 208, 0.28);
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.about-page .ab-btn-primary:hover {
+  transform: translateY(-1px);
+}
+
+.about-page .ab-btn-yellow {
+  height: 56px;
+  padding: 0 26px;
+  border-radius: 9999px;
+  background-color: #ffc22a;
+  color: #0b1b4d;
+  font-size: 15px;
+  font-weight: 700;
+  border: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 10px 22px rgba(255, 194, 42, 0.35);
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.about-page .ab-btn-yellow:hover {
+  transform: translateY(-1px);
+}
+
+.about-page .ab-hero-checks {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.about-page .ab-hero-check-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #0b7f58;
+}
+
+/* Right Photo Stack */
+.about-page .ab-hero-media {
+  position: relative;
+  padding: 24px 28px 34px 28px;
+}
+
+.about-page .ab-deco-yellow {
+  position: absolute;
+  top: 0;
+  right: 4px;
+  width: 330px;
+  height: 330px;
+  border-radius: 40px;
+  background-color: #ffc22a;
+  transform: rotate(6deg);
+  z-index: 0;
+}
+
+.about-page .ab-deco-dashed {
+  position: absolute;
+  bottom: 8px;
+  left: 4px;
+  width: 150px;
+  height: 150px;
+  border-radius: 28px;
+  border: 3px dashed #8fb1f5;
+  transform: rotate(-8deg);
+  z-index: 0;
+}
+
+.about-page .ab-hero-photo-frame {
+  position: relative;
+  z-index: 1;
+  height: 392px;
+  width: 100%;
+  border-radius: 34px;
+  border: 5px solid #ffffff;
+  overflow: hidden;
+  background-color: #dbe8ff;
+  box-shadow: 0 30px 60px rgba(10, 40, 120, 0.25);
+}
+
+.about-page .ab-hero-float-left {
+  position: absolute;
+  left: -12px;
+  bottom: 18px;
+  z-index: 2;
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  border-radius: 18px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 14px 32px rgba(10, 40, 120, 0.14);
+}
+
+.about-page .ab-float-shield {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background-color: #e9f8f0;
+  color: #0b7f58;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-page .ab-float-left-title {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #0b1b4d;
+}
+
+.about-page .ab-float-left-sub {
+  font-size: 11.5px;
+  line-height: 1.25;
+  color: #55657f;
+}
+
+.about-page .ab-hero-float-right {
+  position: absolute;
+  right: 4px;
+  bottom: 12px;
+  z-index: 2;
+  background-color: #0a2a7a;
+  border-radius: 18px;
+  padding: 14px 18px;
+  color: #ffffff;
+  box-shadow: 0 16px 34px rgba(7, 26, 82, 0.32);
+}
+
+.about-page .ab-float-right-num {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #ffc22a;
+}
+
+.about-page .ab-float-right-sub {
+  margin-top: 2px;
+  font-size: 12px;
+  line-height: 1.25;
+  color: #ffffff;
+}
+
+/* ----------------------------------------------------- Section 2: Stats Band */
+.about-page .ab-stats-wrap {
+  margin-top: 48px;
+}
+
+.about-page .ab-stats-band {
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  border-radius: 26px;
+  padding: 26px 12px;
+  box-shadow: 0 10px 26px rgba(10, 40, 120, 0.06);
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.about-page .ab-stat-col {
+  position: relative;
+  padding: 4px 16px;
+  text-align: center;
+}
+
+.about-page .ab-stat-col + .ab-stat-col::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 6px;
+  bottom: 6px;
+  width: 1px;
+  background-color: #e3eafb;
+}
+
+.about-page .ab-stat-val {
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #0b57d0;
+}
+
+.about-page .ab-stat-label {
+  margin-top: 4px;
+  font-size: 13px;
+  line-height: 1.35;
+  color: #55657f;
+}
+
+/* ------------------------------------------------------ Section 3: Our Story */
+.about-page .ab-story-grid {
+  display: grid;
+  grid-template-columns: 520px minmax(0, 1fr);
+  gap: 64px;
+  align-items: center;
+}
+
+.about-page .ab-story-photo-wrap {
+  position: relative;
+  order: 1;
+}
+
+.about-page .ab-story-photo {
+  position: relative;
+  height: 430px;
+  width: 100%;
+  border-radius: 28px;
+  overflow: hidden;
+  background-color: #dbe8ff;
+  box-shadow: 0 18px 42px rgba(10, 40, 120, 0.14);
+}
+
+.about-page .ab-story-photo img {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.about-page .ab-story-photo:hover img {
+  transform: scale(1.03);
+}
+
+.about-page .ab-story-float-note {
+  position: absolute;
+  right: -18px;
+  bottom: -18px;
+  z-index: 2;
+  border-radius: 18px;
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  padding: 14px 18px;
+  box-shadow: 0 14px 30px rgba(10, 40, 120, 0.14);
+}
+
+.about-page .ab-story-float-bold {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0b1b4d;
+}
+
+.about-page .ab-story-float-muted {
+  margin-top: 2px;
+  font-size: 12px;
+  color: #55657f;
+}
+
+.about-page .ab-story-text {
+  order: 2;
+}
+
+.about-page .ab-story-copy {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #4a5878;
+}
+
+.about-page .ab-story-copy strong {
+  color: #0b1b4d;
+  font-weight: 700;
+}
+
+/* ---------------------------------------------------- Section 4: How We Help */
+.about-page .ab-steps-grid {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+.about-page .ab-step-card {
+  border-radius: 24px;
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  padding: 24px;
+  box-shadow: 0 10px 26px rgba(10, 40, 120, 0.06);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease;
+}
+
+.about-page .ab-step-card:hover {
+  transform: translateY(-2px);
+}
+
+.about-page .ab-step-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.about-page .ab-step-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  background-color: #0b57d0;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-page .ab-step-icon.is-yellow {
+  background-color: #ffc22a;
+  color: #0b1b4d;
+}
+
+.about-page .ab-step-num {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1;
+  color: #e3eafb;
+}
+
+.about-page .ab-step-title {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #0b1b4d;
+}
+
+.about-page .ab-step-desc {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4a5878;
+}
+
+/* ----------------------------------------------- Section 5: Mission & Vision */
+.about-page .ab-mv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.about-page .ab-mission-card {
+  border-radius: 22px;
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  border-top: 5px solid #0b57d0;
+  padding: 32px;
+  box-shadow: 0 10px 26px rgba(10, 40, 120, 0.06);
+}
+
+.about-page .ab-vision-card {
+  border-radius: 22px;
+  background: linear-gradient(135deg, #0a2a7a, #071a52);
+  border-top: 5px solid #ffc22a;
+  padding: 32px;
+  color: #ffffff;
+  box-shadow: 0 14px 32px rgba(7, 26, 82, 0.22);
+}
+
+.about-page .ab-mv-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-page .ab-mv-icon.is-blue {
+  background-color: #0b57d0;
+  color: #ffffff;
+}
+
+.about-page .ab-mv-icon.is-yellow {
+  background-color: #ffc22a;
+  color: #0b1b4d;
+}
+
+.about-page .ab-mv-title {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.about-page .ab-mission-copy {
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #4a5878;
+}
+
+.about-page .ab-vision-copy {
+  margin-top: 10px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+/* ------------------------------------------- Section 6: Why Students Trust Us */
+.about-page .ab-trust-grid {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.about-page .ab-trust-card {
+  border-radius: 22px;
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  padding: 24px;
+  box-shadow: 0 10px 26px rgba(10, 40, 120, 0.06);
+}
+
+.about-page .ab-trust-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-page .ab-trust-icon.is-green {
+  background-color: #e9f8f0;
+  color: #0b7f58;
+}
+
+.about-page .ab-trust-icon.is-amber {
+  background-color: #fff4d6;
+  color: #a86b00;
+}
+
+.about-page .ab-trust-icon.is-blue {
+  background-color: #e8f0ff;
+  color: #0b57d0;
+}
+
+.about-page .ab-trust-icon.is-red {
+  background-color: #ffe9e9;
+  color: #e53a3a;
+}
+
+.about-page .ab-trust-title {
+  margin-top: 18px;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #0b1b4d;
+}
+
+.about-page .ab-trust-desc {
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4a5878;
+}
+
+/* ---------------------------------------------------- Section 7: Closing CTA */
+.about-page .ab-cta-wrap {
+  margin-top: 84px;
+  margin-bottom: 24px;
+}
+
+.about-page .ab-cta-card {
+  border-radius: 32px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0a2a7a, #071a52);
+  padding: 44px 48px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  box-shadow: 0 18px 40px rgba(7, 26, 82, 0.25);
+}
+
+.about-page .ab-cta-title {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.6px;
+  color: #ffffff;
+}
+
+.about-page .ab-cta-sub {
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 1.55;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.about-page .ab-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.about-page .ab-cta-btn-yellow {
+  height: 52px;
+  padding: 0 24px;
+  border-radius: 9999px;
+  background-color: #ffc22a;
+  color: #0b1b4d;
+  font-size: 15px;
+  font-weight: 700;
+  border: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.25s ease;
+}
+
+.about-page .ab-cta-btn-yellow:hover {
+  transform: translateY(-1px);
+}
+
+.about-page .ab-cta-btn-outline {
+  height: 52px;
+  padding: 0 22px;
+  border-radius: 9999px;
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+  background-color: transparent;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.about-page .ab-cta-btn-outline:hover {
+  transform: translateY(-1px);
+}
+
+.about-page .ab-cta-btn-yellow:focus-visible,
+.about-page .ab-cta-btn-outline:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+/* ======================================================== Tablet (769–1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .about-page .ab-container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .about-page .ab-hero {
+    min-height: 460px;
+    padding: 32px 0 48px;
+  }
+
+  .about-page .ab-hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.92fr);
+    gap: 28px;
+  }
+
+  .about-page .ab-hero-h1 {
+    font-size: 42px;
+    letter-spacing: -1px;
+  }
+
+  .about-page .ab-hero-photo-frame {
+    height: 330px;
+  }
+
+  .about-page .ab-deco-yellow {
+    width: 220px;
+    height: 220px;
+  }
+
+  .about-page .ab-story-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 28px;
+  }
+
+  .about-page .ab-story-photo {
+    height: 340px;
+  }
+
+  .about-page .ab-steps-grid,
+  .about-page .ab-trust-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .about-page .ab-mv-grid {
+    gap: 16px;
+  }
+
+  .about-page .ab-cta-card {
+    padding: 32px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* =========================================================== Mobile (<= 768px) */
+@media (max-width: 768px) {
+  .about-page .ab-desk-only,
+  .about-page .ab-desk-tab-only {
+    display: none;
+  }
+
+  .about-page .ab-mob-only {
+    display: block;
+  }
+
+  .about-page .ab-container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .about-page .ab-section {
+    margin-top: 26px;
+  }
+
+  .about-page .ab-section-title {
+    font-size: 22px;
+    letter-spacing: -0.4px;
+  }
+
+  /* Section 1 Mobile Hero */
+  .about-page .ab-hero {
+    min-height: 0;
+    padding: 0;
+    display: block;
+    overflow: visible;
+  }
+
+  .about-page .ab-hero-glow,
+  .about-page .ab-hero-dots {
+    display: none;
+  }
+
+  .about-page .ab-mob-photo-banner {
+    position: relative;
+    height: 268px;
+    width: 100%;
+    overflow: hidden;
+    background-color: #dbe8ff;
+  }
+
+  .about-page .ab-mob-photo-scrim {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(180deg, rgba(7, 26, 82, 0.45) 0%, rgba(7, 26, 82, 0) 38%);
+  }
+
+  .about-page .ab-mob-photo-top {
+    position: absolute;
+    top: 12px;
+    left: 14px;
+    right: 14px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .about-page .ab-mob-crumb-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 5px 11px;
+    border-radius: 9999px;
+    background-color: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(8px);
+    font-size: 11.5px;
+    line-height: 1.2;
+    color: #55657f;
+  }
+
+  .about-page .ab-mob-crumb-pill a {
+    color: #55657f;
+    text-decoration: none;
+  }
+
+  .about-page .ab-mob-crumb-pill strong {
+    color: #0b1b4d;
+    font-weight: 700;
+  }
+
+  .about-page .ab-mob-hero-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 11px;
+    border-radius: 9999px;
+    background-color: #ffc22a;
+    color: #0b1b4d;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  .about-page .ab-hero-grid {
+    position: relative;
+    z-index: 2;
+    display: block;
+    margin-top: -30px;
+    border-radius: 28px 28px 0 0;
+    background-color: #f4f7fd;
+    padding: 20px 20px 0;
+  }
+
+  .about-page .ab-hero-h1 {
+    margin-top: 0;
+    font-size: 31px;
+    line-height: 1.1;
+    letter-spacing: -0.8px;
+  }
+
+  .about-page .ab-hero-underline {
+    bottom: 2px;
+    height: 7px;
+    border-radius: 4px;
+  }
+
+  .about-page .ab-hero-desc {
+    margin-top: 12px;
+    font-size: 13.5px;
+    line-height: 1.6;
+    max-width: none;
+  }
+
+  .about-page .ab-hero-actions {
+    margin-top: 16px;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+  }
+
+  .about-page .ab-btn-primary {
+    flex: 1 1 0%;
+    height: 48px;
+    padding: 0 16px;
+    font-size: 14px;
+  }
+
+  .about-page .ab-mob-only-btn {
+    display: inline-flex;
+    flex-shrink: 0;
+  }
+
+  .about-page .ab-btn-yellow {
+    height: 48px;
+    padding: 0 18px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .about-page .ab-hero-checks {
+    margin-top: 14px;
+    gap: 6px 12px;
+  }
+
+  .about-page .ab-hero-check-item {
+    font-size: 11.5px;
+  }
+
+  .about-page .ab-mob-stat-grid {
+    margin-top: 16px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .about-page .ab-mob-stat-card {
+    border-radius: 18px;
+    background-color: #ffffff;
+    border: 1px solid #e3eafb;
+    padding: 12px 6px;
+    text-align: center;
+  }
+
+  .about-page .ab-mob-stat-val {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.15;
+    color: #0b57d0;
+  }
+
+  .about-page .ab-mob-stat-label {
+    margin-top: 3px;
+    font-size: 10.5px;
+    line-height: 1.25;
+    color: #55657f;
+  }
+
+  .about-page .ab-mob-counselling-card {
+    margin-top: 12px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #0a2a7a, #071a52);
+    padding: 14px;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .about-page .ab-mob-counselling-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    background-color: #ffc22a;
+    color: #0b1b4d;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .about-page .ab-mob-counselling-title {
+    font-size: 13.5px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #ffffff;
+  }
+
+  .about-page .ab-mob-counselling-sub {
+    margin-top: 2px;
+    font-size: 11.5px;
+    line-height: 1.3;
+    color: rgba(255, 255, 255, 0.75);
+  }
+
+  /* Section 3 Mobile Our Story */
+  .about-page .ab-story-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .about-page .ab-story-text {
+    order: 1;
+  }
+
+  .about-page .ab-story-photo-wrap {
+    order: 2;
+  }
+
+  .about-page .ab-story-copy {
+    margin-top: 10px;
+    gap: 10px;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .about-page .ab-story-photo {
+    height: 176px;
+    border-radius: 22px;
+  }
+
+  .about-page .ab-story-mob-caption-scrim {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(180deg, rgba(4, 18, 66, 0) 40%, rgba(4, 18, 66, 0.78) 100%);
+  }
+
+  .about-page .ab-story-mob-caption {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 12px;
+    z-index: 2;
+    font-size: 12px;
+    font-weight: 600;
+    color: #ffffff;
+  }
+
+  /* Section 4 Mobile How We Help (single card list) */
+  .about-page .ab-mob-steps-card {
+    margin-top: 12px;
+    border-radius: 22px;
+    background-color: #ffffff;
+    border: 1px solid #e3eafb;
+    padding: 16px;
+    box-shadow: 0 10px 26px rgba(10, 40, 120, 0.06);
+  }
+
+  .about-page .ab-mob-steps-head {
+    font-size: 15px;
+    font-weight: 700;
+    color: #0b1b4d;
+    margin-bottom: 12px;
+  }
+
+  .about-page .ab-mob-steps-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .about-page .ab-mob-step-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .about-page .ab-mob-step-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 14px;
+    background-color: #0b57d0;
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .about-page .ab-mob-step-icon.is-yellow {
+    background-color: #ffc22a;
+    color: #0b1b4d;
+  }
+
+  .about-page .ab-mob-step-title {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #0b1b4d;
+  }
+
+  .about-page .ab-mob-step-desc {
+    margin-top: 2px;
+    font-size: 12.5px;
+    line-height: 1.45;
+    color: #4a5878;
+  }
+
+  /* Section 5 Mobile Mission & Vision */
+  .about-page .ab-mv-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .about-page .ab-mission-card,
+  .about-page .ab-vision-card {
+    padding: 18px;
+  }
+
+  .about-page .ab-mv-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+  }
+
+  .about-page .ab-mv-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .about-page .ab-mv-title {
+    margin-top: 12px;
+    font-size: 17px;
+  }
+
+  .about-page .ab-mission-copy,
+  .about-page .ab-vision-copy {
+    margin-top: 6px;
+    font-size: 13px;
+    line-height: 1.55;
+  }
+
+  /* Section 6 Mobile 2x2 Trust Grid */
+  .about-page .ab-trust-grid {
+    margin-top: 12px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .about-page .ab-trust-card {
+    border-radius: 20px;
+    padding: 12px;
+  }
+
+  .about-page .ab-trust-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 10px;
+  }
+
+  .about-page .ab-trust-icon svg {
+    width: 16px;
+    height: 16px;
+  }
+
+  .about-page .ab-trust-title {
+    margin-top: 10px;
+    font-size: 13.5px;
+  }
+
+  .about-page .ab-trust-desc {
+    margin-top: 4px;
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  /* Section 7 Mobile Closing CTA */
+  .about-page .ab-cta-wrap {
+    margin-top: 26px;
+    margin-bottom: 24px;
+  }
+
+  .about-page .ab-cta-wrap .ab-container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .about-page .ab-cta-card {
+    border-radius: 24px;
+    padding: 20px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    overflow: hidden;
+  }
+
+  .about-page .ab-cta-title {
+    font-size: 18px;
+    letter-spacing: -0.2px;
+  }
+
+  .about-page .ab-cta-sub {
+    margin-top: 4px;
+    font-size: 12.5px;
+  }
+
+  .about-page .ab-cta-actions {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .about-page .ab-cta-btn-yellow {
+    flex: 1 1 165px;
+    min-height: 46px;
+    height: auto;
+    padding: 10px 14px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  .about-page .ab-cta-btn-outline {
+    flex: 1 1 135px;
+    min-height: 46px;
+    height: auto;
+    padding: 10px 12px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-page .ab-btn-primary,
+  .about-page .ab-btn-yellow,
+  .about-page .ab-story-photo img,
+  .about-page .ab-step-card,
+  .about-page .ab-cta-btn-yellow,
+  .about-page .ab-cta-btn-outline {
+    transition: none;
+  }
+
+  .about-page .ab-btn-primary:hover,
+  .about-page .ab-btn-yellow:hover,
+  .about-page .ab-story-photo:hover img,
+  .about-page .ab-step-card:hover,
+  .about-page .ab-cta-btn-yellow:hover,
+  .about-page .ab-cta-btn-outline:hover {
+    transform: none;
+  }
+}

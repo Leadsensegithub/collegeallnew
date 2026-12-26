@@ -1,0 +1,235 @@
+/* Light "L1" Hero Trust Stats Card (White Band + Gradient Icon Tiles + Gold Placement Highlight) */
+
+.ca-trust-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  padding: 10px;
+  background: linear-gradient(180deg, #ffffff, #fbfdff);
+  border: 1px solid #e3eafb;
+  box-shadow:
+    0 20px 44px rgba(10, 30, 90, 0.22),
+    inset 0 2px 0 rgba(255, 255, 255, 0.8);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  list-style: none;
+  margin: 0;
+}
+
+.ca-trust-cell {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 8px;
+}
+
+.ca-trust-cell.is-highlighted {
+  grid-column: 1 / -1;
+  order: -1;
+  height: 60px;
+  margin-bottom: 6px;
+  padding: 0 16px;
+  gap: 13px;
+  border-radius: 16px;
+  background: linear-gradient(160deg, #fff6d6, #fffdf4);
+  border: 1px solid #ffe08a;
+  box-shadow: 0 10px 24px rgba(255, 170, 30, 0.2);
+}
+
+/* Dotted dividers on mobile/tablet 2x2 grid */
+.ca-trust-cell.is-mob-left {
+  border-right: 1.5px dotted #dbe5f8;
+}
+
+.ca-trust-cell.is-mob-row2 {
+  border-top: 1.5px dotted #dbe5f8;
+}
+
+.ca-trust-tile {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  border-radius: 34%;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ca-trust-cell.is-highlighted .ca-trust-tile {
+  width: 38px;
+  height: 38px;
+}
+
+.ca-trust-tile-icon {
+  width: 16px;
+  height: 16px;
+  pointer-events: none;
+}
+
+.ca-trust-cell.is-highlighted .ca-trust-tile-icon {
+  width: 19px;
+  height: 19px;
+}
+
+.ca-trust-text {
+  min-width: 0;
+  flex: 1 1 0%;
+}
+
+.ca-trust-number {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  line-height: 1.05;
+  color: #0b1b4d;
+  white-space: nowrap;
+}
+
+.ca-trust-cell.is-highlighted .ca-trust-number {
+  font-size: 22px;
+}
+
+.ca-trust-label {
+  margin: 1px 0 0;
+  font-size: 10.5px;
+  font-weight: 500;
+  line-height: 1.25;
+  color: #55657f;
+}
+
+.ca-trust-cell.is-highlighted .ca-trust-label {
+  margin-top: 2px;
+  font-size: 11px;
+}
+
+.ca-trust-sparkles {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  pointer-events: none;
+}
+
+/* ------------------------------------------- Tablet (640px - 1023px) */
+@media (min-width: 640px) and (max-width: 1023.98px) {
+  .ca-trust-card {
+    max-width: 560px;
+    margin-inline: auto;
+  }
+}
+
+/* ------------------------------------------------- Desktop (>= 1024px) */
+@media (min-width: 1024px) {
+  .ca-trust-card {
+    height: 76px;
+    border-radius: 22px;
+    padding: 0 10px;
+    display: flex;
+    align-items: center;
+  }
+
+  .ca-trust-cell {
+    flex: 1 1 0%;
+    min-width: 0;
+    gap: 8px;
+    padding: 0 4px 0 9px;
+  }
+
+  .ca-trust-cell.is-mob-left {
+    border-right: none;
+  }
+
+  .ca-trust-cell.is-mob-row2 {
+    border-top: none;
+  }
+
+  .ca-trust-cell.is-highlighted {
+    grid-column: auto;
+    order: 0;
+    flex: 1.08 1 0%;
+    height: 60px;
+    margin: 0 6px;
+    padding: 0 10px;
+    gap: 9px;
+  }
+
+  .ca-trust-tile,
+  .ca-trust-cell.is-highlighted .ca-trust-tile {
+    width: 34px;
+    height: 34px;
+  }
+
+  .ca-trust-tile-icon,
+  .ca-trust-cell.is-highlighted .ca-trust-tile-icon {
+    width: 17px;
+    height: 17px;
+  }
+
+  .ca-trust-number,
+  .ca-trust-cell.is-highlighted .ca-trust-number {
+    font-size: 20px;
+  }
+
+  .ca-trust-label,
+  .ca-trust-cell.is-highlighted .ca-trust-label {
+    margin-top: 2px;
+    font-size: 10.5px;
+    white-space: nowrap;
+  }
+
+  /* 2px dotted #d3e0f6 vertical dividers between Admissions/Partner and Guidance/Trusted */
+  .ca-trust-cell.has-desktop-divider::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 34px;
+    border-left: 2px dotted #d3e0f6;
+    pointer-events: none;
+  }
+}
+
+@media (min-width: 1181px) {
+  .ca-trust-card {
+    padding: 0 12px;
+  }
+
+  .ca-trust-cell {
+    gap: 11px;
+    padding: 0 8px 0 14px;
+  }
+
+  .ca-trust-cell.is-highlighted {
+    margin: 0 8px;
+    padding: 0 12px;
+    gap: 11px;
+  }
+
+  .ca-trust-tile,
+  .ca-trust-cell.is-highlighted .ca-trust-tile {
+    width: 38px;
+    height: 38px;
+  }
+
+  .ca-trust-tile-icon,
+  .ca-trust-cell.is-highlighted .ca-trust-tile-icon {
+    width: 19px;
+    height: 19px;
+  }
+
+  .ca-trust-number,
+  .ca-trust-cell.is-highlighted .ca-trust-number {
+    font-size: 22px;
+  }
+
+  .ca-trust-label,
+  .ca-trust-cell.is-highlighted .ca-trust-label {
+    font-size: 11px;
+  }
+}

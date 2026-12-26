@@ -1,0 +1,778 @@
+/* Home Page — Our Recruiters & Hiring Partners Section */
+
+.hp-rec-section {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #f3f8ff, #e8f1ff);
+  padding: 24px 14px 30px;
+  font-family: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+}
+
+.hp-rec-wave {
+  position: absolute;
+  bottom: 0;
+  width: 240px;
+  height: auto;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hp-rec-wave.is-left {
+  left: 0;
+}
+
+.hp-rec-wave.is-right {
+  right: 0;
+}
+
+.hp-rec-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ------------------------------------------------------------- Header Row */
+.hp-rec-header-row {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hp-rec-header-copy {
+  min-width: 0;
+}
+
+.hp-rec-eyebrow-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hp-rec-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #0b1b4d;
+}
+
+.hp-rec-eyebrow-dash {
+  width: 26px;
+  height: 2px;
+  border-radius: 2px;
+  background-color: #ffc22a;
+  flex-shrink: 0;
+}
+
+.hp-rec-heading {
+  margin: 10px 0 0;
+  font-size: 31px;
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -1.1px;
+  color: #0b1b4d;
+}
+
+.hp-rec-heading-accent {
+  color: #0b57d0;
+  background-image: linear-gradient(
+    180deg,
+    transparent 78%,
+    #ffc22a 78%,
+    #ffc22a 92%,
+    transparent 92%
+  );
+}
+
+.hp-rec-subtitle {
+  margin: 12px 0 0;
+  max-width: 600px;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #33425f;
+}
+
+/* -------------------------------------------------------------- Stats Card */
+.hp-rec-stats-card {
+  margin: 0;
+  width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  border-radius: 20px;
+  box-shadow: 0 12px 28px rgba(10, 26, 82, 0.08);
+  padding: 12px 6px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.hp-rec-stat-cell {
+  min-width: 0;
+  padding: 0 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hp-rec-stat-cell + .hp-rec-stat-cell {
+  border-left: 1px solid #dde6f7;
+}
+
+.hp-rec-stat-icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #0b57d0;
+  margin-bottom: 5px;
+}
+
+.hp-rec-stat-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.hp-rec-stat-value {
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #0b1b4d;
+}
+
+.hp-rec-stat-label {
+  margin: 3px 0 0;
+  font-size: 10.5px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: #44537a;
+}
+
+/* ------------------------------------------------------------------- Bands */
+.hp-rec-bands {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hp-rec-band {
+  position: relative;
+  border-radius: 22px;
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  box-shadow: 0 10px 24px rgba(10, 26, 82, 0.07);
+  overflow: hidden;
+}
+
+.hp-rec-panel-wrapper {
+  position: relative;
+  width: 100%;
+  height: 76px;
+}
+
+.hp-rec-band.is-top.has-pill .hp-rec-panel-wrapper {
+  height: 96px;
+}
+
+.hp-rec-panel-gold {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #ffc933, #f2a900);
+  clip-path: polygon(0 0, 100% 0, calc(100% - 28px) 100%, 0 100%);
+  z-index: 1;
+}
+
+.hp-rec-panel {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: calc(100% - 8px);
+  clip-path: polygon(0 0, 100% 0, calc(100% - 28px) 100%, 0 100%);
+  z-index: 2;
+  overflow: hidden;
+}
+
+.hp-rec-panel.is-top {
+  background: linear-gradient(115deg, #071a5a, #0b3aa8);
+}
+
+.hp-rec-panel.is-leading {
+  background: linear-gradient(115deg, #0a3fb0, #2a78f0);
+}
+
+.hp-rec-panel.is-industry {
+  background: linear-gradient(115deg, #4a2fb0, #8a62e8);
+}
+
+.hp-rec-panel-photo {
+  position: absolute;
+  right: 12px;
+  bottom: 0;
+  width: 104px;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  opacity: 0.92;
+  border-top-left-radius: 12px;
+  mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.72) 28%, #000 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hp-rec-panel-inner {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  padding: 0 96px 0 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+}
+
+.hp-rec-panel-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.hp-rec-band-icon-tile {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hp-rec-band-icon-tile.is-top {
+  background: linear-gradient(145deg, #ffd44a, #f2a900);
+  color: #0b1b4d;
+  box-shadow: 0 6px 14px rgba(10, 26, 82, 0.22);
+}
+
+.hp-rec-band-icon-tile.is-leading,
+.hp-rec-band-icon-tile.is-industry {
+  background-color: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+.hp-rec-band-icon {
+  width: 22px;
+  height: 22px;
+}
+
+.hp-rec-panel-title-wrap {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.hp-rec-panel-title {
+  display: block;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hp-rec-panel-bar {
+  margin-top: 5px;
+  width: 34px;
+  height: 3px;
+  border-radius: 9999px;
+  background-color: #ffc22a;
+}
+
+.hp-rec-top-pill {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  max-width: 100%;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  background-color: #ffffff;
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #0b1b4d;
+  white-space: nowrap;
+  box-shadow: 0 4px 10px rgba(7, 26, 90, 0.16);
+}
+
+.hp-rec-top-pill-gold {
+  color: #c98200;
+  margin-right: 4px;
+}
+
+/* ----------------------------------------------------------- Logo Marquee */
+.hp-rec-marquee-area {
+  padding: 12px 0 6px;
+}
+
+.hp-rec-marquee-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hp-rec-marquee-viewport {
+  overflow: hidden;
+  width: 100%;
+  mask-image: linear-gradient(90deg, transparent 0, #000 5%, #000 95%, transparent 100%);
+}
+
+.hp-rec-marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation-duration: var(--mq-dur-mobile, 32s);
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.hp-rec-marquee-track.is-left {
+  animation-name: mqL;
+}
+
+.hp-rec-marquee-track.is-right {
+  animation-name: mqR;
+}
+
+.hp-rec-marquee-copy {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.hp-rec-logo-tile {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 10px;
+  margin-right: 10px;
+  border-radius: 14px;
+  background-color: #ffffff;
+  border: 1px solid #e6edfb;
+  box-shadow: 0 8px 18px rgba(10, 26, 82, 0.07);
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.hp-rec-marquee-rows.is-top .hp-rec-logo-tile {
+  width: 112px;
+  height: 52px;
+}
+
+.hp-rec-marquee-rows.is-leading .hp-rec-logo-tile {
+  width: 98px;
+  height: 46px;
+}
+
+.hp-rec-marquee-rows.is-industry .hp-rec-logo-tile {
+  width: 94px;
+  height: 42px;
+}
+
+.hp-rec-logo-img {
+  max-width: 78%;
+  max-height: 62%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+.hp-rec-logo-fallback {
+  max-width: 78%;
+  max-height: 62%;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  color: #0b1b4d;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.hp-rec-marquee-rows.is-top .hp-rec-logo-fallback {
+  font-size: 13px;
+}
+
+.hp-rec-marquee-rows.is-leading .hp-rec-logo-fallback {
+  font-size: 12px;
+}
+
+.hp-rec-marquee-rows.is-industry .hp-rec-logo-fallback {
+  font-size: 11px;
+}
+
+/* ----------------------------------------------------- Industry Sectors */
+.hp-rec-sectors-row {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.hp-rec-sectors-label-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hp-rec-sectors-heading-icon {
+  color: #0b57d0;
+  flex-shrink: 0;
+}
+
+.hp-rec-sectors-title {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #0b1b4d;
+  white-space: nowrap;
+}
+
+.hp-rec-sectors-divider {
+  display: none;
+}
+
+.hp-rec-sectors-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.hp-rec-sector-chip {
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 9999px;
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  box-shadow: 0 4px 12px rgba(10, 26, 82, 0.05);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.hp-rec-sector-chip-icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #0b57d0;
+}
+
+.hp-rec-sector-chip-icon {
+  width: 15px;
+  height: 15px;
+}
+
+.hp-rec-sector-chip-label {
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  color: #0b1b4d;
+  white-space: nowrap;
+}
+
+/* ====================================================== DESKTOP (>= 1024px) */
+@media (min-width: 1024px) {
+  .hp-rec-section {
+    padding: 32px 40px 56px;
+  }
+
+  .hp-rec-wave {
+    width: 340px;
+  }
+
+  .hp-rec-header-row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .hp-rec-header-copy {
+    max-width: 660px;
+    flex: 1 1 auto;
+  }
+
+  .hp-rec-eyebrow {
+    font-size: 13px;
+    letter-spacing: 4px;
+  }
+
+  .hp-rec-eyebrow-dash {
+    width: 40px;
+  }
+
+  .hp-rec-heading {
+    font-size: 42px;
+    letter-spacing: -1.4px;
+  }
+
+  .hp-rec-subtitle {
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  .hp-rec-stats-card {
+    width: 530px;
+    flex-shrink: 0;
+    margin-top: 6px;
+    border-radius: 24px;
+    padding: 16px 8px;
+  }
+
+  .hp-rec-stat-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .hp-rec-stat-value {
+    font-size: 21px;
+  }
+
+  .hp-rec-stat-label {
+    font-size: 12px;
+  }
+
+  .hp-rec-bands {
+    margin-top: 20px;
+    gap: 14px;
+  }
+
+  .hp-rec-band {
+    border-radius: 26px;
+    box-shadow: 0 14px 34px rgba(10, 26, 82, 0.08);
+  }
+
+  .hp-rec-band.is-top {
+    height: 128px;
+  }
+
+  .hp-rec-band.is-leading {
+    height: 148px;
+  }
+
+  .hp-rec-band.is-industry {
+    height: 186px;
+  }
+
+  .hp-rec-panel-wrapper {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 482px;
+    height: auto;
+  }
+
+  .hp-rec-band.is-top.has-pill .hp-rec-panel-wrapper {
+    height: auto;
+  }
+
+  .hp-rec-panel-gold {
+    width: 482px;
+    clip-path: polygon(0 0, 100% 0, calc(100% - 56px) 100%, 0 100%);
+  }
+
+  .hp-rec-panel {
+    width: 474px;
+    clip-path: polygon(0 0, 100% 0, calc(100% - 56px) 100%, 0 100%);
+  }
+
+  .hp-rec-panel-photo {
+    left: 262px;
+    right: auto;
+    bottom: 0;
+    width: 210px;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    border-top-left-radius: 16px;
+  }
+
+  .hp-rec-panel-inner {
+    padding: 0 190px 0 44px;
+    gap: 0;
+  }
+
+  .hp-rec-panel-head {
+    gap: 16px;
+  }
+
+  .hp-rec-band-icon-tile {
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+  }
+
+  .hp-rec-band-icon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .hp-rec-panel-title {
+    font-size: 24px;
+    line-height: 1.08;
+    white-space: normal;
+    overflow: visible;
+  }
+
+  .hp-rec-panel-title-break {
+    display: block;
+  }
+
+  .hp-rec-panel-bar {
+    margin-top: 8px;
+    width: 36px;
+    height: 3px;
+  }
+
+  .hp-rec-top-pill {
+    margin-top: 8px;
+    padding: 5px 12px;
+    font-size: 11.5px;
+  }
+
+  .hp-rec-marquee-area {
+    position: absolute;
+    left: 500px;
+    right: 14px;
+    top: 0;
+    bottom: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .hp-rec-marquee-rows.is-leading {
+    gap: 10px;
+  }
+
+  .hp-rec-marquee-rows.is-industry {
+    gap: 8px;
+  }
+
+  .hp-rec-marquee-track {
+    animation-duration: var(--mq-dur, 36s);
+  }
+
+  .hp-rec-logo-tile {
+    padding: 6px 10px;
+    margin-right: 14px;
+  }
+
+  .hp-rec-marquee-rows.is-top .hp-rec-logo-tile {
+    width: 168px;
+    height: 72px;
+  }
+
+  .hp-rec-marquee-rows.is-leading .hp-rec-logo-tile {
+    width: 144px;
+    height: 52px;
+  }
+
+  .hp-rec-marquee-rows.is-industry .hp-rec-logo-tile {
+    width: 128px;
+    height: 46px;
+  }
+
+  .hp-rec-sectors-row {
+    margin-top: 20px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 10px;
+  }
+
+  .hp-rec-sectors-divider {
+    display: inline-block;
+    width: 1px;
+    height: 22px;
+    margin: 0 2px;
+    background-color: #dde6f7;
+    flex-shrink: 0;
+  }
+
+  .hp-rec-sectors-list {
+    gap: 6px;
+  }
+
+  .hp-rec-sector-chip {
+    height: 38px;
+    padding: 0 8px;
+    gap: 5px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .hp-rec-sectors-row {
+    flex-wrap: nowrap;
+  }
+
+  .hp-rec-sectors-list {
+    flex-wrap: nowrap;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hp-rec-marquee-viewport:hover .hp-rec-marquee-track {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes mqL {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes mqR {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hp-rec-marquee-viewport {
+    overflow-x: auto;
+    mask-image: none;
+  }
+
+  .hp-rec-marquee-track {
+    animation: none;
+    will-change: auto;
+  }
+
+  .hp-rec-marquee-copy.is-duplicate {
+    display: none;
+  }
+}

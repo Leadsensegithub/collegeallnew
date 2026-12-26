@@ -1,0 +1,595 @@
+/* University Faculty, Accreditation & Learner Profiles — Mobile (<1024px) & Desktop (>=1024px) */
+
+.ush-stack {
+  display: flex;
+  flex-direction: column;
+}
+
+.m-sheet .ush-stack {
+  margin-inline: -16px;
+}
+
+.ush-section {
+  width: 100%;
+  overflow: hidden;
+}
+
+.ush-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+/* ----------------------------------------------------------- Shared Header */
+.ush-header {
+  margin-bottom: 20px;
+}
+
+.ush-eyebrow {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2.4px;
+  line-height: 1.2;
+  color: #0b57d0;
+  text-transform: uppercase;
+}
+
+.ush-title {
+  margin: 10px 0 0;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.9px;
+  line-height: 1.2;
+  color: #0b1b4d;
+}
+
+.ush-bar {
+  width: 56px;
+  height: 4px;
+  border-radius: 9999px;
+  background-color: #ffc22a;
+  margin-top: 14px;
+}
+
+.ush-subtitle {
+  margin: 14px 0 0;
+  max-width: 640px;
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1.65;
+  color: #55657f;
+}
+
+/* ------------------------------------------------------------- Shared Card */
+.ush-card {
+  box-sizing: border-box;
+  background-color: #ffffff;
+  border: 1px solid #dde6f7;
+  border-radius: 22px;
+  box-shadow: 0 10px 28px rgba(10, 26, 82, 0.05);
+}
+
+.ush-img-cover {
+  object-fit: cover;
+  object-position: center;
+}
+
+.ush-img-contain {
+  object-fit: contain;
+  object-position: center;
+}
+
+/* ------------------------------------------------------ Section 1: Faculty */
+.ush-fac-section {
+  background-color: #f4f7fd;
+  padding: 34px 16px 30px;
+}
+
+.ush-fac-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+.ush-lrn-list::after {
+  content: "";
+  flex: 0 0 4px;
+}
+
+.ush-fac-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.ush-fac-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.ush-fac-avatar {
+  position: relative;
+  width: 64px;
+  height: 64px;
+  border-radius: 9999px;
+  overflow: hidden;
+  flex: none;
+  background-color: #e4eeff;
+  border: 1px solid #d7e3f7;
+  color: #0b57d0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ush-fac-avatar-img {
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.ush-fac-avatar-placeholder {
+  width: 28px;
+  height: 28px;
+}
+
+.ush-fac-identity {
+  min-width: 0;
+  flex: 1;
+}
+
+.ush-fac-name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #0b1b4d;
+}
+
+.ush-fac-org-wrap {
+  margin-top: 7px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+}
+
+.ush-fac-org-logo {
+  height: 26px;
+  width: auto;
+  max-width: 136px;
+  object-fit: contain;
+  object-position: left center;
+  border-radius: 4px;
+}
+
+.ush-fac-org-fallback {
+  margin: 5px 0 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #55657f;
+}
+
+.ush-fac-divider {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid #dde6f7;
+  margin: 16px 0 14px;
+}
+
+.ush-fac-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.ush-fac-row {
+  margin: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.ush-fac-icon {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  margin-top: 2px;
+}
+
+.ush-fac-icon.is-pink {
+  color: #e0467c;
+}
+
+.ush-fac-icon.is-gold {
+  color: #f59e0b;
+}
+
+.ush-fac-role-text {
+  font-size: 13.5px;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #0b1b4d;
+}
+
+.ush-fac-bg-text {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #55657f;
+}
+
+.ush-fac-li-link {
+  margin-top: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  align-self: flex-start;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #0a66c2;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.ush-fac-li-icon {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+
+.ush-fac-li-link:focus-visible,
+.ush-lrn-li-link:focus-visible {
+  outline: 2px solid #0b57d0;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ------------------------------------------------ Section 2: Accreditation */
+.ush-acc-section {
+  background: linear-gradient(180deg, #e9f2ff, #f4f8ff);
+  border-top: 1px solid #d5e3fb;
+  border-bottom: 1px solid #d5e3fb;
+  padding: 34px 16px 30px;
+}
+
+.ush-acc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
+}
+
+.ush-acc-card {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.ush-acc-logo-box {
+  width: 100%;
+  height: 100px;
+  border-radius: 16px;
+  background-color: #f8fbff;
+  border: 1px solid #e3eafb;
+  padding: 12px 18px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ush-acc-logo-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.ush-acc-shortname {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  color: #8aa0c4;
+  text-align: center;
+}
+
+.ush-acc-name {
+  margin: 18px 0 0;
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #0b1b4d;
+}
+
+.ush-acc-desc {
+  margin: 8px 0 0;
+  font-size: 13.5px;
+  font-weight: 400;
+  line-height: 1.65;
+  color: #55657f;
+}
+
+/* --------------------------------------------- Section 3: Learner Profiles */
+.ush-lrn-section {
+  background-color: #f4f7fd;
+  padding: 34px 0 30px 16px;
+}
+
+.ush-lrn-section .ush-header {
+  padding-right: 16px;
+}
+
+.ush-lrn-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 16px 0 0;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.ush-lrn-list::-webkit-scrollbar {
+  display: none;
+}
+
+.ush-lrn-card {
+  flex: 0 0 290px;
+  width: 290px;
+  scroll-snap-align: start;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.ush-lrn-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.ush-lrn-avatar {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  border-radius: 9999px;
+  overflow: hidden;
+  flex: none;
+  background-color: #e4eeff;
+  color: #0b57d0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ush-lrn-avatar-icon {
+  width: 26px;
+  height: 26px;
+}
+
+.ush-lrn-identity {
+  min-width: 0;
+}
+
+.ush-lrn-name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #0b1b4d;
+}
+
+.ush-lrn-company {
+  margin: 3px 0 0;
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #55657f;
+}
+
+.ush-lrn-divider {
+  width: 100%;
+  border: 0;
+  border-top: 1px solid #dde6f7;
+  margin: 18px 0 14px;
+}
+
+.ush-lrn-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ush-lrn-row {
+  margin: 0;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.ush-lrn-row-icon {
+  width: 16px;
+  height: 16px;
+  flex: none;
+  margin-top: 2px;
+}
+
+.ush-lrn-row-icon.is-pink {
+  color: #e0467c;
+}
+
+.ush-lrn-row-icon.is-gold {
+  color: #f59e0b;
+}
+
+.ush-lrn-job {
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.45;
+  color: #0b1b4d;
+}
+
+.ush-lrn-bg {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: #55657f;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ush-lrn-li-link {
+  margin-top: auto;
+  padding-top: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  align-self: flex-start;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #0a66c2;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.ush-lrn-li-icon {
+  width: 20px;
+  height: 20px;
+  flex: none;
+}
+
+/* ---------------------------------------------------------- Tablet (640px–1023px) */
+@media (min-width: 640px) and (max-width: 1023px) {
+  .ush-fac-section,
+  .ush-acc-section {
+    padding: 44px 28px;
+  }
+
+  .ush-fac-list,
+  .ush-acc-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
+
+/* --------------------------------------------------------- Desktop (>= 1024px) */
+@media (min-width: 1024px) {
+  .ush-section {
+    overflow: visible;
+  }
+
+  .ush-header {
+    margin-bottom: 34px;
+  }
+
+  .ush-lrn-section .ush-header {
+    padding-right: 0;
+  }
+
+  .ush-title {
+    font-size: 34px;
+  }
+
+  .ush-subtitle {
+    font-size: 15px;
+  }
+
+  /* Faculty desktop (3 cards per row) */
+  .ush-fac-section {
+    padding: 72px 80px 64px;
+  }
+
+  .ush-fac-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .ush-lrn-list::after {
+    content: none;
+    display: none;
+  }
+
+  /* Accreditation desktop (3 cards per row) */
+  .ush-acc-section {
+    padding: 64px 80px 68px;
+  }
+
+  .ush-acc-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  /* Learner profiles desktop */
+  .ush-lrn-section {
+    padding: 68px 80px 80px;
+  }
+
+  .ush-lrn-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    overflow: visible;
+    scroll-snap-type: none;
+    padding-right: 0;
+  }
+
+  .ush-lrn-card {
+    width: auto;
+    flex: initial;
+    scroll-snap-align: none;
+  }
+}
+
+@media (hover: hover) {
+  .ush-fac-card:hover,
+  .ush-acc-card:hover {
+    border-color: #c5d6f5;
+    box-shadow: 0 14px 34px rgba(10, 26, 82, 0.08);
+  }
+
+  .ush-fac-li-link:hover {
+    color: #084d93;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .ush-lrn-li-link:hover {
+    color: #084d93;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ush-fac-card,
+  .ush-acc-card,
+  .ush-fac-li-link,
+  .ush-lrn-li-link {
+    transition: none;
+  }
+}

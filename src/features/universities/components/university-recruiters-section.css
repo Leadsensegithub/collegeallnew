@@ -1,0 +1,262 @@
+/* Compact Recruiters & Hiring Partners Logo Grid — Desktop & Mobile (< 768px) */
+
+.urs-wrapper {
+  background-color: #f4f7fd;
+  padding: 16px 14px 18px;
+}
+
+.m-sheet .urs-wrapper {
+  margin-inline: -16px;
+}
+
+.urs-card {
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  border-radius: 18px;
+  padding: 14px 12px;
+  box-shadow: 0 8px 22px rgba(10, 26, 82, 0.05);
+}
+
+/* ----------------------------------------------------------- Header Row */
+.urs-header {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.urs-header-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.urs-header-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background-color: #e4eeff;
+  color: #0b57d0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.urs-header-text {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.urs-title {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.2px;
+  color: #0b1b4d;
+}
+
+.urs-subtitle {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: #7a89a8;
+}
+
+.urs-summary-pill {
+  margin-top: 12px;
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 14px;
+  background: linear-gradient(120deg, #0a2a7a, #0b57d0);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+}
+
+.urs-summary-stat {
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #ffd45a;
+  flex-shrink: 0;
+}
+
+.urs-summary-rest {
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.35;
+  color: #e2ecff;
+}
+
+/* ----------------------------------------------------- Grid & Logo Tiles */
+.urs-grid {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.urs-tile {
+  height: 100px;
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  border-radius: 14px;
+  padding: 0 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+  transition:
+    transform 200ms ease,
+    border-color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.urs-logo-box {
+  position: relative;
+  width: 84px;
+  height: 36px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.urs-fallback-box {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background-color: #eef5ff;
+  border: 1px solid #d3e1fa;
+  color: #0b57d0;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.urs-company-name {
+  margin: 0;
+  font-size: 10.5px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #0b1b4d;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  max-width: 100%;
+}
+
+/* ------------------------------------------- Desktop (>= 768px) */
+@media (min-width: 768px) {
+  .urs-wrapper {
+    padding: 28px 0;
+  }
+
+  .urs-card {
+    border-radius: 20px;
+    padding: 22px 26px 24px;
+  }
+
+  .urs-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .urs-header-left {
+    gap: 12px;
+  }
+
+  .urs-header-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+  }
+
+  .urs-header-text {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 10px;
+  }
+
+  .urs-title {
+    font-size: 18px;
+  }
+
+  .urs-subtitle {
+    font-size: 13px;
+  }
+
+  .urs-summary-pill {
+    margin-top: 0;
+    width: auto;
+    height: 38px;
+    min-height: 38px;
+    padding: 0 16px;
+    border-radius: 999px;
+    display: inline-flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    flex-shrink: 0;
+  }
+
+  .urs-summary-rest {
+    white-space: nowrap;
+  }
+
+  .urs-grid {
+    margin-top: 18px;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .urs-tile {
+    height: 104px;
+  }
+
+  .urs-logo-box {
+    width: 132px;
+    max-width: 100%;
+    height: 48px;
+  }
+
+  .urs-company-name {
+    font-size: 12px;
+    -webkit-line-clamp: 2;
+  }
+}
+
+@media (hover: hover) {
+  .urs-tile:hover {
+    transform: translateY(-2px);
+    border-color: #cfe0ff;
+    box-shadow: 0 8px 20px rgba(10, 26, 82, 0.08);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .urs-tile {
+    transition: none;
+  }
+
+  .urs-tile:hover {
+    transform: none;
+  }
+}

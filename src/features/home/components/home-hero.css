@@ -1,0 +1,70 @@
+:root {
+  --hero-trust-overlap: 48px;
+}
+
+.hero-slide-layer {
+  transition:
+    opacity 450ms ease-out,
+    visibility 0s linear 450ms;
+}
+
+.hero-slide-layer.is-active {
+  transition:
+    opacity 450ms ease-out,
+    visibility 0s linear 0s;
+}
+
+@keyframes heroDotProgress {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.hero-dot-fill {
+  transform-origin: left center;
+  animation-name: heroDotProgress;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@media (min-width: 1024px) {
+  .hero-stage {
+    width: 100%;
+    height: clamp(460px, 42vw, 620px);
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: auto;
+  }
+
+  .hero-stage>.hero-slide-layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .hero-video-overlay {
+    bottom: calc(var(--hero-trust-overlap) + 34px);
+  }
+
+  .hero-dots-wrap {
+    bottom: calc(var(--hero-trust-overlap) + 12px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .hero-slide-layer,
+  .hero-slide-layer.is-active {
+    transition: none;
+  }
+
+  .hero-dot-fill {
+    animation: none;
+    transform: scaleX(1);
+  }
+}

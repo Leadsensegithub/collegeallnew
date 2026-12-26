@@ -1,0 +1,1106 @@
+.uc-section {
+  background-color: #f4f7fd;
+  padding: 12px 16px 40px;
+}
+
+.uc-container {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.uc-section a:focus-visible,
+.uc-section button:focus-visible,
+.uc-section select:focus-visible {
+  outline: 3px solid #8fb1f5;
+  outline-offset: 2px;
+}
+
+/* ----------------------------------------------------- Compact Navy Banner */
+.uc-hero-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 22px;
+  padding: 16px;
+  background:
+    radial-gradient(60% 140% at 100% 0%, rgba(255, 194, 42, 0.22), rgba(255, 194, 42, 0) 55%),
+    radial-gradient(70% 140% at 85% 100%, #1b5bd6, rgba(27, 91, 214, 0) 65%),
+    linear-gradient(120deg, #0a2a7a, #071a52);
+  box-shadow: 0 20px 44px rgba(7, 26, 82, 0.26);
+}
+
+.uc-hero-circle {
+  position: absolute;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  pointer-events: none;
+}
+
+.uc-hero-circle-lg {
+  width: 250px;
+  height: 250px;
+  right: -80px;
+  top: -110px;
+}
+
+.uc-hero-circle-sm {
+  display: none;
+  pointer-events: none;
+}
+
+.uc-hero-dots {
+  display: none;
+  pointer-events: none;
+}
+
+.uc-hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+.uc-hero-left {
+  min-width: 0;
+}
+
+.uc-breadcrumb ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  line-height: 1.3;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.uc-breadcrumb-link {
+  color: rgba(255, 255, 255, 0.78);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+}
+
+.uc-breadcrumb-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.uc-breadcrumb-sep {
+  color: rgba(255, 255, 255, 0.55);
+  user-select: none;
+}
+
+.uc-breadcrumb-current {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.uc-hero-title-row {
+  margin-top: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.uc-heading {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  line-height: 1.05;
+  color: #ffffff;
+}
+
+.uc-hero-accent {
+  color: #ffc22a;
+}
+
+.uc-compare-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background-color: rgba(255, 194, 42, 0.16);
+  border: 1px solid rgba(255, 194, 42, 0.5);
+  color: #ffc22a;
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.uc-compare-badge-icon {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+}
+
+.uc-compare-label-desktop {
+  display: none;
+}
+
+.uc-compare-label-mobile {
+  display: inline;
+}
+
+.uc-hero-subtitle {
+  margin: 6px 0 0;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.82);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.uc-hero-subtitle-suffix {
+  display: none;
+}
+
+.uc-hero-stats {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.6fr;
+  gap: 8px;
+}
+
+.uc-hero-stats.is-two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.uc-hero-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 8px 4px;
+  border-radius: 14px;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  min-width: 0;
+}
+
+.uc-hero-stat-value {
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.uc-hero-stat-value.is-fee {
+  font-size: 14px;
+  color: #ffc22a;
+}
+
+.uc-hero-stat-label {
+  margin-top: 2px;
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1.2;
+  color: rgba(255, 255, 255, 0.72);
+  white-space: nowrap;
+}
+
+/* --------------------------------------------------------------- Toolbar */
+.uc-toolbar-block {
+  margin-top: 16px;
+  margin-bottom: 20px;
+}
+
+.uc-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.uc-toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+}
+
+.uc-mode-label {
+  display: none;
+  font-size: 13px;
+  font-weight: 500;
+  color: #55657f;
+  flex-shrink: 0;
+}
+
+.uc-mode-chips {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 6px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 2px 0;
+  max-width: 100%;
+}
+
+.uc-mode-chips::-webkit-scrollbar {
+  display: none;
+}
+
+.uc-mode-chip {
+  flex-shrink: 0;
+  min-height: 40px;
+  padding: 8px 13px;
+  border-radius: 999px;
+  border: 1px solid #cfdcff;
+  background-color: #ffffff;
+  color: #0b1b4d;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.1;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.uc-mode-chip.is-active {
+  background-color: #0b57d0;
+  border-color: #0b57d0;
+  color: #ffffff;
+  box-shadow: 0 8px 16px rgba(11, 87, 208, 0.25);
+}
+
+.uc-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.uc-help-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 4px 2px;
+  border: 0;
+  background: transparent;
+  color: #0b57d0;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.uc-help-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.uc-help-icon {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+.uc-help-desktop {
+  display: none;
+}
+
+.uc-mobile-help-row {
+  margin-top: 4px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.uc-sort-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.uc-sort-label {
+  display: none;
+  font-size: 13px;
+  font-weight: 500;
+  color: #55657f;
+  white-space: nowrap;
+}
+
+.uc-sort-pill {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  background-color: transparent;
+  border: 0;
+  border-radius: 12px;
+}
+
+.uc-sort-select {
+  appearance: none;
+  min-height: 40px;
+  padding: 0 22px 0 4px;
+  border: 0;
+  border-radius: 12px;
+  background-color: transparent;
+  color: #0b1b4d;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.uc-sort-chevron {
+  position: absolute;
+  right: 2px;
+  width: 15px;
+  height: 15px;
+  color: #0b1b4d;
+  pointer-events: none;
+}
+
+.uc-empty-filter {
+  margin-top: 16px;
+  padding: 20px;
+  border-radius: 16px;
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.uc-empty-filter-text {
+  margin: 0;
+  font-size: 14px;
+  color: #4a5878;
+}
+
+.uc-empty-reset-btn {
+  min-height: 40px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid #0b57d0;
+  background-color: #0b57d0;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ------------------------------------------------------------------- Grid */
+.uc-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 34px;
+  align-items: stretch;
+}
+
+/* ------------------------------------------------------- University Cards */
+.uc-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  border-radius: 20px;
+  box-shadow: 0 10px 26px rgba(10, 26, 82, 0.08);
+  overflow: hidden;
+  transition:
+    transform 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.uc-card.uc-card-hidden,
+.uc-prog-card.uc-card-hidden {
+  display: none;
+}
+
+.uc-media-wrap {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.uc-card-media {
+  position: relative;
+  height: 118px;
+  width: 100%;
+  overflow: hidden;
+  background: linear-gradient(135deg, #1a6df0, #0a2a7a);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.uc-media-fallback-icon {
+  width: 34px;
+  height: 34px;
+  color: #0a2a7a;
+}
+
+.uc-media-scrim {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 46%;
+  background: linear-gradient(180deg, rgba(10, 26, 82, 0), rgba(10, 26, 82, 0.35));
+  pointer-events: none;
+}
+
+.uc-online-chip {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 26px;
+  padding: 0 11px;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.92);
+  color: #0b3a8f;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.uc-online-chip-icon {
+  color: #0b57d0;
+  flex-shrink: 0;
+}
+
+.uc-logo-tile {
+  position: absolute;
+  left: 14px;
+  bottom: -24px;
+  z-index: 2;
+  width: 50px;
+  height: 50px;
+  padding: 4px;
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  border-radius: 16px;
+  box-shadow: 0 8px 16px rgba(10, 26, 82, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.uc-logo-img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.uc-logo-code {
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #0a2a7a;
+  text-align: center;
+  word-break: break-word;
+}
+
+.uc-card-body {
+  padding: 32px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.uc-uni-name {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.3px;
+  color: #0b1b4d;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.uc-course-name {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  font-weight: 400;
+  line-height: 1.4;
+  color: #6b7a99;
+}
+
+/* Info Tiles Row */
+.uc-stats-strip {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.uc-stat-tile {
+  flex: 1;
+  min-width: 0;
+  background-color: #f4f7fe;
+  border: 1px solid #e3eafb;
+  border-radius: 14px;
+  padding: 10px 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 3px;
+}
+
+.uc-stat-icon-box {
+  width: 28px;
+  height: 28px;
+  border-radius: 9px;
+  background-color: #e4eeff;
+  color: #0b57d0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.uc-stat-label {
+  margin-top: 3px;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: #6b7a99;
+}
+
+.uc-stat-value {
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #0b1b4d;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.uc-stat-value.is-muted {
+  color: #8a97b3;
+  font-weight: 600;
+}
+
+/* Actions Row */
+.uc-actions-row {
+  margin-top: auto;
+  padding-top: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.uc-view-btn {
+  flex: 1;
+  min-height: 42px;
+  height: 42px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #1a6df0, #0a4bbd);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 8px 16px rgba(11, 87, 208, 0.28);
+  transition: filter 150ms ease;
+}
+
+.uc-counsellor-btn {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  min-height: 42px;
+  border-radius: 999px;
+  border: 1.5px solid #cfdcf6;
+  background-color: #ffffff;
+  color: #0b57d0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  cursor: pointer;
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.uc-counsellor-btn:hover {
+  background-color: #f4f7fd;
+  border-color: #8fb1f5;
+}
+
+.uc-headset-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* ------------------------------------- Single-University Programme Cards */
+.uc-prog-card {
+  display: flex;
+  flex-direction: column;
+  height: 430px;
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  border-radius: 20px;
+  box-shadow: 0 10px 26px rgba(10, 26, 82, 0.08);
+  overflow: hidden;
+  transition:
+    transform 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.uc-prog-hero {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  background-color: #0a1a52;
+  overflow: hidden;
+}
+
+.uc-prog-photo {
+  position: relative;
+  width: 100%;
+  height: 250px;
+  background: linear-gradient(135deg, #1a6df0, #0a2a7a);
+  overflow: hidden;
+}
+
+.uc-prog-photo img {
+  object-fit: cover;
+  object-position: top;
+}
+
+.uc-prog-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    180deg,
+    rgba(8, 18, 60, 0.1) 0%,
+    rgba(8, 18, 60, 0.2) 30%,
+    rgba(10, 26, 82, 0.96) 78%,
+    #0a1a52 100%
+  );
+  pointer-events: none;
+}
+
+.uc-prog-uni-badge {
+  position: absolute;
+  top: 16px;
+  left: 18px;
+  right: 18px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.uc-prog-logo-wrap {
+  width: 42px;
+  height: 42px;
+  padding: 3px;
+  border-radius: 13px;
+  background-color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+}
+
+.uc-prog-logo-img {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.uc-prog-uni-name {
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.25;
+  max-width: 230px;
+  text-shadow: 0 1px 6px rgba(0, 0, 0, 0.4);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.uc-prog-overlay-bottom {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 18px;
+  z-index: 2;
+}
+
+.uc-prog-title {
+  margin: 0;
+  color: #ffffff;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.3px;
+  line-height: 1.22;
+  min-height: 52px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.uc-prog-pills {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: flex-start;
+  gap: 6px;
+  max-height: 28px;
+  overflow: hidden;
+}
+
+.uc-prog-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 28px;
+  min-width: 0;
+  max-width: 100%;
+  padding: 0 12px;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.uc-prog-pill.is-semesters {
+  flex-shrink: 0;
+}
+
+.uc-prog-pill-icon {
+  color: #ffd45a;
+  flex-shrink: 0;
+}
+
+.uc-prog-pill-text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.uc-prog-bottom {
+  background-color: #ffffff;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+@media (min-width: 640px) {
+  .uc-card-media {
+    height: 160px;
+  }
+
+  .uc-logo-tile {
+    left: 18px;
+    bottom: -24px;
+    width: 58px;
+    height: 58px;
+  }
+
+  .uc-card-body {
+    padding: 34px 20px 20px;
+  }
+
+  .uc-uni-name {
+    font-size: 20px;
+  }
+
+  .uc-view-btn {
+    height: 46px;
+    min-height: 46px;
+  }
+
+  .uc-counsellor-btn {
+    width: 46px;
+    height: 46px;
+    min-width: 46px;
+    min-height: 46px;
+  }
+
+  .uc-prog-card {
+    height: 470px;
+  }
+
+  .uc-prog-photo {
+    height: 290px;
+  }
+
+  .uc-prog-title {
+    font-size: 21px;
+  }
+
+  .uc-prog-pills {
+    flex-wrap: nowrap;
+    max-height: none;
+    overflow: hidden;
+  }
+
+  .uc-prog-pill {
+    height: 30px;
+    font-size: 12.5px;
+  }
+}
+
+/* ----------------------------------------------------- Desktop Hover Only */
+@media (hover: hover) {
+  .uc-card:hover,
+  .uc-prog-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 34px rgba(10, 26, 82, 0.14);
+  }
+
+  .uc-view-btn:hover {
+    filter: brightness(0.95);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .uc-card,
+  .uc-prog-card,
+  .uc-view-btn,
+  .uc-counsellor-btn,
+  .uc-mode-chip {
+    transition: none;
+  }
+
+  .uc-card:hover,
+  .uc-prog-card:hover {
+    transform: none;
+  }
+}
+
+/* --------------------------------------------------- Tablet & Desktop (> 768px) */
+@media (min-width: 769px) {
+  .uc-section {
+    padding: 24px 32px 40px;
+  }
+
+  .uc-hero-banner {
+    border-radius: 28px;
+    min-height: 188px;
+    padding: 24px 44px;
+    display: flex;
+    align-items: center;
+  }
+
+  .uc-hero-circle-lg {
+    width: 420px;
+    height: 420px;
+    right: -120px;
+    top: -170px;
+  }
+
+  .uc-hero-circle-sm {
+    display: block;
+    width: 280px;
+    height: 280px;
+    right: -40px;
+    top: -100px;
+  }
+
+  .uc-hero-dots {
+    display: block;
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.13) 1.2px, transparent 1.2px);
+    background-size: 24px 24px;
+    -webkit-mask-image: linear-gradient(90deg, transparent 45%, #000);
+    mask-image: linear-gradient(90deg, transparent 45%, #000);
+  }
+
+  .uc-hero-content {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .uc-breadcrumb ol {
+    font-size: 12.5px;
+    gap: 8px;
+  }
+
+  .uc-breadcrumb-link {
+    min-height: 44px;
+  }
+
+  .uc-hero-title-row {
+    margin-top: 8px;
+    justify-content: flex-start;
+    gap: 14px;
+  }
+
+  .uc-heading {
+    font-size: 52px;
+    letter-spacing: -1.4px;
+  }
+
+  .uc-compare-badge {
+    padding: 6px 12px;
+    font-size: 11.5px;
+  }
+
+  .uc-compare-label-desktop {
+    display: inline;
+  }
+
+  .uc-compare-label-mobile {
+    display: none;
+  }
+
+  .uc-hero-subtitle {
+    margin-top: 8px;
+    font-size: 15px;
+    white-space: normal;
+  }
+
+  .uc-hero-subtitle-suffix {
+    display: inline;
+  }
+
+  .uc-hero-stats {
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+  }
+
+  .uc-hero-stat {
+    padding: 10px 18px;
+    border-radius: 16px;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .uc-hero-stat-value,
+  .uc-hero-stat-value.is-fee {
+    font-size: 20px;
+  }
+
+  .uc-hero-stat-label {
+    font-size: 11px;
+  }
+
+  /* Desktop Toolbar */
+  .uc-toolbar-block {
+    margin-top: 24px;
+    margin-bottom: 24px;
+  }
+
+  .uc-mode-label {
+    display: inline;
+  }
+
+  .uc-mode-chips {
+    gap: 8px;
+  }
+
+  .uc-mode-chip {
+    min-height: 40px;
+    padding: 9px 16px;
+  }
+
+  .uc-help-desktop {
+    display: inline-flex;
+    min-height: 44px;
+    font-size: 13.5px;
+  }
+
+  .uc-mobile-help-row {
+    display: none;
+  }
+
+  .uc-sort-label {
+    display: inline;
+  }
+
+  .uc-sort-pill {
+    background-color: #ffffff;
+    border: 1.5px solid #cfdcff;
+    border-radius: 16px;
+  }
+
+  .uc-sort-select {
+    min-height: 44px;
+    padding: 0 34px 0 14px;
+    border-radius: 16px;
+    font-size: 13.5px;
+  }
+
+  .uc-sort-chevron {
+    right: 11px;
+    width: 16px;
+    height: 16px;
+  }
+
+  /* Grid + Cards on Tablet */
+  .uc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+/* --------------------------------------------------- Desktop (>= 1025px) */
+@media (min-width: 1025px) {
+  .uc-section {
+    padding: 24px 40px 48px;
+  }
+
+  .uc-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+}

@@ -1,0 +1,274 @@
+@import "tailwindcss";
+
+/*
+ * CollegeAll design tokens (Phase 2).
+ * Source: the approved homepage reference screenshot. See
+ * docs/DESIGN_REFERENCE_ANALYSIS.md for how each value was derived and
+ * docs/DESIGN_SYSTEM.md for usage rules.
+ *
+ * Rule: components use these tokens through Tailwind utilities
+ * (bg-primary, text-ink, shadow-card, rounded-card, ...). No raw hex values
+ * or arbitrary colours in components.
+ */
+
+@theme {
+  /* ---------------------------------------------------------------- Fonts */
+  --font-sans:
+    var(--font-poppins), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial,
+    sans-serif;
+
+  /* --------------------------------------------------------- Brand scale */
+  --color-brand-50: #f2f7ff;
+  --color-brand-100: #e0ecff;
+  --color-brand-200: #bcd5ff;
+  --color-brand-300: #8bb6fb;
+  --color-brand-400: #4c8cf0;
+  --color-brand-500: #1f6ae6;
+  --color-brand-600: #0755d9; /* primary royal blue */
+  --color-brand-700: #0647b8;
+  --color-brand-800: #0a3889;
+  --color-brand-900: #08245c; /* navy */
+  --color-brand-950: #061c4a; /* deep navy (footer, CTA) */
+
+  /* ------------------------------------------------------ Semantic colours */
+  --color-primary: var(--color-brand-600);
+  --color-primary-hover: var(--color-brand-700);
+  --color-primary-foreground: #ffffff;
+
+  --color-navy: var(--color-brand-900);
+  --color-navy-deep: var(--color-brand-950);
+
+  --color-accent: #ffc928; /* yellow */
+  --color-accent-hover: #f5b800;
+  --color-accent-soft: #fff5d6;
+  --color-accent-foreground: var(--color-brand-900);
+
+  --color-ink: #0b1b3f; /* body text */
+  --color-ink-strong: var(--color-brand-900); /* headings */
+  --color-ink-muted: #44516f; /* secondary text, 8.3:1 on white */
+  --color-ink-subtle: #5f6c8a; /* captions, 5.2:1 on white */
+  --color-ink-inverse: #ffffff;
+  --color-ink-inverse-muted: #c5d3ef; /* text on navy, 10:1 */
+
+  --color-surface: #ffffff;
+  --color-surface-page: #f5f8fe; /* page background */
+  --color-surface-sky: #eaf3ff; /* light blue */
+  --color-surface-sky-strong: #dfeafc; /* section band (Why choose) */
+  --color-surface-navy: var(--color-brand-950);
+
+  --color-border: #e2e9f5;
+  --color-border-strong: #c7d4ea;
+  --color-divider: #d3ddee;
+  --color-divider-inverse: #2a3f73;
+  --color-skyline: #8fa9e3; /* decorative skyline strokes on navy */
+
+  --color-success: #0e9f5d; /* icons and graphics only (3.4:1 on white) */
+  --color-success-strong: #0b6e40; /* success text, 5.7:1 on success-soft */
+  --color-success-soft: #e4f6ec;
+  --color-danger: #c8261b;
+  --color-danger-soft: #fdecea;
+  --color-warning-soft: #fff5d6;
+
+  /* Brand-only colours: logo mark and social networks. Never for UI states. */
+  --color-logo-red: #f0141e;
+  --color-social-facebook: #1877f2;
+  --color-social-youtube: #ff0033;
+  --color-social-linkedin: #0a66c2;
+  --color-social-instagram: #d62976;
+
+  /* ----------------------------------------------------------- Typography */
+  --text-eyebrow: 0.8125rem;
+  --text-eyebrow--line-height: 1.25rem;
+  --text-eyebrow--letter-spacing: 0.14em;
+  --text-eyebrow--font-weight: 600;
+
+  --text-nav: 0.875rem;
+  --text-nav--line-height: 1.25rem;
+  --text-nav--font-weight: 500;
+
+  --text-display: 4.5rem; /* hero highlight line */
+  --text-display--line-height: 1.05;
+  --text-display--letter-spacing: -0.02em;
+  --text-display--font-weight: 700;
+
+  --text-display-sm: 3.25rem; /* hero lead line */
+  --text-display-sm--line-height: 1.1;
+  --text-display-sm--letter-spacing: -0.015em;
+  --text-display-sm--font-weight: 700;
+
+  --text-h2: 2.25rem; /* section titles */
+  --text-h2--line-height: 1.2;
+  --text-h2--letter-spacing: -0.01em;
+  --text-h2--font-weight: 700;
+
+  --text-h3: 1.25rem; /* card titles */
+  --text-h3--line-height: 1.35;
+  --text-h3--font-weight: 600;
+
+  --text-lead: 1.1875rem; /* hero subtitle */
+  --text-lead--line-height: 1.6;
+  --text-lead--font-weight: 500;
+
+  /* -------------------------------------------------------------- Layout */
+  /* Breakpoints: Tailwind defaults (sm 640, md 768, lg 1024, xl 1280, 2xl 1536)
+     plus xs for small phones (360px), used to fit the header's Apply Now. */
+  --breakpoint-xs: 22.5rem;
+  --container-site: 96rem; /* 1536px max fluid content width */
+  --spacing-header: 3.5rem; /* 56px header height (desktop) */
+  --spacing-header-mobile: 4rem;
+  --spacing-section: 5rem; /* vertical rhythm between sections (desktop) */
+  --spacing-section-mobile: 3rem;
+
+  /* -------------------------------------------------------------- Radius */
+  --radius-control: 0.75rem; /* inputs, small controls */
+  --radius-card: 1rem; /* course, university, benefit cards */
+  --radius-panel: 1.5rem; /* carousel panel, testimonial */
+  --radius-banner: 1.75rem; /* admission CTA */
+
+  /* ------------------------------------------------------------- Shadows */
+  --shadow-card: 0 1px 2px rgb(8 36 92 / 0.05), 0 10px 28px -10px rgb(8 36 92 / 0.16);
+  --shadow-card-hover: 0 2px 4px rgb(8 36 92 / 0.06), 0 18px 36px -12px rgb(8 36 92 / 0.24);
+  --shadow-panel: 0 1px 2px rgb(8 36 92 / 0.04), 0 18px 48px -18px rgb(8 36 92 / 0.22);
+  --shadow-search: 0 14px 36px -14px rgb(7 85 217 / 0.35), 0 1px 2px rgb(8 36 92 / 0.06);
+  --shadow-button: 0 8px 18px -8px rgb(7 85 217 / 0.6);
+  --shadow-header: 0 1px 0 rgb(8 36 92 / 0.06);
+
+  /* -------------------------------------------------------- Aspect ratio */
+  --aspect-course: 19 / 10;
+  --aspect-hero: 1 / 1;
+
+  /* ------------------------------------------------------------ Motion */
+  --animate-fade-in: fade-in 160ms ease-out;
+  --animate-fade-out: fade-out 120ms ease-in;
+  --animate-pop-in: pop-in 180ms cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-sheet-in-right: sheet-in-right 240ms cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-sheet-out-right: sheet-out-right 180ms ease-in;
+  --animate-sheet-in-left: sheet-in-left 240ms cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-sheet-out-left: sheet-out-left 180ms ease-in;
+
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+  }
+  @keyframes fade-out {
+    to {
+      opacity: 0;
+    }
+  }
+  @keyframes pop-in {
+    from {
+      opacity: 0;
+      transform: translate(-50%, -48%) scale(0.97);
+    }
+  }
+  @keyframes sheet-in-right {
+    from {
+      transform: translateX(100%);
+    }
+  }
+  @keyframes sheet-out-right {
+    to {
+      transform: translateX(100%);
+    }
+  }
+  @keyframes sheet-in-left {
+    from {
+      transform: translateX(-100%);
+    }
+  }
+  @keyframes sheet-out-left {
+    to {
+      transform: translateX(-100%);
+    }
+  }
+}
+
+/* ---------------------------------------------------------------- Z-index
+ * Fixed layers. Use the z-* utilities below, never raw numbers. */
+:root {
+  --z-raised: 10;
+  --z-sticky: 30;
+  --z-header: 40;
+  --z-overlay: 50;
+  --z-modal: 60;
+  --z-toast: 70;
+}
+@utility z-raised {
+  z-index: var(--z-raised);
+}
+@utility z-sticky {
+  z-index: var(--z-sticky);
+}
+@utility z-header {
+  z-index: var(--z-header);
+}
+@utility z-overlay {
+  z-index: var(--z-overlay);
+}
+@utility z-modal {
+  z-index: var(--z-modal);
+}
+@utility z-toast {
+  z-index: var(--z-toast);
+}
+
+/* Fluid site container with responsive clamp horizontal gutter. */
+@utility container-site {
+  width: 100%;
+  max-width: min(100%, var(--container-site));
+  margin-inline: auto;
+  padding-inline: clamp(1rem, 2.5vw, 2.5rem);
+}
+
+/* Hero image mask: the large arc on the left edge of the reference photo. */
+@utility mask-hero-arc {
+  clip-path: ellipse(78% 100% at 78% 50%);
+}
+
+/* Hide scrollbars on touch carousels while keeping them scrollable. */
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* -------------------------------------------------------------- Base layer */
+@layer base {
+  html {
+    color-scheme: light;
+    -webkit-text-size-adjust: 100%;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-brand-500);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 1ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 1ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}

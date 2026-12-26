@@ -1,0 +1,284 @@
+/* Our Faculty Section — Desktop & Mobile (< 768px) */
+
+.ufs-section {
+  background-color: #f4f7fd;
+  padding: 24px 0 28px;
+}
+
+.ufs-header {
+  text-align: center;
+  max-width: 640px;
+  margin-inline: auto;
+}
+
+.ufs-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background-color: #e4eeff;
+  color: #0b57d0;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.ufs-title {
+  margin: 10px 0 0;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  color: #0b1b4d;
+}
+
+.ufs-sub-desktop {
+  display: none;
+}
+
+.ufs-sub-mobile {
+  margin: 8px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #55657f;
+}
+
+/* ----------------------------------------------------- Mobile Swipe Row */
+.ufs-track {
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 12px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 4px 16px 10px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.m-sheet .ufs-track {
+  margin-inline: -16px;
+}
+
+.ufs-track::-webkit-scrollbar {
+  display: none;
+}
+
+.ufs-card {
+  position: relative;
+  overflow: hidden;
+  flex: 0 0 196px;
+  width: 196px;
+  height: 262px;
+  scroll-snap-align: start;
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  border-radius: 20px;
+  padding: 20px 14px 16px;
+  box-shadow: 0 10px 26px rgba(10, 26, 82, 0.07);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.ufs-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background: linear-gradient(180deg, #eef5ff 0%, rgba(238, 245, 255, 0) 100%);
+  pointer-events: none;
+}
+
+.ufs-avatar-wrap {
+  position: relative;
+  z-index: 1;
+  width: 76px;
+  height: 76px;
+  border-radius: 999px;
+  border: 3px solid #ffffff;
+  box-shadow: 0 8px 18px rgba(10, 26, 82, 0.14);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.ufs-avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ufs-avatar-wrap.is-placeholder {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.ufs-avatar-silhouette {
+  width: 82%;
+  height: auto;
+  display: block;
+}
+
+.ufs-name {
+  position: relative;
+  z-index: 1;
+  margin: 12px 0 0;
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.28;
+  color: #0b1b4d;
+}
+
+.ufs-role {
+  position: relative;
+  z-index: 1;
+  margin: 6px 0 0;
+  font-size: 12px;
+  line-height: 1.48;
+  color: #55657f;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.ufs-tag {
+  position: relative;
+  z-index: 1;
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 24px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background-color: #fff4d6;
+  border: 1px solid #f3dc9b;
+  color: #8a5a00;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+/* Mobile Pagination Dots */
+.ufs-dots {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.ufs-dot {
+  width: 6px;
+  height: 6px;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background-color: #c5d5f3;
+  cursor: pointer;
+  transition:
+    width 180ms ease,
+    background-color 180ms ease;
+}
+
+.ufs-dot.is-active {
+  width: 20px;
+  background-color: #0b57d0;
+}
+
+/* ------------------------------------------- Desktop (>= 768px) */
+@media (min-width: 768px) {
+  .ufs-section {
+    padding: 52px 0 56px;
+  }
+
+  .ufs-title {
+    font-size: 32px;
+    letter-spacing: -0.7px;
+  }
+
+  .ufs-sub-desktop {
+    display: block;
+    margin: 10px 0 0;
+    font-size: 14.5px;
+    line-height: 1.6;
+    color: #55657f;
+  }
+
+  .ufs-sub-mobile,
+  .ufs-dots {
+    display: none;
+  }
+
+  .ufs-track {
+    margin-top: 32px;
+    max-width: 1120px;
+    margin-inline: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+    overflow: visible;
+    scroll-snap-type: none;
+    gap: 20px;
+    padding: 0;
+  }
+
+  .ufs-card {
+    flex: 0 0 208px;
+    width: 208px;
+    height: 282px;
+    padding: 22px 16px 18px;
+  }
+
+  .ufs-avatar-wrap {
+    width: 84px;
+    height: 84px;
+  }
+
+  .ufs-name {
+    margin-top: 14px;
+    min-height: 38px;
+    font-size: 14.5px;
+    line-height: 1.3;
+  }
+
+  .ufs-role {
+    line-height: 1.5;
+  }
+}
+
+@media (hover: hover) {
+  .ufs-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 34px rgba(10, 26, 82, 0.12);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ufs-card,
+  .ufs-dot {
+    transition: none;
+  }
+
+  .ufs-card:hover {
+    transform: none;
+  }
+}
