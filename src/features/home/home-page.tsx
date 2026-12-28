@@ -13,6 +13,7 @@ import { HomeHeader } from "./components/home-header";
 import { HomeHero } from "./components/home-hero";
 import "./components/home-end-mobile.css";
 import { PopularCoursesSection } from "./components/popular-courses-section";
+import { ProgrammeFinderSection } from "./components/programme-finder-section";
 import { RecruitersSection } from "./components/recruiters-section";
 import { StudentTestimonialsSection } from "./components/student-testimonials-section";
 import { TrustedUniversitiesSection } from "./components/trusted-universities-section";
@@ -44,6 +45,7 @@ export function HomePage() {
         <HomeHero />
         <HeroTrustStrip />
         <PopularCoursesSection courses={topCourses} />
+        <ProgrammeFinderSection />
         <CareerUpgradeSection />
         <WhyCollegeAll />
         {/* <TrustedPartnerSection /> */}

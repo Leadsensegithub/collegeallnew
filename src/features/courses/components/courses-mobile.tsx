@@ -258,8 +258,7 @@ export function CoursesMobile({
                       src={course.thumbnail}
                       alt={`${course.universityName} campus`}
                       fill
-                      unoptimized
-                      sizes="100vw"
+                      sizes="(max-width: 639px) 100vw, 50vw"
                       className="object-cover object-center"
                     />
                     <div className="m-crs-card-media-scrim" aria-hidden="true" />
@@ -286,7 +285,7 @@ export function CoursesMobile({
                             alt={`${course.universityName} logo`}
                             width={16}
                             height={16}
-                            unoptimized
+                            sizes="16px"
                             className="size-full object-contain"
                           />
                         </span>

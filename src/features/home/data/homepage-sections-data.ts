@@ -86,6 +86,26 @@ export const HOMEPAGE_TESTIMONIALS: readonly HomepageTestimonialItem[] = [
   },
 ];
 
+/** Deduplicates testimonial records by id and normalized student name + programme. */
+export function getUniqueHomepageTestimonials(
+  items: readonly HomepageTestimonialItem[] = HOMEPAGE_TESTIMONIALS,
+): readonly HomepageTestimonialItem[] {
+  const seenIds = new Set<string>();
+  const seenSignatures = new Set<string>();
+  const unique: HomepageTestimonialItem[] = [];
+
+  for (const item of items) {
+    const idKey = item.id.trim().toLowerCase();
+    const signatureKey = `${item.name.trim().toLowerCase()}::${item.programme.trim().toLowerCase()}`;
+    if (seenIds.has(idKey) || seenSignatures.has(signatureKey)) continue;
+    seenIds.add(idKey);
+    seenSignatures.add(signatureKey);
+    unique.push(item);
+  }
+
+  return unique;
+}
+
 export interface TrustedUniversityLogoItem {
   readonly id: string;
   readonly name: string;

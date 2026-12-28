@@ -193,10 +193,7 @@
 }
 
 .uvs-featured-img {
-  width: 100%;
-  height: 100%;
   object-fit: cover;
-  display: block;
 }
 
 .uvs-thumb-fallback {
@@ -345,10 +342,7 @@
 }
 
 .uvs-side-thumb-img {
-  width: 100%;
-  height: 100%;
   object-fit: cover;
-  display: block;
 }
 
 .uvs-side-copy {

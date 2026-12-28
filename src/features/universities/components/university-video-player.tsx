@@ -88,9 +88,9 @@ export function UniversityVideoPlayer({ items }: UniversityVideoPlayerProps) {
                 <Image
                   src={`https://i.ytimg.com/vi/${featured.id}/hqdefault.jpg`}
                   alt={featured.title}
-                  width={700}
-                  height={394}
+                  fill
                   loading="lazy"
+                  sizes="(max-width: 1023px) 100vw, 700px"
                   onError={() => markThumbFailed(featured.id)}
                   className="uvs-featured-img"
                 />
@@ -136,9 +136,9 @@ export function UniversityVideoPlayer({ items }: UniversityVideoPlayerProps) {
                   <Image
                     src={`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`}
                     alt={video.title}
-                    width={194}
-                    height={110}
+                    fill
                     loading="lazy"
+                    sizes="194px"
                     onError={() => markThumbFailed(video.id)}
                     className="uvs-side-thumb-img"
                   />

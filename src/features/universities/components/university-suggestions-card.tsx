@@ -8,6 +8,7 @@ import { UniversityCampusMedia, UniversityLogoImage } from "@/components/ui/univ
 import { getUniversityMedia } from "@/lib/university-media";
 
 import { resolveUniversityDestinationHref } from "../data/catalog";
+import { getUniversityClassificationLabel } from "../data/universities-data";
 import type { UniversitySuggestionItem } from "../data/suggestions-data";
 
 interface UniversitySuggestionsCardProps {
@@ -29,6 +30,7 @@ export function UniversitySuggestionsCard({
     hasOnline,
   } = item;
   const media = getUniversityMedia(university);
+  const classificationLabel = getUniversityClassificationLabel(university);
   const universityHref = resolveUniversityDestinationHref(university);
   const levelBadges = [
     ...(hasUg ? ["UG"] : []),
@@ -64,11 +66,11 @@ export function UniversitySuggestionsCard({
           imageClassName="transition-transform duration-300 group-hover:scale-105"
         />
 
-        {/* Verified University Type Pill */}
+        {/* Verified Institution Classification Pill */}
         <div className="relative z-10 flex flex-wrap items-center gap-1.5 p-3">
-          {university.universityType ? (
+          {classificationLabel ? (
             <Badge variant="accent" className="shadow-xs">
-              {university.universityType}
+              {classificationLabel}
             </Badge>
           ) : null}
           {hasOnline ? (
@@ -93,7 +95,7 @@ export function UniversitySuggestionsCard({
 
         <span className="mb-0.5 inline-flex items-center gap-1 rounded-full border border-border bg-surface-sky px-2.5 py-1 text-[0.6875rem] font-semibold text-navy shadow-xs">
           <BookOpen aria-hidden="true" className="size-3 text-primary" />
-          {programCount} {programCount === 1 ? "Programme" : "Programmes"}
+          {programCount} {programCount === 1 ? "Programme Offered" : "Programmes Offered"}
         </span>
       </div>
 
@@ -136,11 +138,11 @@ export function UniversitySuggestionsCard({
           </p>
         ) : null}
 
-        {/* Explore University CTA */}
+        {/* View University Details CTA */}
         <div className="mt-auto pt-4">
           <Button asChild variant="navy" size="md" className="w-full justify-between px-5">
             <Link href={universityHref}>
-              Explore University <ArrowRight aria-hidden="true" className="size-4" />
+              View University Details <ArrowRight aria-hidden="true" className="size-4" />
             </Link>
           </Button>
         </div>

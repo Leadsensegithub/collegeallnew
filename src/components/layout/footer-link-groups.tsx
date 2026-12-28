@@ -21,7 +21,7 @@ export function FooterLinkGroups({ groups, specializations = [] }: FooterLinkGro
   const baseId = useId();
   const [openMap, setOpenMap] = useState<Record<string, boolean>>(() => ({
     ...(groups[0]?.title ? { [groups[0].title]: true } : {}),
-    Specializations: true,
+    Specialisations: true,
   }));
 
   function handleToggle(title: string) {
@@ -109,25 +109,25 @@ export function FooterLinkGroups({ groups, specializations = [] }: FooterLinkGro
         >
           <div className="ca-footer-col-head">
             <h2 id={`${baseId}-heading-specializations`} className="ca-footer-col-heading">
-              Specializations
+              Specialisations
             </h2>
             <span aria-hidden="true" className="ca-footer-col-bar" />
           </div>
 
           <button
             type="button"
-            aria-expanded={Boolean(openMap["Specializations"])}
+            aria-expanded={Boolean(openMap["Specialisations"])}
             aria-controls={`${baseId}-panel-specializations`}
-            onClick={() => handleToggle("Specializations")}
+            onClick={() => handleToggle("Specialisations")}
             className="ca-footer-acc-trigger"
           >
-            <span>Specializations</span>
+            <span>Specialisations</span>
             <ChevronDown
               aria-hidden="true"
               size={20}
               strokeWidth={2}
               className={
-                openMap["Specializations"]
+                openMap["Specialisations"]
                   ? "ca-footer-acc-chevron is-open"
                   : "ca-footer-acc-chevron"
               }
@@ -136,7 +136,7 @@ export function FooterLinkGroups({ groups, specializations = [] }: FooterLinkGro
 
           <div
             id={`${baseId}-panel-specializations`}
-            data-open={openMap["Specializations"] ? "true" : "false"}
+            data-open={openMap["Specialisations"] ? "true" : "false"}
             className="ca-footer-acc-panel"
           >
             <div className="ca-footer-acc-inner">

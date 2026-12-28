@@ -94,7 +94,6 @@ export function CourseCatalogCard({
             src={cardImage}
             alt=""
             fill
-            unoptimized
             sizes="(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
             className="object-cover brightness-[0.86] saturate-[0.8]"
             style={{ objectPosition: "center 40%" }}
@@ -122,9 +121,8 @@ export function CourseCatalogCard({
               src={resolvedCrestLogo}
               alt={`${universityName} logo`}
               fill
-              unoptimized
               sizes="44px"
-              className="object-cover"
+              className="object-contain p-1"
             />
           </span>
         ) : null}

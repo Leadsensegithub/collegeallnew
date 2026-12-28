@@ -359,10 +359,10 @@ export const DOCTORATE_PROGRAMS: DoctorateProgram[] = [
         },
         {
           stepNumber: "03",
-          title: "Sharpen Your Expertise Through Specializations",
+          title: "Sharpen Your Expertise Through Specialisations",
           points: [
-            "Grasp essential and in-depth insights through specialization courses.",
-            "Choose from 2 industry-relevant specializations.",
+            "Grasp essential and in-depth insights through specialisation courses.",
+            "Choose from 2 industry-relevant specialisations.",
           ],
         },
         {
@@ -607,7 +607,7 @@ export const DOCTORATE_PROGRAMS: DoctorateProgram[] = [
     mode: "Online",
     duration: "36 Months",
     registrationFee: 25000,
-    specializations: ["Specialization can be chosen on your own"],
+    specializations: ["Specialisation can be chosen on your own"],
     totalFee: 600000,
     unlabeledFee: 300000,
     accreditation: ["ACBSP", "QAHE", "MFHEA"],

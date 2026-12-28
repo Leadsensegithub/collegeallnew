@@ -204,7 +204,7 @@ export function CourseGroupView({ course }: CourseGroupViewProps) {
                           universityName={programme.universityName}
                           universityShortName={programme.universityShortName}
                           sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 25vw"
-                          priority={defaultIndex < 3}
+                          priority={defaultIndex === 0}
                           showBottomOverlay={false}
                           imageClassName="object-center"
                         />
@@ -282,7 +282,7 @@ export function CourseGroupView({ course }: CourseGroupViewProps) {
                       universityName={programme.universityName}
                       universityShortName={programme.universityShortName}
                       sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 25vw"
-                      priority={defaultIndex < 3}
+                      priority={defaultIndex === 0}
                       showBottomOverlay={false}
                       imageClassName="object-center"
                     />

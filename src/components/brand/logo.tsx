@@ -60,8 +60,8 @@ export function Logo({
       width={1200}
       height={400}
       alt={brand.alt}
-      unoptimized
-      priority={priority ?? false}
+      sizes="180px"
+      preload={priority ?? false}
       className={cn("h-auto w-auto object-contain object-left", UNIVERSITY_HEIGHTS[size])}
     />
   ) : (
@@ -71,7 +71,7 @@ export function Logo({
       height={LOGOS[variant].height}
       alt={resolvedHref ? "CollegeAll home" : "CollegeAll"}
       unoptimized
-      priority={priority ?? false}
+      preload={priority ?? false}
       className={cn("w-auto", HEIGHTS[size])}
     />
   );

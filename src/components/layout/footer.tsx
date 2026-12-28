@@ -79,10 +79,13 @@ const ONLINE_MBA_FALLBACK_LINKS: readonly NavLink[] = [
 ];
 
 const UNIVERSITIES_FALLBACK_LINKS: readonly NavLink[] = [
-  { label: "LIBA", href: "/universities/liba/" },
-  { label: "Amrita University", href: "/universities/amrita-university/" },
+  { label: "Loyola Institute of Business Administration (LIBA)", href: "/universities/liba/" },
+  { label: "Amrita Vishwa Vidyapeetham", href: "/universities/amrita-university/" },
   { label: "Bharathidasan University", href: "/universities/bharathidasan-university/" },
-  { label: "Hindustan University", href: "/universities/hindustan-university/" },
+  {
+    label: "Hindustan Institute of Technology and Science (HITS)",
+    href: "/universities/hindustan-university/",
+  },
 ];
 
 const PROGRAMMES_LINKS: readonly NavLink[] = [
@@ -94,7 +97,8 @@ const PROGRAMMES_LINKS: readonly NavLink[] = [
 
 const COMPANY_LINKS: readonly NavLink[] = [
   { label: "About Us", href: "/about-us/" },
-  { label: "Admission Guide", href: "/admission-guide/" },
+  { label: "Scholarships", href: "/scholarship/" },
+  { label: "Admission Guidance", href: "/admission-guide/" },
   { label: "Career Guidance", href: "/career-guidance/" },
   { label: "Student Support", href: "/student-support/" },
   { label: "Contact Us", href: "/contact-us/" },
@@ -130,7 +134,7 @@ function buildUniversitiesGroup(): FooterLinkGroup {
   const links: readonly NavLink[] =
     UNIVERSITIES_CATALOG.length > 0
       ? UNIVERSITIES_CATALOG.slice(0, 4).map((university) => ({
-          label: university.slug === "liba" ? university.shortName : university.name,
+          label: university.name,
           href: resolveUniversityDestinationHref(university),
         }))
       : UNIVERSITIES_FALLBACK_LINKS;
@@ -243,7 +247,7 @@ export function Footer({ groups, specializations, legal = LEGAL_LINKS, className
             </div>
           </div>
 
-          {/* Right Area: 4 Link Columns on top + Specializations grid underneath (Desktop) / 5 Accordions (Mobile) */}
+          {/* Right Area: 4 Link Columns on top + Specialisations grid underneath (Desktop) / 5 Accordions (Mobile) */}
           <FooterLinkGroups groups={resolvedGroups} specializations={resolvedSpecializations} />
         </div>
       </div>

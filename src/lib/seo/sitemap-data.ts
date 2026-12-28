@@ -29,6 +29,7 @@ const STATIC_PUBLIC_ROUTES: readonly SitemapEntrySpec[] = [
   { path: "/", changeFrequency: "weekly", priority: 1.0 },
   { path: "/universities/", changeFrequency: "weekly", priority: 0.9 },
   { path: "/courses/", changeFrequency: "weekly", priority: 0.9 },
+  { path: "/scholarship/", changeFrequency: "weekly", priority: 0.85 },
   { path: "/about-us/", changeFrequency: "monthly", priority: 0.7 },
   { path: "/admission-guide/", changeFrequency: "monthly", priority: 0.7 },
   { path: "/career-guidance/", changeFrequency: "monthly", priority: 0.7 },
@@ -81,9 +82,9 @@ async function collectSitemapEntries(): Promise<readonly SitemapEntrySpec[]> {
     }
   }
 
-  // Grouped course comparison pages (/courses/<course-slug>/)
+  // Grouped course comparison & category landing pages (/courses/<course-slug>/)
   for (const grouped of GROUPED_COURSES) {
-    if (grouped.programmes.length <= 1) continue;
+    if (grouped.programmes.length === 0) continue;
     if (!isIndexable({ slug: grouped.slug, published: true })) continue;
     entries.push({
       path: `/courses/${grouped.slug}/`,

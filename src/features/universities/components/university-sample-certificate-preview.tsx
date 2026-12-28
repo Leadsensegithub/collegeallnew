@@ -59,7 +59,7 @@ export function UniversitySampleCertificatePreview({
             width={860}
             height={600}
             loading="lazy"
-            unoptimized
+            sizes="(max-width: 768px) 100vw, 480px"
             className="usc-cert-img"
           />
         </button>
@@ -88,7 +88,7 @@ export function UniversitySampleCertificatePreview({
               alt={alt}
               width={860}
               height={600}
-              unoptimized
+              sizes="(max-width: 900px) 92vw, 860px"
               className="usc-lightbox-img"
             />
           </div>

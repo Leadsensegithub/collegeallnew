@@ -126,7 +126,6 @@ export function UniversityTestimonialsSection({
                         alt={item.name}
                         fill
                         sizes="48px"
-                        unoptimized
                         className="utest-avatar-img"
                       />
                     ) : (

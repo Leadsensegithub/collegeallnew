@@ -54,7 +54,7 @@ function StudentAvatar({
         alt={story.name}
         width={40}
         height={40}
-        unoptimized
+        sizes="40px"
         onError={() => setImageError(true)}
         className="uss-avatar-img"
       />

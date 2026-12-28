@@ -10,7 +10,7 @@ interface PartnerHighlightItem {
 
 const TRUSTED_PARTNER_HIGHLIGHTS: readonly PartnerHighlightItem[] = [
   {
-    title: "UGC & AICTE Approved Programs",
+    title: "UGC & AICTE Approved Programmes",
     subtitle: "100% Verified & Trusted",
     icon: Award,
   },

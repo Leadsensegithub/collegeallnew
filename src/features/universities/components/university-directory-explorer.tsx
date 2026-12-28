@@ -118,7 +118,7 @@ export function UniversityDirectoryExplorer({
               <UniversityGridCard
                 key={university.id}
                 university={university}
-                priority={index < 4}
+                priority={index < 2}
                 onViewDetails={handleViewDetails}
               />
             ))}

@@ -47,7 +47,7 @@ export function AdmissionGuidePage() {
           headingHighlight="Starts Here"
           description="Understand the admission process, prepare your documents and take your next step towards the right university."
           image={{
-            src: "/images/universities/amrita-campus.webp",
+            src: "/images/universities/amrita/campus.webp",
             alt: "Recognised university campus building against clear blue sky",
             objectPositionClass: "object-center",
           }}

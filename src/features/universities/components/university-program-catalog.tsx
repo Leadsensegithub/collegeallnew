@@ -87,7 +87,7 @@ export function UniversityProgramCatalog({
               className="pointer-events-none absolute top-1/2 left-3.5 size-4 -translate-y-1/2 text-ink-subtle"
             />
             <label htmlFor="university-course-filter" className="sr-only">
-              Search courses or specializations
+              Search courses or specialisations
             </label>
             <input
               id="university-course-filter"
@@ -116,7 +116,7 @@ export function UniversityProgramCatalog({
       </div>
 
       <h2 id="courses-heading" className="sr-only">
-        Programs &amp; Fee Catalog ({filteredPrograms.length})
+        Programmes &amp; Fee Catalog ({filteredPrograms.length})
       </h2>
 
       {filteredPrograms.length === 0 ? (

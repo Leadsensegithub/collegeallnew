@@ -13,7 +13,7 @@ export async function generateMetadata({
   const isFiltered = hasActiveListingParams(params);
 
   return buildMetadata({
-    title: "Universities — Find the University That Fits Your Future",
+    title: "Universities — Find the University That Matches Your Goals",
     description:
       "Explore recognised partner universities in Tamil Nadu and across India, filter by location or study mode, and compare official options on CollegeAll.",
     path: "/universities/",

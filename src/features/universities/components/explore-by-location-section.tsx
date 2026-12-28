@@ -38,7 +38,7 @@ export function ExploreByLocationSection({
               id="explore-by-location-title"
               className="mt-1 text-xl font-bold text-ink-strong sm:text-2xl"
             >
-              Browse Universities Across Verified States & Cities
+              Explore Universities by Location
             </h2>
             <p className="mt-1 text-sm text-ink-muted">
               Select a state or city below to filter the university discovery grid immediately.

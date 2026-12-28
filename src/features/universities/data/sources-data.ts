@@ -293,7 +293,7 @@ export const UNIVERSITY_PROFILES: readonly UniversityProfile[] = [
     heroBadgeText: "NAAC 'A+' State Public University",
     campusAddress: "Palkalaiperur, Tiruchirappalli - 620 024, Tamil Nadu, India",
     detailedOverview:
-      "Established in February 1982 and named after the revolutionary Tamil poet Bharathidasan, Bharathidasan University is a state public university in Tiruchirappalli offering undergraduate, postgraduate, and research programs across management, arts, economics, and humanities.",
+      "Established in February 1982 and named after the revolutionary Tamil poet Bharathidasan, Bharathidasan University is a state public university in Tiruchirappalli offering undergraduate, postgraduate, and research programmes across management, arts, economics, and humanities.",
     recognitionAndAccreditation: [
       "NAAC Accredited with 'A+' Grade",
       "State Public University (Est. 1982)",
@@ -302,7 +302,7 @@ export const UNIVERSITY_PROFILES: readonly UniversityProfile[] = [
     learningModesSummary:
       "Online UG & PG tracks (Online BBA, Online BA English, Online MBA) alongside 2-year annual-fee MA programmes; one-time ₹500 registration fee applies separately across all programmes.",
     keyMetrics: [
-      { label: "University Programs", value: "150+" },
+      { label: "University Programmes", value: "150+" },
       { label: "Students", value: "25,000+" },
       { label: "NAAC Grade", value: "A+" },
       { label: "Affiliated Colleges", value: "140+" },
@@ -313,10 +313,10 @@ export const UNIVERSITY_PROFILES: readonly UniversityProfile[] = [
     officialTitle: "Hindustan Institute of Technology and Science — Online Degree Programs",
     primarySourceUrl: "https://hindustan.collegeall.in/",
     verifiedOn: VERIFIED_ON,
-    heroBadgeText: "Top 100 NIRF Ranked Deemed University",
+    heroBadgeText: "Top 100 NIRF Ranked · Deemed-to-be University",
     campusAddress: "Rajiv Gandhi Salai (OMR), Padur, Chennai - 603103, Tamil Nadu, India",
     detailedOverview:
-      "Hindustan Institute of Technology and Science (Hindustan University) offers UGC-entitled Online UG and PG degree programs tailored for working professionals, fresh graduates, and entrepreneurs through 24x7 LMS access, live classes, and recorded lectures.",
+      "Hindustan Institute of Technology and Science (HITS) offers UGC-entitled Online UG and PG degree programmes tailored for working professionals, fresh graduates, and entrepreneurs through 24x7 LMS access, live classes, and recorded lectures.",
     recognitionAndAccreditation: [
       "UGC-Entitled Online Degrees",
       "Top 100 NIRF Ranked",
@@ -564,7 +564,7 @@ export const UNIVERSITY_PROFILES: readonly UniversityProfile[] = [
       {
         name: "Cambridge University Press",
         alt: "Cambridge University Press logo",
-        logo: "/images/training-partners/cambridge-university-press.svg",
+        logo: "/images/industry-partners/cambridge-university-press.svg",
       },
       {
         name: "CADD Centre",
@@ -698,32 +698,6 @@ export const UNIVERSITY_PROFILES: readonly UniversityProfile[] = [
         },
       ],
     },
-    studentStories: [
-      {
-        name: "Aarav R.",
-        programme: "MBA · Business Analytics",
-        quote:
-          "The MBA program gave me the flexibility to learn while working. Faculty is top-notch, and the curriculum is genuinely industry-relevant. I got promoted within 6 months of graduating.",
-      },
-      {
-        name: "Sneha P.",
-        programme: "BBA · Marketing",
-        quote:
-          "As a working professional, I needed flexibility. Amrita Online exceeded every expectation. The LMS is excellent, and support is always available when you need it.",
-      },
-      {
-        name: "Rahul K.",
-        programme: "MCA · Data Science",
-        quote:
-          "The MCA program helped me transition into a data science role. Hands-on projects and expert mentorship made all the difference. Highly recommended.",
-      },
-      {
-        name: "Meera I.",
-        programme: "M.Com — Finance",
-        quote:
-          "I chose Amrita for its reputation and UGC recognition. The program was rigorous yet flexible — I balanced my job and studies seamlessly.",
-      },
-    ],
   },
   ...DOCTORATE_UNIVERSITY_PROFILES,
 ];

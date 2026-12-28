@@ -336,7 +336,7 @@ export function ApplyEnquiryDialog({
     submittedState?.universityName ||
     defaultCourse ||
     defaultUniversity ||
-    "your preferred program";
+    "your preferred programme";
 
   return (
     <SplitNavyModal

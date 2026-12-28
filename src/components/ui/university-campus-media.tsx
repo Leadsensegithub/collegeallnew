@@ -1,7 +1,7 @@
 "use client";
 
 import { Landmark } from "lucide-react";
-import Image from "next/image";
+import { OptimizedPicture } from "@/components/ui/optimized-picture";
 import { useState } from "react";
 
 import { cn } from "@/utils/cn";
@@ -57,7 +57,7 @@ export function UniversityCampusMedia({
   alt,
   sizes = DEFAULT_SIZES,
   priority = false,
-  blurDataURL,
+  blurDataURL: _blurDataURL,
   imageClassName,
   showBottomOverlay = true,
 }: UniversityCampusMediaProps) {
@@ -103,14 +103,13 @@ export function UniversityCampusMedia({
 
   return (
     <div className="absolute inset-0 bg-[#e8f0ff]">
-      <Image
+      <OptimizedPicture
         src={resolvedSrc!}
         alt={alt ?? `${universityName} campus`}
         fill
-        quality={85}
-        priority={priority}
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : undefined}
         sizes={sizes}
-        {...(blurDataURL ? { placeholder: "blur" as const, blurDataURL } : {})}
         onError={() => setFailedSrc(resolvedSrc ?? null)}
         className={cn("object-cover object-center", imageClassName)}
       />
@@ -159,12 +158,11 @@ export function UniversityLogoImage({
   }
 
   return (
-    <Image
+    <OptimizedPicture
       src={resolvedSrc!}
       alt={`${universityName} logo`}
       width={width}
       height={height}
-      quality={85}
       sizes={sizes}
       onError={() => setFailedSrc(resolvedSrc ?? null)}
       className={cn("h-auto max-h-full w-auto max-w-full object-contain", imageClassName)}

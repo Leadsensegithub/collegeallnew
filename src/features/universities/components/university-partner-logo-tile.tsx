@@ -36,7 +36,6 @@ export function PartnerLogoTile({
         fill
         sizes={imageSizes}
         loading="lazy"
-        unoptimized
         onError={() => setFailedSrc(logoSrc)}
         className="up-tile-img"
       />

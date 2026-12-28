@@ -19,8 +19,7 @@ export function EducationJourneyBanner() {
             alt="University campus building surrounded by greenery"
             width={1360}
             height={600}
-            unoptimized
-            sizes="(min-width: 102px) 42vw, 70vw"
+            sizes="(min-width: 1024px) 42vw, 1px"
             className="h-60 w-full object-cover object-center"
           />
           <svg

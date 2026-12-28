@@ -208,19 +208,23 @@
   background: linear-gradient(115deg, #4a2fb0, #8a62e8);
 }
 
-.hp-rec-panel-photo {
+.hp-rec-panel-photo-wrap {
   position: absolute;
   right: 12px;
   bottom: 0;
   width: 104px;
   height: 100%;
-  object-fit: cover;
-  object-position: center top;
-  opacity: 0.92;
+  overflow: hidden;
   border-top-left-radius: 12px;
   mask-image: linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.72) 28%, #000 100%);
   pointer-events: none;
   z-index: 1;
+}
+
+.hp-rec-panel-photo {
+  object-fit: cover;
+  object-position: center top;
+  opacity: 0.92;
 }
 
 .hp-rec-panel-inner {
@@ -310,7 +314,7 @@
 }
 
 .hp-rec-top-pill-gold {
-  color: #c98200;
+  color: #9a5a00;
   margin-right: 4px;
 }
 
@@ -601,14 +605,12 @@
     clip-path: polygon(0 0, 100% 0, calc(100% - 56px) 100%, 0 100%);
   }
 
-  .hp-rec-panel-photo {
+  .hp-rec-panel-photo-wrap {
     left: 262px;
     right: auto;
     bottom: 0;
     width: 210px;
     height: 100%;
-    object-fit: cover;
-    object-position: center top;
     border-top-left-radius: 16px;
   }
 

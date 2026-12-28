@@ -9,18 +9,18 @@ const COLLAGE_CAMPUSES = [
     label: "Chennai · LIBA",
   },
   {
-    src: "/images/universities/bharathidasan.webp",
+    src: "/images/universities/bharathidasan-university/campus.webp",
     alt: "Bharathidasan University campus in Tiruchirappalli",
     label: "Tiruchirappalli · BDU",
   },
   {
-    src: "/images/universities/amrita-campus.webp",
-    alt: "Amrita University campus in Coimbatore",
+    src: "/images/universities/amrita/campus.webp",
+    alt: "Amrita Vishwa Vidyapeetham campus in Coimbatore",
     label: "Coimbatore · Amrita",
   },
   {
-    src: "/images/universities/hindustan-campus.webp",
-    alt: "Hindustan University campus in Chennai",
+    src: "/images/universities/hindustan-university/campus.webp",
+    alt: "Hindustan Institute of Technology and Science (HITS) campus in Chennai",
     label: "Chennai · Hindustan",
   },
 ] as const;
@@ -63,14 +63,14 @@ export function SuggestionsHero() {
           <div>
             <p className="inline-flex items-center gap-1.5 rounded-full bg-accent px-3 py-1 text-xs font-bold text-accent-foreground shadow-xs">
               <Sparkles aria-hidden="true" className="size-3.5" />
-              CollegeAll University Discovery
+              Explore Universities with CollegeAll
             </p>
 
             <h1
               id="suggestions-hero-title"
               className="mt-2.5 text-[clamp(1.625rem,2.7vw,2.375rem)] leading-[1.12] font-bold tracking-tight text-ink-inverse"
             >
-              Find the University That Fits Your <span className="text-accent">Future.</span>
+              Find the University That Matches Your <span className="text-accent">Goals.</span>
             </h1>
 
             <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-inverse-muted sm:text-[0.9375rem]">

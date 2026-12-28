@@ -35,21 +35,21 @@ export const AMRITA_PROGRAMS: readonly ProgramRecord[] = [
     duration: "2 Years / 4 Semesters (Max 4 Years)",
     semesterCount: 4,
     overview:
-      "UGC-entitled, NAAC A++ accredited Online MBA from Amrita Vishwa Vidyapeetham offering 11 industry-aligned specializations (including tracks in collaboration with Grant Thornton) with Zero Cost EMI starting from ₹7,792/month.",
+      "UGC-entitled, NAAC A++ accredited Online MBA from Amrita Vishwa Vidyapeetham offering 11 industry-aligned specialisations (including tracks in collaboration with Grant Thornton) with Zero Cost EMI starting from ₹7,792/month.",
     highlights: [
-      "11 Industry-Aligned Specializations (incl. Grant Thornton Tracks)",
+      "11 Industry-Aligned Specialisations (incl. Grant Thornton Tracks)",
       "Starting Fee ₹44,500 / Semester (Gen. Mgmt: ₹1,78,000 Total)",
       "Zero Cost EMI from ₹7,792 / month",
       "No Entrance Exam Required (CAT/MAT/GMAT Exempt)",
     ],
     verifiedPerSemesterTuition: 44500,
     verifiedTotalTuition: 178000,
-    tuitionSummaryText: "₹1,78,000 – ₹2,60,000 (₹44,500 – ₹65,000 / Semester by Specialization)",
+    tuitionSummaryText: "₹1,78,000 – ₹2,60,000 (₹44,500 – ₹65,000 / Semester by Specialisation)",
     emiStartingPerMonth: 7792,
     emiSummaryText:
-      "Zero Cost EMI from ₹7,792 / month (varies by specialization up to ₹11,292 / mo)",
+      "Zero Cost EMI from ₹7,792 / month (varies by specialisation up to ₹11,292 / mo)",
     curriculumStatusNote:
-      "Course modules are organized under each of the 11 specialization tracks below; check individual specialization cards for the full subject list.",
+      "Course modules are organised under each of the 11 specialisation tracks below; check individual specialisation cards for the full subject list.",
     sourceUrl: AMRITA_MBA,
     verifiedOn: VERIFIED_ON,
   },
@@ -65,9 +65,9 @@ export const AMRITA_PROGRAMS: readonly ProgramRecord[] = [
     duration: "2 Years / 4 Semesters",
     semesterCount: 4,
     overview:
-      "UGC-entitled Online MCA designed for working professionals with specializations in AI & Machine Learning and Cyber Security & AI, integrated Python Institute and Google Cloud certifications, and 500+ hiring partners.",
+      "UGC-entitled Online MCA designed for working professionals with specialisations in AI & Machine Learning and Cyber Security & AI, integrated Python Institute and Google Cloud certifications, and 500+ hiring partners.",
     highlights: [
-      "Specializations in AI & ML and Cyber Security & AI",
+      "Specialisations in AI & ML and Cyber Security & AI",
       "Integrated Python Institute (PCEP/PCAP) & Google Cloud (GCCF) Prep",
       "Fee: ₹47,750 / Semester · ₹1,91,000 Total (per /mca/ table)*",
       "Zero Cost EMI (6 Months) from ₹7,958 / month",
@@ -90,7 +90,7 @@ export const AMRITA_PROGRAMS: readonly ProgramRecord[] = [
     emiStartingPerMonth: 7958,
     emiSummaryText: "Zero Cost EMI (6 Months) from ₹7,958 / month",
     curriculumStatusNote:
-      "Core specialization modules are listed under Specializations; contact Amrita Online admissions for the semester-wise MCA syllabus sheet.",
+      "Core specialisation modules are listed under Specialisations; contact Amrita Online admissions for the semester-wise MCA syllabus sheet.",
     sourceUrl: AMRITA_MCA,
     verifiedOn: VERIFIED_ON,
   },
@@ -106,7 +106,7 @@ export const AMRITA_PROGRAMS: readonly ProgramRecord[] = [
     duration: "2 Years / 4 Semesters",
     semesterCount: 4,
     overview:
-      "UGC-entitled Online M.Com offering 9 elective specialization streams across accounting, ERP, fintech, taxation, and corporate finance, alongside integrated Zoho Books, EY FAAS, and KPMG Digital Finance certifications.",
+      "UGC-entitled Online M.Com offering 9 elective specialisation streams across accounting, ERP, fintech, taxation, and corporate finance, alongside integrated Zoho Books, EY FAAS, and KPMG Digital Finance certifications.",
     highlights: [
       "9 Elective Streams Across Accounting, Finance & Taxation",
       "Certifications from Zoho Books, EY FAAS & KPMG Digital Finance",
@@ -153,7 +153,7 @@ export const AMRITA_PROGRAMS: readonly ProgramRecord[] = [
       "Benchmarked with CPA, USA",
       "Complete 4-Semester Curriculum with Excel & Tally Labs",
       "Zoho Books, EY FAAS (IFRS/Ind-AS/US GAAP) & KPMG Certifications",
-      "₹30,000 / Semester · ₹1,20,000 Total Program Fee",
+      "₹30,000 / Semester · ₹1,20,000 Total Programme Fee",
     ],
     industryCertifications: [
       "Zoho Books Certified Accounting Professionals",
@@ -191,9 +191,9 @@ export const AMRITA_PROGRAMS: readonly ProgramRecord[] = [
     duration: "3 Years / 6 Semesters (Flexible up to 6 Years)*",
     semesterCount: 6,
     overview:
-      "UGC-entitled Online BBA equipping learners with core management, finance, marketing, and business analytics skills across five specializations with flexible self-paced completion up to 6 years.",
+      "UGC-entitled Online BBA equipping learners with core management, finance, marketing, and business analytics skills across five specialisations with flexible self-paced completion up to 6 years.",
     highlights: [
-      "5 Industry Specializations (incl. Banking & FinTech, Analytics)",
+      "5 Industry Specialisations (incl. Banking & FinTech, Analytics)",
       "₹23,500 / Semester (General Management Track; 6 Semesters = ₹1,41,000)",
       "Zero Cost EMI from ₹4,375 / month",
       "3-Year Diploma Holders Also Eligible",
@@ -278,7 +278,7 @@ export const AMRITA_PROGRAMS: readonly ProgramRecord[] = [
     highlights: [
       "3 Career Streams + Tally Lab, Internship & Viva",
       "Certifications from Oracle EBS, NISM, NSE (NCFM) & Amazon",
-      "₹20,000 / Semester · ₹1,20,000 Total Program Fee",
+      "₹20,000 / Semester · ₹1,20,000 Total Programme Fee",
       "Zero Cost EMI from ₹3,792 / month",
     ],
     industryCertifications: [
@@ -321,7 +321,7 @@ export const AMRITA_PROGRAMS: readonly ProgramRecord[] = [
     highlights: [
       "Accredited by ACCA UK with 9 Paper Exemptions",
       "Complete 6-Semester IFRS, Audit & Strategic Reporting Curriculum",
-      "₹40,500 / Semester · ₹2,43,000 Total Program Fee",
+      "₹40,500 / Semester · ₹2,43,000 Total Programme Fee",
       "Zero Cost EMI from ₹7,208 / month",
     ],
     industryCertifications: [
@@ -1051,7 +1051,7 @@ export const AMRITA_SEMESTER_FEES: readonly SemesterFeeRecord[] = [
     4,
     44500,
     AMRITA_MBA,
-    "Starting tuition shown (General Management: ₹44,500/sem). Specialized tracks range from ₹49,000 to ₹65,000/sem (see Specialization Fees above). Examination fee ₹2,750/sem paid separately.",
+    "Starting tuition shown (General Management: ₹44,500/sem). Specialised tracks range from ₹49,000 to ₹65,000/sem (see Specialisation Fees above). Examination fee ₹2,750/sem paid separately.",
   ),
   ...buildUniformSemesters(
     "amrita-mca",
@@ -1079,14 +1079,14 @@ export const AMRITA_SEMESTER_FEES: readonly SemesterFeeRecord[] = [
     6,
     23500,
     AMRITA_BBA,
-    "Based on ₹23,500/sem (General Management) across 6 semesters; specialization-specific fee differentials are not listed on /bba/.",
+    "Based on ₹23,500/sem (General Management) across 6 semesters; specialisation-specific fee differentials are not listed on /bba/.",
   ),
   ...buildUniformSemesters(
     "amrita-bca",
     6,
     23500,
     AMRITA_BCA,
-    "Based on ₹23,500/sem (BCA General) across 6 semesters; AI & Data Science specialization fee is not separately listed on /bca/.",
+    "Based on ₹23,500/sem (BCA General) across 6 semesters; AI & Data Science specialisation fee is not separately listed on /bca/.",
   ),
   ...buildUniformSemesters(
     "amrita-bcom",
@@ -1422,7 +1422,7 @@ export const AMRITA_DISCREPANCIES: readonly DiscrepancyFlag[] = [
     programId: "amrita-bba",
     title: "Online BBA Hero Badge Prints '2 Years / 4 Semesters' vs '3 Years / 6 Semesters'",
     description:
-      "The /bba/ hero badge displays '2 Years / 4 Semesters', contradicting the same page's Program Overview, quick metrics, and FAQs which confirm a 3-Year (6-Semester) UG degree.",
+      "The /bba/ hero badge displays '2 Years / 4 Semesters', contradicting the same page's Programme Overview, quick metrics, and FAQs which confirm a 3-Year (6-Semester) UG degree.",
     sourceUrls: [AMRITA_BBA],
     verifiedOn: VERIFIED_ON,
   },

@@ -7,7 +7,7 @@ import {
   MapPin,
   Users,
 } from "lucide-react";
-import Image from "next/image";
+import { OptimizedPicture } from "@/components/ui/optimized-picture";
 import Link from "next/link";
 
 import { Suspense } from "react";
@@ -101,11 +101,11 @@ export function UniversityProfileView({ bundle }: UniversityProfileViewProps) {
                     style={{ clipPath: "url(#uni-hero-campus-clip)" }}
                     className="relative h-full w-full"
                   >
-                    <Image
+                    <OptimizedPicture
                       src={resolvedCampusImage}
                       alt={`${university.name} campus`}
                       fill
-                      loading="lazy"
+                      loading="eager"
                       fetchPriority="high"
                       sizes="(min-width: 1024px) 50vw, 1px"
                       className="object-cover object-[center_35%]"
@@ -244,10 +244,11 @@ export function UniversityProfileView({ bundle }: UniversityProfileViewProps) {
                 {/* Mobile & Tablet Campus Preview */}
                 {resolvedCampusImage ? (
                   <div className="relative mt-5 aspect-16/9 w-full overflow-hidden rounded-2xl border-2 border-accent/70 bg-navy shadow-panel sm:mt-6 sm:aspect-16/8 lg:hidden">
-                    <Image
+                    <OptimizedPicture
                       src={resolvedCampusImage}
                       alt={`${university.name} campus`}
                       fill
+                      loading="lazy"
                       sizes="(max-width: 1023px) 100vw, 1px"
                       className="object-cover object-center"
                     />

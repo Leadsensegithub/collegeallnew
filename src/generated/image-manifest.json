@@ -1,0 +1,2514 @@
+{
+  "/images/about/our-story.webp": {
+    "hash": "6e2d8b6f",
+    "width": 1200,
+    "height": 805,
+    "widths": [
+      384,
+      640,
+      960
+    ],
+    "avifWidths": [
+      384,
+      640,
+      960
+    ],
+    "webp": {
+      "384": "/images-opt/about/our-story.6e2d8b6f-384.webp",
+      "640": "/images-opt/about/our-story.6e2d8b6f-640.webp",
+      "960": "/images-opt/about/our-story.6e2d8b6f-960.webp"
+    },
+    "avif": {
+      "384": "/images-opt/about/our-story.6e2d8b6f-384.avif",
+      "640": "/images-opt/about/our-story.6e2d8b6f-640.avif",
+      "960": "/images-opt/about/our-story.6e2d8b6f-960.avif"
+    }
+  },
+  "/images/accreditation/acbsp.png": {
+    "hash": "d8af4343",
+    "width": 320,
+    "height": 409,
+    "widths": [
+      256,
+      320
+    ],
+    "avifWidths": [
+      256,
+      320
+    ],
+    "webp": {
+      "256": "/images-opt/accreditation/acbsp.d8af4343-256.webp",
+      "320": "/images-opt/accreditation/acbsp.d8af4343-320.webp"
+    },
+    "avif": {
+      "256": "/images-opt/accreditation/acbsp.d8af4343-256.avif",
+      "320": "/images-opt/accreditation/acbsp.d8af4343-320.avif"
+    }
+  },
+  "/images/accreditation/wasc-wscuc.png": {
+    "hash": "c3e82b2c",
+    "width": 600,
+    "height": 189,
+    "widths": [
+      320,
+      480,
+      600
+    ],
+    "avifWidths": [
+      320,
+      480
+    ],
+    "webp": {
+      "320": "/images-opt/accreditation/wasc-wscuc.c3e82b2c-320.webp",
+      "480": "/images-opt/accreditation/wasc-wscuc.c3e82b2c-480.webp",
+      "600": "/images-opt/accreditation/wasc-wscuc.c3e82b2c-600.webp"
+    },
+    "avif": {
+      "320": "/images-opt/accreditation/wasc-wscuc.c3e82b2c-320.avif",
+      "480": "/images-opt/accreditation/wasc-wscuc.c3e82b2c-480.avif"
+    }
+  },
+  "/images/admission/step-1-query-poster.webp": {
+    "hash": "e4ba1ee4",
+    "width": 640,
+    "height": 427,
+    "widths": [
+      320,
+      480,
+      640
+    ],
+    "avifWidths": [
+      320,
+      480,
+      640
+    ],
+    "webp": {
+      "320": "/images-opt/admission/step-1-query-poster.e4ba1ee4-320.webp",
+      "480": "/images-opt/admission/step-1-query-poster.e4ba1ee4-480.webp",
+      "640": "/images-opt/admission/step-1-query-poster.e4ba1ee4-640.webp"
+    },
+    "avif": {
+      "320": "/images-opt/admission/step-1-query-poster.e4ba1ee4-320.avif",
+      "480": "/images-opt/admission/step-1-query-poster.e4ba1ee4-480.avif",
+      "640": "/images-opt/admission/step-1-query-poster.e4ba1ee4-640.avif"
+    }
+  },
+  "/images/courses/audience-leaders.webp": {
+    "hash": "c0853194",
+    "width": 800,
+    "height": 534,
+    "widths": [
+      384,
+      640,
+      800
+    ],
+    "avifWidths": [
+      384,
+      640,
+      800
+    ],
+    "webp": {
+      "384": "/images-opt/courses/audience-leaders.c0853194-384.webp",
+      "640": "/images-opt/courses/audience-leaders.c0853194-640.webp",
+      "800": "/images-opt/courses/audience-leaders.c0853194-800.webp"
+    },
+    "avif": {
+      "384": "/images-opt/courses/audience-leaders.c0853194-384.avif",
+      "640": "/images-opt/courses/audience-leaders.c0853194-640.avif",
+      "800": "/images-opt/courses/audience-leaders.c0853194-800.avif"
+    }
+  },
+  "/images/courses/audience-mentors.webp": {
+    "hash": "330eddc8",
+    "width": 800,
+    "height": 534,
+    "widths": [
+      384,
+      640,
+      800
+    ],
+    "avifWidths": [
+      384,
+      640,
+      800
+    ],
+    "webp": {
+      "384": "/images-opt/courses/audience-mentors.330eddc8-384.webp",
+      "640": "/images-opt/courses/audience-mentors.330eddc8-640.webp",
+      "800": "/images-opt/courses/audience-mentors.330eddc8-800.webp"
+    },
+    "avif": {
+      "384": "/images-opt/courses/audience-mentors.330eddc8-384.avif",
+      "640": "/images-opt/courses/audience-mentors.330eddc8-640.avif",
+      "800": "/images-opt/courses/audience-mentors.330eddc8-800.avif"
+    }
+  },
+  "/images/courses/audience-veterans.webp": {
+    "hash": "3d658941",
+    "width": 800,
+    "height": 1200,
+    "widths": [
+      384,
+      640,
+      800
+    ],
+    "avifWidths": [
+      384,
+      640,
+      800
+    ],
+    "webp": {
+      "384": "/images-opt/courses/audience-veterans.3d658941-384.webp",
+      "640": "/images-opt/courses/audience-veterans.3d658941-640.webp",
+      "800": "/images-opt/courses/audience-veterans.3d658941-800.webp"
+    },
+    "avif": {
+      "384": "/images-opt/courses/audience-veterans.3d658941-384.avif",
+      "640": "/images-opt/courses/audience-veterans.3d658941-640.avif",
+      "800": "/images-opt/courses/audience-veterans.3d658941-800.avif"
+    }
+  },
+  "/images/faculty/ggu/anitha-manohar.jpg": {
+    "hash": "58b14316",
+    "width": 200,
+    "height": 136,
+    "widths": [
+      200
+    ],
+    "avifWidths": [
+      200
+    ],
+    "webp": {
+      "200": "/images-opt/faculty/ggu/anitha-manohar.58b14316-200.webp"
+    },
+    "avif": {
+      "200": "/images-opt/faculty/ggu/anitha-manohar.58b14316-200.avif"
+    }
+  },
+  "/images/faculty/ggu/anthony-de-leon.jpg": {
+    "hash": "b05bc8af",
+    "width": 512,
+    "height": 560,
+    "widths": [
+      320,
+      480,
+      512
+    ],
+    "avifWidths": [
+      320,
+      480,
+      512
+    ],
+    "webp": {
+      "320": "/images-opt/faculty/ggu/anthony-de-leon.b05bc8af-320.webp",
+      "480": "/images-opt/faculty/ggu/anthony-de-leon.b05bc8af-480.webp",
+      "512": "/images-opt/faculty/ggu/anthony-de-leon.b05bc8af-512.webp"
+    },
+    "avif": {
+      "320": "/images-opt/faculty/ggu/anthony-de-leon.b05bc8af-320.avif",
+      "480": "/images-opt/faculty/ggu/anthony-de-leon.b05bc8af-480.avif",
+      "512": "/images-opt/faculty/ggu/anthony-de-leon.b05bc8af-512.avif"
+    }
+  },
+  "/images/faculty/ggu/geoffrey-ngene.webp": {
+    "hash": "f7b7f0a1",
+    "width": 640,
+    "height": 636,
+    "widths": [
+      320,
+      480,
+      640
+    ],
+    "avifWidths": [
+      320,
+      480,
+      640
+    ],
+    "webp": {
+      "320": "/images-opt/faculty/ggu/geoffrey-ngene.f7b7f0a1-320.webp",
+      "480": "/images-opt/faculty/ggu/geoffrey-ngene.f7b7f0a1-480.webp",
+      "640": "/images-opt/faculty/ggu/geoffrey-ngene.f7b7f0a1-640.webp"
+    },
+    "avif": {
+      "320": "/images-opt/faculty/ggu/geoffrey-ngene.f7b7f0a1-320.avif",
+      "480": "/images-opt/faculty/ggu/geoffrey-ngene.f7b7f0a1-480.avif",
+      "640": "/images-opt/faculty/ggu/geoffrey-ngene.f7b7f0a1-640.avif"
+    }
+  },
+  "/images/faculty/ggu/judy-lee.jpg": {
+    "hash": "6bf5e89c",
+    "width": 200,
+    "height": 136,
+    "widths": [
+      200
+    ],
+    "avifWidths": [
+      200
+    ],
+    "webp": {
+      "200": "/images-opt/faculty/ggu/judy-lee.6bf5e89c-200.webp"
+    },
+    "avif": {
+      "200": "/images-opt/faculty/ggu/judy-lee.6bf5e89c-200.avif"
+    }
+  },
+  "/images/faculty/ggu/marion-moreno.jpg": {
+    "hash": "24afbdcf",
+    "width": 200,
+    "height": 300,
+    "widths": [
+      200
+    ],
+    "avifWidths": [
+      200
+    ],
+    "webp": {
+      "200": "/images-opt/faculty/ggu/marion-moreno.24afbdcf-200.webp"
+    },
+    "avif": {
+      "200": "/images-opt/faculty/ggu/marion-moreno.24afbdcf-200.avif"
+    }
+  },
+  "/images/faculty/ggu/mick-mcgee.webp": {
+    "hash": "431a23ad",
+    "width": 960,
+    "height": 540,
+    "widths": [
+      384,
+      640,
+      960
+    ],
+    "avifWidths": [
+      384,
+      640,
+      960
+    ],
+    "webp": {
+      "384": "/images-opt/faculty/ggu/mick-mcgee.431a23ad-384.webp",
+      "640": "/images-opt/faculty/ggu/mick-mcgee.431a23ad-640.webp",
+      "960": "/images-opt/faculty/ggu/mick-mcgee.431a23ad-960.webp"
+    },
+    "avif": {
+      "384": "/images-opt/faculty/ggu/mick-mcgee.431a23ad-384.avif",
+      "640": "/images-opt/faculty/ggu/mick-mcgee.431a23ad-640.avif",
+      "960": "/images-opt/faculty/ggu/mick-mcgee.431a23ad-960.avif"
+    }
+  },
+  "/images/faculty/ggu/tommy-moreno.jpg": {
+    "hash": "c94178e1",
+    "width": 512,
+    "height": 512,
+    "widths": [
+      320,
+      480,
+      512
+    ],
+    "avifWidths": [
+      320,
+      480,
+      512
+    ],
+    "webp": {
+      "320": "/images-opt/faculty/ggu/tommy-moreno.c94178e1-320.webp",
+      "480": "/images-opt/faculty/ggu/tommy-moreno.c94178e1-480.webp",
+      "512": "/images-opt/faculty/ggu/tommy-moreno.c94178e1-512.webp"
+    },
+    "avif": {
+      "320": "/images-opt/faculty/ggu/tommy-moreno.c94178e1-320.avif",
+      "480": "/images-opt/faculty/ggu/tommy-moreno.c94178e1-480.avif",
+      "512": "/images-opt/faculty/ggu/tommy-moreno.c94178e1-512.avif"
+    }
+  },
+  "/images/faculty/logos/ggu.jpg": {
+    "hash": "91a1fec6",
+    "width": 320,
+    "height": 167,
+    "widths": [
+      256,
+      320
+    ],
+    "avifWidths": [
+      256,
+      320
+    ],
+    "webp": {
+      "256": "/images-opt/faculty/logos/ggu.91a1fec6-256.webp",
+      "320": "/images-opt/faculty/logos/ggu.91a1fec6-320.webp"
+    },
+    "avif": {
+      "256": "/images-opt/faculty/logos/ggu.91a1fec6-256.avif",
+      "320": "/images-opt/faculty/logos/ggu.91a1fec6-320.avif"
+    }
+  },
+  "/images/heroes/hero-campus.webp": {
+    "hash": "f4f4a028",
+    "width": 1376,
+    "height": 768,
+    "widths": [
+      480,
+      640,
+      828,
+      1080,
+      1376
+    ],
+    "avifWidths": [
+      480,
+      640,
+      828,
+      1080,
+      1376
+    ],
+    "webp": {
+      "480": "/images-opt/heroes/hero-campus.f4f4a028-480.webp",
+      "640": "/images-opt/heroes/hero-campus.f4f4a028-640.webp",
+      "828": "/images-opt/heroes/hero-campus.f4f4a028-828.webp",
+      "1080": "/images-opt/heroes/hero-campus.f4f4a028-1080.webp",
+      "1376": "/images-opt/heroes/hero-campus.f4f4a028-1376.webp"
+    },
+    "avif": {
+      "480": "/images-opt/heroes/hero-campus.f4f4a028-480.avif",
+      "640": "/images-opt/heroes/hero-campus.f4f4a028-640.avif",
+      "828": "/images-opt/heroes/hero-campus.f4f4a028-828.avif",
+      "1080": "/images-opt/heroes/hero-campus.f4f4a028-1080.avif",
+      "1376": "/images-opt/heroes/hero-campus.f4f4a028-1376.avif"
+    }
+  },
+  "/images/heroes/hero-courses.webp": {
+    "hash": "47f99dcc",
+    "width": 1376,
+    "height": 768,
+    "widths": [
+      480,
+      640,
+      828,
+      1080,
+      1376
+    ],
+    "avifWidths": [
+      480,
+      640,
+      828,
+      1080,
+      1376
+    ],
+    "webp": {
+      "480": "/images-opt/heroes/hero-courses.47f99dcc-480.webp",
+      "640": "/images-opt/heroes/hero-courses.47f99dcc-640.webp",
+      "828": "/images-opt/heroes/hero-courses.47f99dcc-828.webp",
+      "1080": "/images-opt/heroes/hero-courses.47f99dcc-1080.webp",
+      "1376": "/images-opt/heroes/hero-courses.47f99dcc-1376.webp"
+    },
+    "avif": {
+      "480": "/images-opt/heroes/hero-courses.47f99dcc-480.avif",
+      "640": "/images-opt/heroes/hero-courses.47f99dcc-640.avif",
+      "828": "/images-opt/heroes/hero-courses.47f99dcc-828.avif",
+      "1080": "/images-opt/heroes/hero-courses.47f99dcc-1080.avif",
+      "1376": "/images-opt/heroes/hero-courses.47f99dcc-1376.avif"
+    }
+  },
+  "/images/home/Ls-group-t-hd.webp": {
+    "hash": "bb9e8c68",
+    "width": 1600,
+    "height": 573,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "avifWidths": [],
+    "webp": {
+      "640": "/images-opt/home/Ls-group-t-hd.bb9e8c68-640.webp",
+      "960": "/images-opt/home/Ls-group-t-hd.bb9e8c68-960.webp",
+      "1280": "/images-opt/home/Ls-group-t-hd.bb9e8c68-1280.webp",
+      "1600": "/images-opt/home/Ls-group-t-hd.bb9e8c68-1600.webp"
+    },
+    "avif": {}
+  },
+  "/images/home/admission-banner.webp": {
+    "hash": "34c23873",
+    "width": 1672,
+    "height": 941,
+    "widths": [
+      480,
+      640,
+      828,
+      1080,
+      1440,
+      1672
+    ],
+    "avifWidths": [
+      480,
+      640,
+      828,
+      1080,
+      1440,
+      1672
+    ],
+    "webp": {
+      "480": "/images-opt/home/admission-banner.34c23873-480.webp",
+      "640": "/images-opt/home/admission-banner.34c23873-640.webp",
+      "828": "/images-opt/home/admission-banner.34c23873-828.webp",
+      "1080": "/images-opt/home/admission-banner.34c23873-1080.webp",
+      "1440": "/images-opt/home/admission-banner.34c23873-1440.webp",
+      "1672": "/images-opt/home/admission-banner.34c23873-1672.webp"
+    },
+    "avif": {
+      "480": "/images-opt/home/admission-banner.34c23873-480.avif",
+      "640": "/images-opt/home/admission-banner.34c23873-640.avif",
+      "828": "/images-opt/home/admission-banner.34c23873-828.avif",
+      "1080": "/images-opt/home/admission-banner.34c23873-1080.avif",
+      "1440": "/images-opt/home/admission-banner.34c23873-1440.avif",
+      "1672": "/images-opt/home/admission-banner.34c23873-1672.avif"
+    }
+  },
+  "/images/home/banner-n-hd.webp": {
+    "hash": "ac520916",
+    "width": 3840,
+    "height": 1241,
+    "widths": [
+      1080,
+      1440,
+      1920,
+      2880,
+      3840
+    ],
+    "avifWidths": [],
+    "webp": {
+      "1080": "/images-opt/home/banner-n-hd.ac520916-1080.webp",
+      "1440": "/images-opt/home/banner-n-hd.ac520916-1440.webp",
+      "1920": "/images-opt/home/banner-n-hd.ac520916-1920.webp",
+      "2880": "/images-opt/home/banner-n-hd.ac520916-2880.webp",
+      "3840": "/images-opt/home/banner-n-hd.ac520916-3840.webp"
+    },
+    "avif": {}
+  },
+  "/images/home/course-btech.webp": {
+    "hash": "f20d45b0",
+    "width": 1000,
+    "height": 526,
+    "widths": [
+      384,
+      640,
+      960
+    ],
+    "avifWidths": [
+      384,
+      640,
+      960
+    ],
+    "webp": {
+      "384": "/images-opt/home/course-btech.f20d45b0-384.webp",
+      "640": "/images-opt/home/course-btech.f20d45b0-640.webp",
+      "960": "/images-opt/home/course-btech.f20d45b0-960.webp"
+    },
+    "avif": {
+      "384": "/images-opt/home/course-btech.f20d45b0-384.avif",
+      "640": "/images-opt/home/course-btech.f20d45b0-640.avif",
+      "960": "/images-opt/home/course-btech.f20d45b0-960.avif"
+    }
+  },
+  "/images/home/course-healthcare.webp": {
+    "hash": "2efd55c8",
+    "width": 1000,
+    "height": 526,
+    "widths": [
+      384,
+      640,
+      960
+    ],
+    "avifWidths": [
+      384,
+      640,
+      960
+    ],
+    "webp": {
+      "384": "/images-opt/home/course-healthcare.2efd55c8-384.webp",
+      "640": "/images-opt/home/course-healthcare.2efd55c8-640.webp",
+      "960": "/images-opt/home/course-healthcare.2efd55c8-960.webp"
+    },
+    "avif": {
+      "384": "/images-opt/home/course-healthcare.2efd55c8-384.avif",
+      "640": "/images-opt/home/course-healthcare.2efd55c8-640.avif",
+      "960": "/images-opt/home/course-healthcare.2efd55c8-960.avif"
+    }
+  },
+  "/images/home/course-mba.webp": {
+    "hash": "347b93f8",
+    "width": 1000,
+    "height": 526,
+    "widths": [
+      384,
+      640,
+      960
+    ],
+    "avifWidths": [
+      384,
+      640,
+      960
+    ],
+    "webp": {
+      "384": "/images-opt/home/course-mba.347b93f8-384.webp",
+      "640": "/images-opt/home/course-mba.347b93f8-640.webp",
+      "960": "/images-opt/home/course-mba.347b93f8-960.webp"
+    },
+    "avif": {
+      "384": "/images-opt/home/course-mba.347b93f8-384.avif",
+      "640": "/images-opt/home/course-mba.347b93f8-640.avif",
+      "960": "/images-opt/home/course-mba.347b93f8-960.avif"
+    }
+  },
+  "/images/home/course-mca.webp": {
+    "hash": "c6f3fdc3",
+    "width": 1000,
+    "height": 527,
+    "widths": [
+      384,
+      640,
+      960
+    ],
+    "avifWidths": [
+      384,
+      640,
+      960
+    ],
+    "webp": {
+      "384": "/images-opt/home/course-mca.c6f3fdc3-384.webp",
+      "640": "/images-opt/home/course-mca.c6f3fdc3-640.webp",
+      "960": "/images-opt/home/course-mca.c6f3fdc3-960.webp"
+    },
+    "avif": {
+      "384": "/images-opt/home/course-mca.c6f3fdc3-384.avif",
+      "640": "/images-opt/home/course-mca.c6f3fdc3-640.avif",
+      "960": "/images-opt/home/course-mca.c6f3fdc3-960.avif"
+    }
+  },
+  "/images/home/course-msc.webp": {
+    "hash": "2be0e8d9",
+    "width": 1000,
+    "height": 528,
+    "widths": [
+      384,
+      640,
+      960
+    ],
+    "avifWidths": [
+      384,
+      640,
+      960
+    ],
+    "webp": {
+      "384": "/images-opt/home/course-msc.2be0e8d9-384.webp",
+      "640": "/images-opt/home/course-msc.2be0e8d9-640.webp",
+      "960": "/images-opt/home/course-msc.2be0e8d9-960.webp"
+    },
+    "avif": {
+      "384": "/images-opt/home/course-msc.2be0e8d9-384.avif",
+      "640": "/images-opt/home/course-msc.2be0e8d9-640.avif",
+      "960": "/images-opt/home/course-msc.2be0e8d9-960.avif"
+    }
+  },
+  "/images/home/hero-campus-bg.webp": {
+    "hash": "4aeeae19",
+    "width": 1200,
+    "height": 670,
+    "widths": [
+      480,
+      640,
+      828,
+      1080,
+      1200
+    ],
+    "avifWidths": [
+      480,
+      640,
+      828,
+      1080,
+      1200
+    ],
+    "webp": {
+      "480": "/images-opt/home/hero-campus-bg.4aeeae19-480.webp",
+      "640": "/images-opt/home/hero-campus-bg.4aeeae19-640.webp",
+      "828": "/images-opt/home/hero-campus-bg.4aeeae19-828.webp",
+      "1080": "/images-opt/home/hero-campus-bg.4aeeae19-1080.webp",
+      "1200": "/images-opt/home/hero-campus-bg.4aeeae19-1200.webp"
+    },
+    "avif": {
+      "480": "/images-opt/home/hero-campus-bg.4aeeae19-480.avif",
+      "640": "/images-opt/home/hero-campus-bg.4aeeae19-640.avif",
+      "828": "/images-opt/home/hero-campus-bg.4aeeae19-828.avif",
+      "1080": "/images-opt/home/hero-campus-bg.4aeeae19-1080.avif",
+      "1200": "/images-opt/home/hero-campus-bg.4aeeae19-1200.avif"
+    }
+  },
+  "/images/home/hero-section-img.webp": {
+    "hash": "efb7ccfb",
+    "width": 1200,
+    "height": 600,
+    "widths": [
+      480,
+      640,
+      828,
+      1080,
+      1200
+    ],
+    "avifWidths": [
+      480,
+      640,
+      828,
+      1080,
+      1200
+    ],
+    "webp": {
+      "480": "/images-opt/home/hero-section-img.efb7ccfb-480.webp",
+      "640": "/images-opt/home/hero-section-img.efb7ccfb-640.webp",
+      "828": "/images-opt/home/hero-section-img.efb7ccfb-828.webp",
+      "1080": "/images-opt/home/hero-section-img.efb7ccfb-1080.webp",
+      "1200": "/images-opt/home/hero-section-img.efb7ccfb-1200.webp"
+    },
+    "avif": {
+      "480": "/images-opt/home/hero-section-img.efb7ccfb-480.avif",
+      "640": "/images-opt/home/hero-section-img.efb7ccfb-640.avif",
+      "828": "/images-opt/home/hero-section-img.efb7ccfb-828.avif",
+      "1080": "/images-opt/home/hero-section-img.efb7ccfb-1080.avif",
+      "1200": "/images-opt/home/hero-section-img.efb7ccfb-1200.avif"
+    }
+  },
+  "/images/home/hero-student.webp": {
+    "hash": "2bccab90",
+    "width": 900,
+    "height": 1125,
+    "widths": [
+      384,
+      640,
+      900
+    ],
+    "avifWidths": [
+      384,
+      640,
+      900
+    ],
+    "webp": {
+      "384": "/images-opt/home/hero-student.2bccab90-384.webp",
+      "640": "/images-opt/home/hero-student.2bccab90-640.webp",
+      "900": "/images-opt/home/hero-student.2bccab90-900.webp"
+    },
+    "avif": {
+      "384": "/images-opt/home/hero-student.2bccab90-384.avif",
+      "640": "/images-opt/home/hero-student.2bccab90-640.avif",
+      "900": "/images-opt/home/hero-student.2bccab90-900.avif"
+    }
+  },
+  "/images/industry-partners/adam-i.png": {
+    "hash": "6ff26784",
+    "width": 360,
+    "height": 216,
+    "widths": [
+      256,
+      360
+    ],
+    "avifWidths": [
+      256
+    ],
+    "webp": {
+      "256": "/images-opt/industry-partners/adam-i.6ff26784-256.webp",
+      "360": "/images-opt/industry-partners/adam-i.6ff26784-360.webp"
+    },
+    "avif": {
+      "256": "/images-opt/industry-partners/adam-i.6ff26784-256.avif"
+    }
+  },
+  "/images/industry-partners/aspiring-minds.png": {
+    "hash": "729336cf",
+    "width": 350,
+    "height": 350,
+    "widths": [
+      256,
+      350
+    ],
+    "avifWidths": [
+      256,
+      350
+    ],
+    "webp": {
+      "256": "/images-opt/industry-partners/aspiring-minds.729336cf-256.webp",
+      "350": "/images-opt/industry-partners/aspiring-minds.729336cf-350.webp"
+    },
+    "avif": {
+      "256": "/images-opt/industry-partners/aspiring-minds.729336cf-256.avif",
+      "350": "/images-opt/industry-partners/aspiring-minds.729336cf-350.avif"
+    }
+  },
+  "/images/industry-partners/chettinad-academy.png": {
+    "hash": "2b6dbda4",
+    "width": 172,
+    "height": 73,
+    "widths": [
+      172
+    ],
+    "avifWidths": [
+      172
+    ],
+    "webp": {
+      "172": "/images-opt/industry-partners/chettinad-academy.2b6dbda4-172.webp"
+    },
+    "avif": {
+      "172": "/images-opt/industry-partners/chettinad-academy.2b6dbda4-172.avif"
+    }
+  },
+  "/images/industry-partners/enhelion.png": {
+    "hash": "0790e8ea",
+    "width": 163,
+    "height": 55,
+    "widths": [
+      163
+    ],
+    "avifWidths": [],
+    "webp": {
+      "163": "/images-opt/industry-partners/enhelion.0790e8ea-163.webp"
+    },
+    "avif": {}
+  },
+  "/images/industry-partners/essilor.png": {
+    "hash": "ce2f07bb",
+    "width": 195,
+    "height": 85,
+    "widths": [
+      195
+    ],
+    "avifWidths": [
+      195
+    ],
+    "webp": {
+      "195": "/images-opt/industry-partners/essilor.ce2f07bb-195.webp"
+    },
+    "avif": {
+      "195": "/images-opt/industry-partners/essilor.ce2f07bb-195.avif"
+    }
+  },
+  "/images/industry-partners/ethnus.png": {
+    "hash": "877d9d98",
+    "width": 212,
+    "height": 256,
+    "widths": [
+      212
+    ],
+    "avifWidths": [
+      212
+    ],
+    "webp": {
+      "212": "/images-opt/industry-partners/ethnus.877d9d98-212.webp"
+    },
+    "avif": {
+      "212": "/images-opt/industry-partners/ethnus.877d9d98-212.avif"
+    }
+  },
+  "/images/industry-partners/flightpath.png": {
+    "hash": "48bf77d3",
+    "width": 400,
+    "height": 100,
+    "widths": [
+      256,
+      400
+    ],
+    "avifWidths": [
+      256
+    ],
+    "webp": {
+      "256": "/images-opt/industry-partners/flightpath.48bf77d3-256.webp",
+      "400": "/images-opt/industry-partners/flightpath.48bf77d3-400.webp"
+    },
+    "avif": {
+      "256": "/images-opt/industry-partners/flightpath.48bf77d3-256.avif"
+    }
+  },
+  "/images/industry-partners/fly-albatross.png": {
+    "hash": "5ba00d16",
+    "width": 400,
+    "height": 194,
+    "widths": [
+      256,
+      400
+    ],
+    "avifWidths": [
+      256,
+      400
+    ],
+    "webp": {
+      "256": "/images-opt/industry-partners/fly-albatross.5ba00d16-256.webp",
+      "400": "/images-opt/industry-partners/fly-albatross.5ba00d16-400.webp"
+    },
+    "avif": {
+      "256": "/images-opt/industry-partners/fly-albatross.5ba00d16-256.avif",
+      "400": "/images-opt/industry-partners/fly-albatross.5ba00d16-400.avif"
+    }
+  },
+  "/images/industry-partners/frontier-lifeline.webp": {
+    "hash": "b7763186",
+    "width": 300,
+    "height": 300,
+    "widths": [
+      256,
+      300
+    ],
+    "avifWidths": [
+      256,
+      300
+    ],
+    "webp": {
+      "256": "/images-opt/industry-partners/frontier-lifeline.b7763186-256.webp",
+      "300": "/images-opt/industry-partners/frontier-lifeline.b7763186-300.webp"
+    },
+    "avif": {
+      "256": "/images-opt/industry-partners/frontier-lifeline.b7763186-256.avif",
+      "300": "/images-opt/industry-partners/frontier-lifeline.b7763186-300.avif"
+    }
+  },
+  "/images/industry-partners/htc-global.png": {
+    "hash": "989d0787",
+    "width": 296,
+    "height": 61,
+    "widths": [
+      256,
+      296
+    ],
+    "avifWidths": [
+      256,
+      296
+    ],
+    "webp": {
+      "256": "/images-opt/industry-partners/htc-global.989d0787-256.webp",
+      "296": "/images-opt/industry-partners/htc-global.989d0787-296.webp"
+    },
+    "avif": {
+      "256": "/images-opt/industry-partners/htc-global.989d0787-256.avif",
+      "296": "/images-opt/industry-partners/htc-global.989d0787-296.avif"
+    }
+  },
+  "/images/industry-partners/rambal.png": {
+    "hash": "4fc99bb4",
+    "width": 300,
+    "height": 99,
+    "widths": [
+      256,
+      300
+    ],
+    "avifWidths": [
+      256,
+      300
+    ],
+    "webp": {
+      "256": "/images-opt/industry-partners/rambal.4fc99bb4-256.webp",
+      "300": "/images-opt/industry-partners/rambal.4fc99bb4-300.webp"
+    },
+    "avif": {
+      "256": "/images-opt/industry-partners/rambal.4fc99bb4-256.avif",
+      "300": "/images-opt/industry-partners/rambal.4fc99bb4-300.avif"
+    }
+  },
+  "/images/industry-partners/rane-trw.png": {
+    "hash": "4007a444",
+    "width": 400,
+    "height": 187,
+    "widths": [
+      256,
+      400
+    ],
+    "avifWidths": [
+      256,
+      400
+    ],
+    "webp": {
+      "256": "/images-opt/industry-partners/rane-trw.4007a444-256.webp",
+      "400": "/images-opt/industry-partners/rane-trw.4007a444-400.webp"
+    },
+    "avif": {
+      "256": "/images-opt/industry-partners/rane-trw.4007a444-256.avif",
+      "400": "/images-opt/industry-partners/rane-trw.4007a444-400.avif"
+    }
+  },
+  "/images/industry-partners/smart-vision-diabetes-clinic.jpg": {
+    "hash": "6d482069",
+    "width": 300,
+    "height": 100,
+    "widths": [
+      256,
+      300
+    ],
+    "avifWidths": [
+      256,
+      300
+    ],
+    "webp": {
+      "256": "/images-opt/industry-partners/smart-vision-diabetes-clinic.6d482069-256.webp",
+      "300": "/images-opt/industry-partners/smart-vision-diabetes-clinic.6d482069-300.webp"
+    },
+    "avif": {
+      "256": "/images-opt/industry-partners/smart-vision-diabetes-clinic.6d482069-256.avif",
+      "300": "/images-opt/industry-partners/smart-vision-diabetes-clinic.6d482069-300.avif"
+    }
+  },
+  "/images/recognitions/abbs.png": {
+    "hash": "c454247a",
+    "width": 207,
+    "height": 100,
+    "widths": [
+      207
+    ],
+    "avifWidths": [
+      207
+    ],
+    "webp": {
+      "207": "/images-opt/recognitions/abbs.c454247a-207.webp"
+    },
+    "avif": {
+      "207": "/images-opt/recognitions/abbs.c454247a-207.avif"
+    }
+  },
+  "/images/recognitions/acu.png": {
+    "hash": "b661d0c6",
+    "width": 182,
+    "height": 64,
+    "widths": [
+      182
+    ],
+    "avifWidths": [
+      182
+    ],
+    "webp": {
+      "182": "/images-opt/recognitions/acu.b661d0c6-182.webp"
+    },
+    "avif": {
+      "182": "/images-opt/recognitions/acu.b661d0c6-182.avif"
+    }
+  },
+  "/images/recognitions/aicte.png": {
+    "hash": "43155895",
+    "width": 256,
+    "height": 256,
+    "widths": [
+      256
+    ],
+    "avifWidths": [
+      256
+    ],
+    "webp": {
+      "256": "/images-opt/recognitions/aicte.43155895-256.webp"
+    },
+    "avif": {
+      "256": "/images-opt/recognitions/aicte.43155895-256.avif"
+    }
+  },
+  "/images/recognitions/ariia.jpg": {
+    "hash": "e79a354a",
+    "width": 300,
+    "height": 150,
+    "widths": [
+      256,
+      300
+    ],
+    "avifWidths": [
+      256,
+      300
+    ],
+    "webp": {
+      "256": "/images-opt/recognitions/ariia.e79a354a-256.webp",
+      "300": "/images-opt/recognitions/ariia.e79a354a-300.webp"
+    },
+    "avif": {
+      "256": "/images-opt/recognitions/ariia.e79a354a-256.avif",
+      "300": "/images-opt/recognitions/ariia.e79a354a-300.avif"
+    }
+  },
+  "/images/recognitions/auap.png": {
+    "hash": "c8578953",
+    "width": 207,
+    "height": 100,
+    "widths": [
+      207
+    ],
+    "avifWidths": [
+      207
+    ],
+    "webp": {
+      "207": "/images-opt/recognitions/auap.c8578953-207.webp"
+    },
+    "avif": {
+      "207": "/images-opt/recognitions/auap.c8578953-207.avif"
+    }
+  },
+  "/images/recognitions/council-of-architecture.png": {
+    "hash": "ff3630b9",
+    "width": 174,
+    "height": 117,
+    "widths": [
+      174
+    ],
+    "avifWidths": [
+      174
+    ],
+    "webp": {
+      "174": "/images-opt/recognitions/council-of-architecture.ff3630b9-174.webp"
+    },
+    "avif": {
+      "174": "/images-opt/recognitions/council-of-architecture.ff3630b9-174.avif"
+    }
+  },
+  "/images/recognitions/iao.png": {
+    "hash": "5a5a00f1",
+    "width": 320,
+    "height": 320,
+    "widths": [
+      256,
+      320
+    ],
+    "avifWidths": [
+      256,
+      320
+    ],
+    "webp": {
+      "256": "/images-opt/recognitions/iao.5a5a00f1-256.webp",
+      "320": "/images-opt/recognitions/iao.5a5a00f1-320.webp"
+    },
+    "avif": {
+      "256": "/images-opt/recognitions/iao.5a5a00f1-256.avif",
+      "320": "/images-opt/recognitions/iao.5a5a00f1-320.avif"
+    }
+  },
+  "/images/recognitions/mhrd.png": {
+    "hash": "73a95166",
+    "width": 175,
+    "height": 85,
+    "widths": [
+      175
+    ],
+    "avifWidths": [
+      175
+    ],
+    "webp": {
+      "175": "/images-opt/recognitions/mhrd.73a95166-175.webp"
+    },
+    "avif": {
+      "175": "/images-opt/recognitions/mhrd.73a95166-175.avif"
+    }
+  },
+  "/images/recognitions/naac.png": {
+    "hash": "86ac3364",
+    "width": 256,
+    "height": 244,
+    "widths": [
+      256
+    ],
+    "avifWidths": [
+      256
+    ],
+    "webp": {
+      "256": "/images-opt/recognitions/naac.86ac3364-256.webp"
+    },
+    "avif": {
+      "256": "/images-opt/recognitions/naac.86ac3364-256.avif"
+    }
+  },
+  "/images/recognitions/nafsa.png": {
+    "hash": "6461ad0b",
+    "width": 207,
+    "height": 100,
+    "widths": [
+      207
+    ],
+    "avifWidths": [
+      207
+    ],
+    "webp": {
+      "207": "/images-opt/recognitions/nafsa.6461ad0b-207.webp"
+    },
+    "avif": {
+      "207": "/images-opt/recognitions/nafsa.6461ad0b-207.avif"
+    }
+  },
+  "/images/recognitions/nirf.png": {
+    "hash": "a92fecab",
+    "width": 150,
+    "height": 150,
+    "widths": [
+      150
+    ],
+    "avifWidths": [
+      150
+    ],
+    "webp": {
+      "150": "/images-opt/recognitions/nirf.a92fecab-150.webp"
+    },
+    "avif": {
+      "150": "/images-opt/recognitions/nirf.a92fecab-150.avif"
+    }
+  },
+  "/images/recognitions/the-world-rankings.png": {
+    "hash": "2bc1cac9",
+    "width": 612,
+    "height": 200,
+    "widths": [
+      320,
+      480,
+      612
+    ],
+    "avifWidths": [
+      320,
+      480,
+      612
+    ],
+    "webp": {
+      "320": "/images-opt/recognitions/the-world-rankings.2bc1cac9-320.webp",
+      "480": "/images-opt/recognitions/the-world-rankings.2bc1cac9-480.webp",
+      "612": "/images-opt/recognitions/the-world-rankings.2bc1cac9-612.webp"
+    },
+    "avif": {
+      "320": "/images-opt/recognitions/the-world-rankings.2bc1cac9-320.avif",
+      "480": "/images-opt/recognitions/the-world-rankings.2bc1cac9-480.avif",
+      "612": "/images-opt/recognitions/the-world-rankings.2bc1cac9-612.avif"
+    }
+  },
+  "/images/recognitions/ugc.png": {
+    "hash": "5588c4fe",
+    "width": 175,
+    "height": 150,
+    "widths": [
+      175
+    ],
+    "avifWidths": [
+      175
+    ],
+    "webp": {
+      "175": "/images-opt/recognitions/ugc.5588c4fe-175.webp"
+    },
+    "avif": {
+      "175": "/images-opt/recognitions/ugc.5588c4fe-175.avif"
+    }
+  },
+  "/images/training-partners/ethnus.png": {
+    "hash": "877d9d98",
+    "width": 212,
+    "height": 256,
+    "widths": [
+      212
+    ],
+    "avifWidths": [
+      212
+    ],
+    "webp": {
+      "212": "/images-opt/training-partners/ethnus.877d9d98-212.webp"
+    },
+    "avif": {
+      "212": "/images-opt/training-partners/ethnus.877d9d98-212.avif"
+    }
+  },
+  "/images/training-partners/six-phrase.png": {
+    "hash": "b409ad67",
+    "width": 250,
+    "height": 148,
+    "widths": [
+      250
+    ],
+    "avifWidths": [
+      250
+    ],
+    "webp": {
+      "250": "/images-opt/training-partners/six-phrase.b409ad67-250.webp"
+    },
+    "avif": {
+      "250": "/images-opt/training-partners/six-phrase.b409ad67-250.avif"
+    }
+  },
+  "/images/universities/Dr.C.Joe-Arun.webp": {
+    "hash": "21e629ab",
+    "width": 960,
+    "height": 678,
+    "widths": [
+      384,
+      640,
+      960
+    ],
+    "avifWidths": [
+      384,
+      640,
+      960
+    ],
+    "webp": {
+      "384": "/images-opt/universities/Dr.C.Joe-Arun.21e629ab-384.webp",
+      "640": "/images-opt/universities/Dr.C.Joe-Arun.21e629ab-640.webp",
+      "960": "/images-opt/universities/Dr.C.Joe-Arun.21e629ab-960.webp"
+    },
+    "avif": {
+      "384": "/images-opt/universities/Dr.C.Joe-Arun.21e629ab-384.avif",
+      "640": "/images-opt/universities/Dr.C.Joe-Arun.21e629ab-640.avif",
+      "960": "/images-opt/universities/Dr.C.Joe-Arun.21e629ab-960.avif"
+    }
+  },
+  "/images/universities/amirta-fav.png": {
+    "hash": "202ba139",
+    "width": 256,
+    "height": 256,
+    "widths": [
+      256
+    ],
+    "avifWidths": [
+      256
+    ],
+    "webp": {
+      "256": "/images-opt/universities/amirta-fav.202ba139-256.webp"
+    },
+    "avif": {
+      "256": "/images-opt/universities/amirta-fav.202ba139-256.avif"
+    }
+  },
+  "/images/universities/amity.webp": {
+    "hash": "1c5ad4cf",
+    "width": 216,
+    "height": 217,
+    "widths": [
+      216
+    ],
+    "avifWidths": [
+      216
+    ],
+    "webp": {
+      "216": "/images-opt/universities/amity.1c5ad4cf-216.webp"
+    },
+    "avif": {
+      "216": "/images-opt/universities/amity.1c5ad4cf-216.avif"
+    }
+  },
+  "/images/universities/amrita/campus.webp": {
+    "hash": "d91eea31",
+    "width": 1440,
+    "height": 643,
+    "widths": [
+      480,
+      640,
+      828,
+      1080,
+      1440
+    ],
+    "avifWidths": [
+      480,
+      640,
+      828,
+      1080,
+      1440
+    ],
+    "webp": {
+      "480": "/images-opt/universities/amrita/campus.d91eea31-480.webp",
+      "640": "/images-opt/universities/amrita/campus.d91eea31-640.webp",
+      "828": "/images-opt/universities/amrita/campus.d91eea31-828.webp",
+      "1080": "/images-opt/universities/amrita/campus.d91eea31-1080.webp",
+      "1440": "/images-opt/universities/amrita/campus.d91eea31-1440.webp"
+    },
+    "avif": {
+      "480": "/images-opt/universities/amrita/campus.d91eea31-480.avif",
+      "640": "/images-opt/universities/amrita/campus.d91eea31-640.avif",
+      "828": "/images-opt/universities/amrita/campus.d91eea31-828.avif",
+      "1080": "/images-opt/universities/amrita/campus.d91eea31-1080.avif",
+      "1440": "/images-opt/universities/amrita/campus.d91eea31-1440.avif"
+    }
+  },
+  "/images/universities/bdu.webp": {
+    "hash": "6a71dd1c",
+    "width": 209,
+    "height": 216,
+    "widths": [
+      209
+    ],
+    "avifWidths": [
+      209
+    ],
+    "webp": {
+      "209": "/images-opt/universities/bdu.6a71dd1c-209.webp"
+    },
+    "avif": {
+      "209": "/images-opt/universities/bdu.6a71dd1c-209.avif"
+    }
+  },
+  "/images/universities/bharathidasan-university/campus.webp": {
+    "hash": "643a2b33",
+    "width": 1920,
+    "height": 870,
+    "widths": [
+      480,
+      640,
+      828,
+      1080,
+      1440,
+      1920
+    ],
+    "avifWidths": [
+      480,
+      640,
+      828,
+      1080,
+      1440,
+      1920
+    ],
+    "webp": {
+      "480": "/images-opt/universities/bharathidasan-university/campus.643a2b33-480.webp",
+      "640": "/images-opt/universities/bharathidasan-university/campus.643a2b33-640.webp",
+      "828": "/images-opt/universities/bharathidasan-university/campus.643a2b33-828.webp",
+      "1080": "/images-opt/universities/bharathidasan-university/campus.643a2b33-1080.webp",
+      "1440": "/images-opt/universities/bharathidasan-university/campus.643a2b33-1440.webp",
+      "1920": "/images-opt/universities/bharathidasan-university/campus.643a2b33-1920.webp"
+    },
+    "avif": {
+      "480": "/images-opt/universities/bharathidasan-university/campus.643a2b33-480.avif",
+      "640": "/images-opt/universities/bharathidasan-university/campus.643a2b33-640.avif",
+      "828": "/images-opt/universities/bharathidasan-university/campus.643a2b33-828.avif",
+      "1080": "/images-opt/universities/bharathidasan-university/campus.643a2b33-1080.avif",
+      "1440": "/images-opt/universities/bharathidasan-university/campus.643a2b33-1440.avif",
+      "1920": "/images-opt/universities/bharathidasan-university/campus.643a2b33-1920.avif"
+    }
+  },
+  "/images/universities/bharathidasan.webp": {
+    "hash": "643a2b33",
+    "width": 1920,
+    "height": 870,
+    "widths": [
+      384,
+      640,
+      960
+    ],
+    "avifWidths": [
+      384,
+      640,
+      960
+    ],
+    "webp": {
+      "384": "/images-opt/universities/bharathidasan.643a2b33-384.webp",
+      "640": "/images-opt/universities/bharathidasan.643a2b33-640.webp",
+      "960": "/images-opt/universities/bharathidasan.643a2b33-960.webp"
+    },
+    "avif": {
+      "384": "/images-opt/universities/bharathidasan.643a2b33-384.avif",
+      "640": "/images-opt/universities/bharathidasan.643a2b33-640.avif",
+      "960": "/images-opt/universities/bharathidasan.643a2b33-960.avif"
+    }
+  },
+  "/images/universities/campus.webp": {
+    "hash": "697c9890",
+    "width": 1440,
+    "height": 736,
+    "widths": [
+      480,
+      640,
+      828,
+      1080,
+      1440
+    ],
+    "avifWidths": [
+      480,
+      640,
+      828,
+      1080,
+      1440
+    ],
+    "webp": {
+      "480": "/images-opt/universities/campus.697c9890-480.webp",
+      "640": "/images-opt/universities/campus.697c9890-640.webp",
+      "828": "/images-opt/universities/campus.697c9890-828.webp",
+      "1080": "/images-opt/universities/campus.697c9890-1080.webp",
+      "1440": "/images-opt/universities/campus.697c9890-1440.webp"
+    },
+    "avif": {
+      "480": "/images-opt/universities/campus.697c9890-480.avif",
+      "640": "/images-opt/universities/campus.697c9890-640.avif",
+      "828": "/images-opt/universities/campus.697c9890-828.avif",
+      "1080": "/images-opt/universities/campus.697c9890-1080.avif",
+      "1440": "/images-opt/universities/campus.697c9890-1440.avif"
+    }
+  },
+  "/images/universities/edgewoo-logo.png": {
+    "hash": "bd42a036",
+    "width": 360,
+    "height": 323,
+    "widths": [
+      256,
+      360
+    ],
+    "avifWidths": [
+      256,
+      360
+    ],
+    "webp": {
+      "256": "/images-opt/universities/edgewoo-logo.bd42a036-256.webp",
+      "360": "/images-opt/universities/edgewoo-logo.bd42a036-360.webp"
+    },
+    "avif": {
+      "256": "/images-opt/universities/edgewoo-logo.bd42a036-256.avif",
+      "360": "/images-opt/universities/edgewoo-logo.bd42a036-360.avif"
+    }
+  },
+  "/images/universities/edgewood/campus.webp": {
+    "hash": "0c16e0b4",
+    "width": 596,
+    "height": 335,
+    "widths": [
+      320,
+      480,
+      596
+    ],
+    "avifWidths": [
+      320,
+      480,
+      596
+    ],
+    "webp": {
+      "320": "/images-opt/universities/edgewood/campus.0c16e0b4-320.webp",
+      "480": "/images-opt/universities/edgewood/campus.0c16e0b4-480.webp",
+      "596": "/images-opt/universities/edgewood/campus.0c16e0b4-596.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/edgewood/campus.0c16e0b4-320.avif",
+      "480": "/images-opt/universities/edgewood/campus.0c16e0b4-480.avif",
+      "596": "/images-opt/universities/edgewood/campus.0c16e0b4-596.avif"
+    }
+  },
+  "/images/universities/esgci-logo.png": {
+    "hash": "3be5797a",
+    "width": 225,
+    "height": 225,
+    "widths": [
+      225
+    ],
+    "avifWidths": [
+      225
+    ],
+    "webp": {
+      "225": "/images-opt/universities/esgci-logo.3be5797a-225.webp"
+    },
+    "avif": {
+      "225": "/images-opt/universities/esgci-logo.3be5797a-225.avif"
+    }
+  },
+  "/images/universities/esgci/campus.jpg": {
+    "hash": "9246a59a",
+    "width": 516,
+    "height": 387,
+    "widths": [
+      320,
+      480,
+      516
+    ],
+    "avifWidths": [
+      320,
+      480,
+      516
+    ],
+    "webp": {
+      "320": "/images-opt/universities/esgci/campus.9246a59a-320.webp",
+      "480": "/images-opt/universities/esgci/campus.9246a59a-480.webp",
+      "516": "/images-opt/universities/esgci/campus.9246a59a-516.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/esgci/campus.9246a59a-320.avif",
+      "480": "/images-opt/universities/esgci/campus.9246a59a-480.avif",
+      "516": "/images-opt/universities/esgci/campus.9246a59a-516.avif"
+    }
+  },
+  "/images/universities/ggu-hero.webp": {
+    "hash": "0675bc54",
+    "width": 1440,
+    "height": 1080,
+    "widths": [
+      480,
+      640,
+      828,
+      1080,
+      1440
+    ],
+    "avifWidths": [
+      480,
+      640,
+      828,
+      1080,
+      1440
+    ],
+    "webp": {
+      "480": "/images-opt/universities/ggu-hero.0675bc54-480.webp",
+      "640": "/images-opt/universities/ggu-hero.0675bc54-640.webp",
+      "828": "/images-opt/universities/ggu-hero.0675bc54-828.webp",
+      "1080": "/images-opt/universities/ggu-hero.0675bc54-1080.webp",
+      "1440": "/images-opt/universities/ggu-hero.0675bc54-1440.webp"
+    },
+    "avif": {
+      "480": "/images-opt/universities/ggu-hero.0675bc54-480.avif",
+      "640": "/images-opt/universities/ggu-hero.0675bc54-640.avif",
+      "828": "/images-opt/universities/ggu-hero.0675bc54-828.avif",
+      "1080": "/images-opt/universities/ggu-hero.0675bc54-1080.avif",
+      "1440": "/images-opt/universities/ggu-hero.0675bc54-1440.avif"
+    }
+  },
+  "/images/universities/ggu-logo.jpg": {
+    "hash": "981521e3",
+    "width": 160,
+    "height": 148,
+    "widths": [
+      160
+    ],
+    "avifWidths": [
+      160
+    ],
+    "webp": {
+      "160": "/images-opt/universities/ggu-logo.981521e3-160.webp"
+    },
+    "avif": {
+      "160": "/images-opt/universities/ggu-logo.981521e3-160.avif"
+    }
+  },
+  "/images/universities/golden-gate/campus.webp": {
+    "hash": "d780f2f0",
+    "width": 960,
+    "height": 720,
+    "widths": [
+      480,
+      640,
+      828,
+      960
+    ],
+    "avifWidths": [
+      480,
+      640,
+      828,
+      960
+    ],
+    "webp": {
+      "480": "/images-opt/universities/golden-gate/campus.d780f2f0-480.webp",
+      "640": "/images-opt/universities/golden-gate/campus.d780f2f0-640.webp",
+      "828": "/images-opt/universities/golden-gate/campus.d780f2f0-828.webp",
+      "960": "/images-opt/universities/golden-gate/campus.d780f2f0-960.webp"
+    },
+    "avif": {
+      "480": "/images-opt/universities/golden-gate/campus.d780f2f0-480.avif",
+      "640": "/images-opt/universities/golden-gate/campus.d780f2f0-640.avif",
+      "828": "/images-opt/universities/golden-gate/campus.d780f2f0-828.avif",
+      "960": "/images-opt/universities/golden-gate/campus.d780f2f0-960.avif"
+    }
+  },
+  "/images/universities/header-logos/amrita.webp": {
+    "hash": "9de70b69",
+    "width": 640,
+    "height": 133,
+    "widths": [
+      320,
+      480,
+      640
+    ],
+    "avifWidths": [
+      320,
+      480,
+      640
+    ],
+    "webp": {
+      "320": "/images-opt/universities/header-logos/amrita.9de70b69-320.webp",
+      "480": "/images-opt/universities/header-logos/amrita.9de70b69-480.webp",
+      "640": "/images-opt/universities/header-logos/amrita.9de70b69-640.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/header-logos/amrita.9de70b69-320.avif",
+      "480": "/images-opt/universities/header-logos/amrita.9de70b69-480.avif",
+      "640": "/images-opt/universities/header-logos/amrita.9de70b69-640.avif"
+    }
+  },
+  "/images/universities/header-logos/bharathidasan.webp": {
+    "hash": "1d8bd4dc",
+    "width": 600,
+    "height": 201,
+    "widths": [
+      320,
+      480,
+      600
+    ],
+    "avifWidths": [
+      320,
+      480,
+      600
+    ],
+    "webp": {
+      "320": "/images-opt/universities/header-logos/bharathidasan.1d8bd4dc-320.webp",
+      "480": "/images-opt/universities/header-logos/bharathidasan.1d8bd4dc-480.webp",
+      "600": "/images-opt/universities/header-logos/bharathidasan.1d8bd4dc-600.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/header-logos/bharathidasan.1d8bd4dc-320.avif",
+      "480": "/images-opt/universities/header-logos/bharathidasan.1d8bd4dc-480.avif",
+      "600": "/images-opt/universities/header-logos/bharathidasan.1d8bd4dc-600.avif"
+    }
+  },
+  "/images/universities/header-logos/hindustan.webp": {
+    "hash": "01faa201",
+    "width": 600,
+    "height": 193,
+    "widths": [
+      320,
+      480,
+      600
+    ],
+    "avifWidths": [
+      320,
+      480,
+      600
+    ],
+    "webp": {
+      "320": "/images-opt/universities/header-logos/hindustan.01faa201-320.webp",
+      "480": "/images-opt/universities/header-logos/hindustan.01faa201-480.webp",
+      "600": "/images-opt/universities/header-logos/hindustan.01faa201-600.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/header-logos/hindustan.01faa201-320.avif",
+      "480": "/images-opt/universities/header-logos/hindustan.01faa201-480.avif",
+      "600": "/images-opt/universities/header-logos/hindustan.01faa201-600.avif"
+    }
+  },
+  "/images/universities/header-logos/liba.webp": {
+    "hash": "b7c2df04",
+    "width": 600,
+    "height": 432,
+    "widths": [
+      320,
+      480,
+      600
+    ],
+    "avifWidths": [
+      320,
+      480,
+      600
+    ],
+    "webp": {
+      "320": "/images-opt/universities/header-logos/liba.b7c2df04-320.webp",
+      "480": "/images-opt/universities/header-logos/liba.b7c2df04-480.webp",
+      "600": "/images-opt/universities/header-logos/liba.b7c2df04-600.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/header-logos/liba.b7c2df04-320.avif",
+      "480": "/images-opt/universities/header-logos/liba.b7c2df04-480.avif",
+      "600": "/images-opt/universities/header-logos/liba.b7c2df04-600.avif"
+    }
+  },
+  "/images/universities/hindustan-logo.webp": {
+    "hash": "c3c90281",
+    "width": 400,
+    "height": 366,
+    "widths": [
+      256,
+      400
+    ],
+    "avifWidths": [
+      256,
+      400
+    ],
+    "webp": {
+      "256": "/images-opt/universities/hindustan-logo.c3c90281-256.webp",
+      "400": "/images-opt/universities/hindustan-logo.c3c90281-400.webp"
+    },
+    "avif": {
+      "256": "/images-opt/universities/hindustan-logo.c3c90281-256.avif",
+      "400": "/images-opt/universities/hindustan-logo.c3c90281-400.avif"
+    }
+  },
+  "/images/universities/hindustan-university/campus.webp": {
+    "hash": "8826993b",
+    "width": 1280,
+    "height": 852,
+    "widths": [
+      480,
+      640,
+      828,
+      1080,
+      1280
+    ],
+    "avifWidths": [
+      480,
+      640,
+      828,
+      1080,
+      1280
+    ],
+    "webp": {
+      "480": "/images-opt/universities/hindustan-university/campus.8826993b-480.webp",
+      "640": "/images-opt/universities/hindustan-university/campus.8826993b-640.webp",
+      "828": "/images-opt/universities/hindustan-university/campus.8826993b-828.webp",
+      "1080": "/images-opt/universities/hindustan-university/campus.8826993b-1080.webp",
+      "1280": "/images-opt/universities/hindustan-university/campus.8826993b-1280.webp"
+    },
+    "avif": {
+      "480": "/images-opt/universities/hindustan-university/campus.8826993b-480.avif",
+      "640": "/images-opt/universities/hindustan-university/campus.8826993b-640.avif",
+      "828": "/images-opt/universities/hindustan-university/campus.8826993b-828.avif",
+      "1080": "/images-opt/universities/hindustan-university/campus.8826993b-1080.avif",
+      "1280": "/images-opt/universities/hindustan-university/campus.8826993b-1280.avif"
+    }
+  },
+  "/images/universities/jain.webp": {
+    "hash": "9ab1bc1c",
+    "width": 216,
+    "height": 217,
+    "widths": [
+      216
+    ],
+    "avifWidths": [
+      216
+    ],
+    "webp": {
+      "216": "/images-opt/universities/jain.9ab1bc1c-216.webp"
+    },
+    "avif": {
+      "216": "/images-opt/universities/jain.9ab1bc1c-216.avif"
+    }
+  },
+  "/images/universities/liba-c.webp": {
+    "hash": "417d23c4",
+    "width": 1440,
+    "height": 738,
+    "widths": [
+      384,
+      640,
+      960
+    ],
+    "avifWidths": [
+      384,
+      640,
+      960
+    ],
+    "webp": {
+      "384": "/images-opt/universities/liba-c.417d23c4-384.webp",
+      "640": "/images-opt/universities/liba-c.417d23c4-640.webp",
+      "960": "/images-opt/universities/liba-c.417d23c4-960.webp"
+    },
+    "avif": {
+      "384": "/images-opt/universities/liba-c.417d23c4-384.avif",
+      "640": "/images-opt/universities/liba-c.417d23c4-640.avif",
+      "960": "/images-opt/universities/liba-c.417d23c4-960.avif"
+    }
+  },
+  "/images/universities/liba.webp": {
+    "hash": "b9ae2599",
+    "width": 216,
+    "height": 217,
+    "widths": [
+      216
+    ],
+    "avifWidths": [
+      216
+    ],
+    "webp": {
+      "216": "/images-opt/universities/liba.b9ae2599-216.webp"
+    },
+    "avif": {
+      "216": "/images-opt/universities/liba.b9ae2599-216.avif"
+    }
+  },
+  "/images/universities/liba/campus.webp": {
+    "hash": "ba905d18",
+    "width": 1280,
+    "height": 656,
+    "widths": [
+      480,
+      640,
+      828,
+      1080,
+      1280
+    ],
+    "avifWidths": [
+      480,
+      640,
+      828,
+      1080,
+      1280
+    ],
+    "webp": {
+      "480": "/images-opt/universities/liba/campus.ba905d18-480.webp",
+      "640": "/images-opt/universities/liba/campus.ba905d18-640.webp",
+      "828": "/images-opt/universities/liba/campus.ba905d18-828.webp",
+      "1080": "/images-opt/universities/liba/campus.ba905d18-1080.webp",
+      "1280": "/images-opt/universities/liba/campus.ba905d18-1280.webp"
+    },
+    "avif": {
+      "480": "/images-opt/universities/liba/campus.ba905d18-480.avif",
+      "640": "/images-opt/universities/liba/campus.ba905d18-640.avif",
+      "828": "/images-opt/universities/liba/campus.ba905d18-828.avif",
+      "1080": "/images-opt/universities/liba/campus.ba905d18-1080.avif",
+      "1280": "/images-opt/universities/liba/campus.ba905d18-1280.avif"
+    }
+  },
+  "/images/universities/logo/AXIS_logo.jpg": {
+    "hash": "6ac2ece4",
+    "width": 715,
+    "height": 715,
+    "widths": [
+      320,
+      480,
+      715
+    ],
+    "avifWidths": [
+      320,
+      480,
+      715
+    ],
+    "webp": {
+      "320": "/images-opt/universities/logo/AXIS_logo.6ac2ece4-320.webp",
+      "480": "/images-opt/universities/logo/AXIS_logo.6ac2ece4-480.webp",
+      "715": "/images-opt/universities/logo/AXIS_logo.6ac2ece4-715.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/logo/AXIS_logo.6ac2ece4-320.avif",
+      "480": "/images-opt/universities/logo/AXIS_logo.6ac2ece4-480.avif",
+      "715": "/images-opt/universities/logo/AXIS_logo.6ac2ece4-715.avif"
+    }
+  },
+  "/images/universities/logo/Daimler_logo.webp": {
+    "hash": "079989c7",
+    "width": 255,
+    "height": 104,
+    "widths": [
+      255
+    ],
+    "avifWidths": [
+      255
+    ],
+    "webp": {
+      "255": "/images-opt/universities/logo/Daimler_logo.079989c7-255.webp"
+    },
+    "avif": {
+      "255": "/images-opt/universities/logo/Daimler_logo.079989c7-255.avif"
+    }
+  },
+  "/images/universities/logo/EY_logo.png": {
+    "hash": "ef8230df",
+    "width": 400,
+    "height": 420,
+    "widths": [
+      256,
+      400
+    ],
+    "avifWidths": [
+      256,
+      400
+    ],
+    "webp": {
+      "256": "/images-opt/universities/logo/EY_logo.ef8230df-256.webp",
+      "400": "/images-opt/universities/logo/EY_logo.ef8230df-400.webp"
+    },
+    "avif": {
+      "256": "/images-opt/universities/logo/EY_logo.ef8230df-256.avif",
+      "400": "/images-opt/universities/logo/EY_logo.ef8230df-400.avif"
+    }
+  },
+  "/images/universities/logo/HDFC_logo.png": {
+    "hash": "8798692d",
+    "width": 678,
+    "height": 452,
+    "widths": [
+      320,
+      480,
+      678
+    ],
+    "avifWidths": [
+      320,
+      480,
+      678
+    ],
+    "webp": {
+      "320": "/images-opt/universities/logo/HDFC_logo.8798692d-320.webp",
+      "480": "/images-opt/universities/logo/HDFC_logo.8798692d-480.webp",
+      "678": "/images-opt/universities/logo/HDFC_logo.8798692d-678.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/logo/HDFC_logo.8798692d-320.avif",
+      "480": "/images-opt/universities/logo/HDFC_logo.8798692d-480.avif",
+      "678": "/images-opt/universities/logo/HDFC_logo.8798692d-678.avif"
+    }
+  },
+  "/images/universities/logo/KPMG_logo.jpg": {
+    "hash": "6798af5c",
+    "width": 400,
+    "height": 220,
+    "widths": [
+      256,
+      400
+    ],
+    "avifWidths": [
+      256,
+      400
+    ],
+    "webp": {
+      "256": "/images-opt/universities/logo/KPMG_logo.6798af5c-256.webp",
+      "400": "/images-opt/universities/logo/KPMG_logo.6798af5c-400.webp"
+    },
+    "avif": {
+      "256": "/images-opt/universities/logo/KPMG_logo.6798af5c-256.avif",
+      "400": "/images-opt/universities/logo/KPMG_logo.6798af5c-400.avif"
+    }
+  },
+  "/images/universities/logo/SBI_logo.png": {
+    "hash": "eeeb8739",
+    "width": 300,
+    "height": 168,
+    "widths": [
+      256,
+      300
+    ],
+    "avifWidths": [
+      256,
+      300
+    ],
+    "webp": {
+      "256": "/images-opt/universities/logo/SBI_logo.eeeb8739-256.webp",
+      "300": "/images-opt/universities/logo/SBI_logo.eeeb8739-300.webp"
+    },
+    "avif": {
+      "256": "/images-opt/universities/logo/SBI_logo.eeeb8739-256.avif",
+      "300": "/images-opt/universities/logo/SBI_logo.eeeb8739-300.avif"
+    }
+  },
+  "/images/universities/logo/Swiggy_logo.png": {
+    "hash": "0b8853d3",
+    "width": 225,
+    "height": 225,
+    "widths": [
+      225
+    ],
+    "avifWidths": [
+      225
+    ],
+    "webp": {
+      "225": "/images-opt/universities/logo/Swiggy_logo.0b8853d3-225.webp"
+    },
+    "avif": {
+      "225": "/images-opt/universities/logo/Swiggy_logo.0b8853d3-225.avif"
+    }
+  },
+  "/images/universities/logo/Tcs_logo.jpg": {
+    "hash": "6a5373f6",
+    "width": 320,
+    "height": 181,
+    "widths": [
+      256,
+      320
+    ],
+    "avifWidths": [
+      256,
+      320
+    ],
+    "webp": {
+      "256": "/images-opt/universities/logo/Tcs_logo.6a5373f6-256.webp",
+      "320": "/images-opt/universities/logo/Tcs_logo.6a5373f6-320.webp"
+    },
+    "avif": {
+      "256": "/images-opt/universities/logo/Tcs_logo.6a5373f6-256.avif",
+      "320": "/images-opt/universities/logo/Tcs_logo.6a5373f6-320.avif"
+    }
+  },
+  "/images/universities/logo/accenture_logo.png": {
+    "hash": "80e6bb5f",
+    "width": 738,
+    "height": 210,
+    "widths": [
+      320,
+      480,
+      738
+    ],
+    "avifWidths": [
+      320,
+      480,
+      738
+    ],
+    "webp": {
+      "320": "/images-opt/universities/logo/accenture_logo.80e6bb5f-320.webp",
+      "480": "/images-opt/universities/logo/accenture_logo.80e6bb5f-480.webp",
+      "738": "/images-opt/universities/logo/accenture_logo.80e6bb5f-738.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/logo/accenture_logo.80e6bb5f-320.avif",
+      "480": "/images-opt/universities/logo/accenture_logo.80e6bb5f-480.avif",
+      "738": "/images-opt/universities/logo/accenture_logo.80e6bb5f-738.avif"
+    }
+  },
+  "/images/universities/logo/capgemini_logo.jpg": {
+    "hash": "56298a29",
+    "width": 638,
+    "height": 480,
+    "widths": [
+      320,
+      480,
+      638
+    ],
+    "avifWidths": [
+      320,
+      480,
+      638
+    ],
+    "webp": {
+      "320": "/images-opt/universities/logo/capgemini_logo.56298a29-320.webp",
+      "480": "/images-opt/universities/logo/capgemini_logo.56298a29-480.webp",
+      "638": "/images-opt/universities/logo/capgemini_logo.56298a29-638.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/logo/capgemini_logo.56298a29-320.avif",
+      "480": "/images-opt/universities/logo/capgemini_logo.56298a29-480.avif",
+      "638": "/images-opt/universities/logo/capgemini_logo.56298a29-638.avif"
+    }
+  },
+  "/images/universities/logo/cognizant_logo.png": {
+    "hash": "0b8dfbc5",
+    "width": 738,
+    "height": 414,
+    "widths": [
+      320,
+      480,
+      738
+    ],
+    "avifWidths": [
+      320,
+      480,
+      738
+    ],
+    "webp": {
+      "320": "/images-opt/universities/logo/cognizant_logo.0b8dfbc5-320.webp",
+      "480": "/images-opt/universities/logo/cognizant_logo.0b8dfbc5-480.webp",
+      "738": "/images-opt/universities/logo/cognizant_logo.0b8dfbc5-738.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/logo/cognizant_logo.0b8dfbc5-320.avif",
+      "480": "/images-opt/universities/logo/cognizant_logo.0b8dfbc5-480.avif",
+      "738": "/images-opt/universities/logo/cognizant_logo.0b8dfbc5-738.avif"
+    }
+  },
+  "/images/universities/logo/deloitte_logo.png": {
+    "hash": "00171ebc",
+    "width": 320,
+    "height": 79,
+    "widths": [
+      256,
+      320
+    ],
+    "avifWidths": [
+      256,
+      320
+    ],
+    "webp": {
+      "256": "/images-opt/universities/logo/deloitte_logo.00171ebc-256.webp",
+      "320": "/images-opt/universities/logo/deloitte_logo.00171ebc-320.webp"
+    },
+    "avif": {
+      "256": "/images-opt/universities/logo/deloitte_logo.00171ebc-256.avif",
+      "320": "/images-opt/universities/logo/deloitte_logo.00171ebc-320.avif"
+    }
+  },
+  "/images/universities/logo/hcl_logo.png": {
+    "hash": "9115eca7",
+    "width": 738,
+    "height": 414,
+    "widths": [
+      320,
+      480,
+      738
+    ],
+    "avifWidths": [
+      320,
+      480,
+      738
+    ],
+    "webp": {
+      "320": "/images-opt/universities/logo/hcl_logo.9115eca7-320.webp",
+      "480": "/images-opt/universities/logo/hcl_logo.9115eca7-480.webp",
+      "738": "/images-opt/universities/logo/hcl_logo.9115eca7-738.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/logo/hcl_logo.9115eca7-320.avif",
+      "480": "/images-opt/universities/logo/hcl_logo.9115eca7-480.avif",
+      "738": "/images-opt/universities/logo/hcl_logo.9115eca7-738.avif"
+    }
+  },
+  "/images/universities/logo/pwc_logo.png": {
+    "hash": "6572d435",
+    "width": 642,
+    "height": 311,
+    "widths": [
+      320,
+      480,
+      642
+    ],
+    "avifWidths": [
+      320,
+      480,
+      642
+    ],
+    "webp": {
+      "320": "/images-opt/universities/logo/pwc_logo.6572d435-320.webp",
+      "480": "/images-opt/universities/logo/pwc_logo.6572d435-480.webp",
+      "642": "/images-opt/universities/logo/pwc_logo.6572d435-642.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/logo/pwc_logo.6572d435-320.avif",
+      "480": "/images-opt/universities/logo/pwc_logo.6572d435-480.avif",
+      "642": "/images-opt/universities/logo/pwc_logo.6572d435-642.avif"
+    }
+  },
+  "/images/universities/logo/wipro_logo.png": {
+    "hash": "67df8d2e",
+    "width": 400,
+    "height": 400,
+    "widths": [
+      256,
+      400
+    ],
+    "avifWidths": [
+      256,
+      400
+    ],
+    "webp": {
+      "256": "/images-opt/universities/logo/wipro_logo.67df8d2e-256.webp",
+      "400": "/images-opt/universities/logo/wipro_logo.67df8d2e-400.webp"
+    },
+    "avif": {
+      "256": "/images-opt/universities/logo/wipro_logo.67df8d2e-256.avif",
+      "400": "/images-opt/universities/logo/wipro_logo.67df8d2e-400.avif"
+    }
+  },
+  "/images/universities/logo/ycl_logo.png": {
+    "hash": "d7f641eb",
+    "width": 292,
+    "height": 173,
+    "widths": [
+      256,
+      292
+    ],
+    "avifWidths": [
+      256,
+      292
+    ],
+    "webp": {
+      "256": "/images-opt/universities/logo/ycl_logo.d7f641eb-256.webp",
+      "292": "/images-opt/universities/logo/ycl_logo.d7f641eb-292.webp"
+    },
+    "avif": {
+      "256": "/images-opt/universities/logo/ycl_logo.d7f641eb-256.avif",
+      "292": "/images-opt/universities/logo/ycl_logo.d7f641eb-292.avif"
+    }
+  },
+  "/images/universities/lsmt-logo.jpg": {
+    "hash": "69c7730f",
+    "width": 447,
+    "height": 447,
+    "widths": [
+      320,
+      447
+    ],
+    "avifWidths": [
+      320,
+      447
+    ],
+    "webp": {
+      "320": "/images-opt/universities/lsmt-logo.69c7730f-320.webp",
+      "447": "/images-opt/universities/lsmt-logo.69c7730f-447.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/lsmt-logo.69c7730f-320.avif",
+      "447": "/images-opt/universities/lsmt-logo.69c7730f-447.avif"
+    }
+  },
+  "/images/universities/lsmt/campus.jpg": {
+    "hash": "6b1ced42",
+    "width": 619,
+    "height": 323,
+    "widths": [
+      320,
+      480,
+      619
+    ],
+    "avifWidths": [
+      320,
+      480,
+      619
+    ],
+    "webp": {
+      "320": "/images-opt/universities/lsmt/campus.6b1ced42-320.webp",
+      "480": "/images-opt/universities/lsmt/campus.6b1ced42-480.webp",
+      "619": "/images-opt/universities/lsmt/campus.6b1ced42-619.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/lsmt/campus.6b1ced42-320.avif",
+      "480": "/images-opt/universities/lsmt/campus.6b1ced42-480.avif",
+      "619": "/images-opt/universities/lsmt/campus.6b1ced42-619.avif"
+    }
+  },
+  "/images/universities/manipal.webp": {
+    "hash": "176c944f",
+    "width": 216,
+    "height": 217,
+    "widths": [
+      216
+    ],
+    "avifWidths": [
+      216
+    ],
+    "webp": {
+      "216": "/images-opt/universities/manipal.176c944f-216.webp"
+    },
+    "avif": {
+      "216": "/images-opt/universities/manipal.176c944f-216.avif"
+    }
+  },
+  "/images/universities/op-jindal.webp": {
+    "hash": "1b4c9ad1",
+    "width": 216,
+    "height": 217,
+    "widths": [
+      216
+    ],
+    "avifWidths": [
+      216
+    ],
+    "webp": {
+      "216": "/images-opt/universities/op-jindal.1b4c9ad1-216.webp"
+    },
+    "avif": {
+      "216": "/images-opt/universities/op-jindal.1b4c9ad1-216.avif"
+    }
+  },
+  "/images/universities/paris-school-of-business/campus.webp": {
+    "hash": "68a533ac",
+    "width": 1440,
+    "height": 799,
+    "widths": [
+      480,
+      640,
+      828,
+      1080,
+      1440
+    ],
+    "avifWidths": [
+      480,
+      640,
+      828,
+      1080,
+      1440
+    ],
+    "webp": {
+      "480": "/images-opt/universities/paris-school-of-business/campus.68a533ac-480.webp",
+      "640": "/images-opt/universities/paris-school-of-business/campus.68a533ac-640.webp",
+      "828": "/images-opt/universities/paris-school-of-business/campus.68a533ac-828.webp",
+      "1080": "/images-opt/universities/paris-school-of-business/campus.68a533ac-1080.webp",
+      "1440": "/images-opt/universities/paris-school-of-business/campus.68a533ac-1440.webp"
+    },
+    "avif": {
+      "480": "/images-opt/universities/paris-school-of-business/campus.68a533ac-480.avif",
+      "640": "/images-opt/universities/paris-school-of-business/campus.68a533ac-640.avif",
+      "828": "/images-opt/universities/paris-school-of-business/campus.68a533ac-828.avif",
+      "1080": "/images-opt/universities/paris-school-of-business/campus.68a533ac-1080.avif",
+      "1440": "/images-opt/universities/paris-school-of-business/campus.68a533ac-1440.avif"
+    }
+  },
+  "/images/universities/prof/bharath.png": {
+    "hash": "543e5a23",
+    "width": 184,
+    "height": 184,
+    "widths": [
+      184
+    ],
+    "avifWidths": [
+      184
+    ],
+    "webp": {
+      "184": "/images-opt/universities/prof/bharath.543e5a23-184.webp"
+    },
+    "avif": {
+      "184": "/images-opt/universities/prof/bharath.543e5a23-184.avif"
+    }
+  },
+  "/images/universities/prof/jay-misra.png": {
+    "hash": "995c8e6c",
+    "width": 184,
+    "height": 184,
+    "widths": [
+      184
+    ],
+    "avifWidths": [
+      184
+    ],
+    "webp": {
+      "184": "/images-opt/universities/prof/jay-misra.995c8e6c-184.webp"
+    },
+    "avif": {
+      "184": "/images-opt/universities/prof/jay-misra.995c8e6c-184.avif"
+    }
+  },
+  "/images/universities/prof/rbs-logo.png": {
+    "hash": "a22c25f4",
+    "width": 184,
+    "height": 184,
+    "widths": [
+      184
+    ],
+    "avifWidths": [
+      184
+    ],
+    "webp": {
+      "184": "/images-opt/universities/prof/rbs-logo.a22c25f4-184.webp"
+    },
+    "avif": {
+      "184": "/images-opt/universities/prof/rbs-logo.a22c25f4-184.avif"
+    }
+  },
+  "/images/universities/prof/sethuraman.png": {
+    "hash": "61e4b58a",
+    "width": 184,
+    "height": 184,
+    "widths": [
+      184
+    ],
+    "avifWidths": [
+      184
+    ],
+    "webp": {
+      "184": "/images-opt/universities/prof/sethuraman.61e4b58a-184.webp"
+    },
+    "avif": {
+      "184": "/images-opt/universities/prof/sethuraman.61e4b58a-184.avif"
+    }
+  },
+  "/images/universities/prof/sreevalsan.png": {
+    "hash": "a678c7f4",
+    "width": 184,
+    "height": 184,
+    "widths": [
+      184
+    ],
+    "avifWidths": [
+      184
+    ],
+    "webp": {
+      "184": "/images-opt/universities/prof/sreevalsan.a678c7f4-184.webp"
+    },
+    "avif": {
+      "184": "/images-opt/universities/prof/sreevalsan.a678c7f4-184.avif"
+    }
+  },
+  "/images/universities/psb-campus.webp": {
+    "hash": "ae73d37b",
+    "width": 1440,
+    "height": 500,
+    "widths": [
+      480,
+      640,
+      828,
+      1080,
+      1440
+    ],
+    "avifWidths": [
+      480,
+      640,
+      828,
+      1080,
+      1440
+    ],
+    "webp": {
+      "480": "/images-opt/universities/psb-campus.ae73d37b-480.webp",
+      "640": "/images-opt/universities/psb-campus.ae73d37b-640.webp",
+      "828": "/images-opt/universities/psb-campus.ae73d37b-828.webp",
+      "1080": "/images-opt/universities/psb-campus.ae73d37b-1080.webp",
+      "1440": "/images-opt/universities/psb-campus.ae73d37b-1440.webp"
+    },
+    "avif": {
+      "480": "/images-opt/universities/psb-campus.ae73d37b-480.avif",
+      "640": "/images-opt/universities/psb-campus.ae73d37b-640.avif",
+      "828": "/images-opt/universities/psb-campus.ae73d37b-828.avif",
+      "1080": "/images-opt/universities/psb-campus.ae73d37b-1080.avif",
+      "1440": "/images-opt/universities/psb-campus.ae73d37b-1440.avif"
+    }
+  },
+  "/images/universities/psb-logo.png": {
+    "hash": "e1692aa2",
+    "width": 365,
+    "height": 138,
+    "widths": [
+      256,
+      365
+    ],
+    "avifWidths": [
+      256,
+      365
+    ],
+    "webp": {
+      "256": "/images-opt/universities/psb-logo.e1692aa2-256.webp",
+      "365": "/images-opt/universities/psb-logo.e1692aa2-365.webp"
+    },
+    "avif": {
+      "256": "/images-opt/universities/psb-logo.e1692aa2-256.avif",
+      "365": "/images-opt/universities/psb-logo.e1692aa2-365.avif"
+    }
+  },
+  "/images/universities/rbs-logo.png": {
+    "hash": "d0b85d98",
+    "width": 499,
+    "height": 400,
+    "widths": [
+      320,
+      480,
+      499
+    ],
+    "avifWidths": [
+      320,
+      480,
+      499
+    ],
+    "webp": {
+      "320": "/images-opt/universities/rbs-logo.d0b85d98-320.webp",
+      "480": "/images-opt/universities/rbs-logo.d0b85d98-480.webp",
+      "499": "/images-opt/universities/rbs-logo.d0b85d98-499.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/rbs-logo.d0b85d98-320.avif",
+      "480": "/images-opt/universities/rbs-logo.d0b85d98-480.avif",
+      "499": "/images-opt/universities/rbs-logo.d0b85d98-499.avif"
+    }
+  },
+  "/images/universities/rushford/campus.jpg": {
+    "hash": "63253f87",
+    "width": 499,
+    "height": 400,
+    "widths": [
+      320,
+      480,
+      499
+    ],
+    "avifWidths": [
+      320,
+      480,
+      499
+    ],
+    "webp": {
+      "320": "/images-opt/universities/rushford/campus.63253f87-320.webp",
+      "480": "/images-opt/universities/rushford/campus.63253f87-480.webp",
+      "499": "/images-opt/universities/rushford/campus.63253f87-499.webp"
+    },
+    "avif": {
+      "320": "/images-opt/universities/rushford/campus.63253f87-320.avif",
+      "480": "/images-opt/universities/rushford/campus.63253f87-480.avif",
+      "499": "/images-opt/universities/rushford/campus.63253f87-499.avif"
+    }
+  },
+  "/images/universities/vgu.webp": {
+    "hash": "c0704ddd",
+    "width": 216,
+    "height": 217,
+    "widths": [
+      216
+    ],
+    "avifWidths": [
+      216
+    ],
+    "webp": {
+      "216": "/images-opt/universities/vgu.c0704ddd-216.webp"
+    },
+    "avif": {
+      "216": "/images-opt/universities/vgu.c0704ddd-216.avif"
+    }
+  }
+}

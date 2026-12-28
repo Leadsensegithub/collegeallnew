@@ -1,66 +1,115 @@
 import AxeBuilder from "@axe-core/playwright";
-import { expect, test } from "@playwright/test";
+import { expect, test, type Page } from "@playwright/test";
+
+async function dismissScholarshipModalIfOpen(page: Page) {
+  const overlay = page.locator('.cb-sch116-overlay[data-state="open"]');
+  try {
+    await overlay.waitFor({ state: "visible", timeout: 4000 });
+    await page.keyboard.press("Escape");
+    await overlay.waitFor({ state: "hidden", timeout: 3000 });
+  } catch {
+    // Modal did not auto-open during this load.
+  }
+}
 
 test.describe("Homepage interactive flows & accessibility", () => {
-  test("hero search bar filters universities and courses", async ({ page }) => {
-    await page.goto("/");
+  test("universities page search filters partner universities", async ({ page }) => {
+    await page.goto("/universities/");
 
-    const searchInput = page.getByRole("searchbox", { name: "Search universities or courses" });
+    const searchInput = page.getByRole("searchbox", { name: "Search by university name" });
     await searchInput.fill("LIBA");
 
-    const results = page.getByRole("region", { name: "Search results" });
-    await expect(results).toBeVisible();
-    await expect(results.getByText("LIBA")).toBeVisible();
+    const grid = page.locator("#university-discovery-grid");
+    await expect(grid.getByText("Loyola Institute of Business Administration (LIBA)")).toBeVisible();
+    await expect(grid.getByRole("link", { name: /View University Details/ })).toHaveCount(1);
 
-    await page.getByRole("button", { name: "Clear search" }).click();
-    await expect(results).toBeHidden();
-
-    await searchInput.fill("MBA");
-    await expect(results).toBeVisible();
-    await expect(results.getByText("MBA")).toBeVisible();
+    await grid.getByRole("button", { name: /Clear All Filters/ }).click();
+    await expect(grid.getByRole("link", { name: /View University Details/ })).toHaveCount(10);
+    await expect(grid.getByText(/Showing\s+10\s+Universities/i)).toBeVisible();
   });
 
-  test("partner university directory modal opens and closes", async ({ page }) => {
+  test("programme finder navigates to valid course and university pages", async ({ page }) => {
     await page.goto("/");
+    await dismissScholarshipModalIfOpen(page);
 
-    await page.getByRole("button", { name: /View All Universities/ }).click();
-    const dialog = page.getByRole("dialog", { name: "Partner Universities" });
-    await expect(dialog).toBeVisible();
-    await expect(dialog.getByText("Bharathidasan University")).toBeVisible();
+    const finder = page.locator("#programme-finder");
+    await expect(
+      finder.getByRole("heading", { level: 2, name: "Which Programme Is Right for You?" }),
+    ).toBeVisible();
+    for (const group of ["Finance", "Technology", "Management"]) {
+      await expect(finder.getByRole("heading", { level: 3, name: group })).toBeVisible();
+    }
 
-    await page.keyboard.press("Escape");
-    await expect(dialog).toBeHidden();
+    await finder.locator('a[href="/courses/online-mba/"]').first().click();
+    await expect(page).toHaveURL(/\/courses\/online-mba\/$/);
+    await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
   });
 
-  test("course detail modal opens with highlights", async ({ page }) => {
+  test("popular courses section switches level tabs and links to valid courses", async ({ page }) => {
     await page.goto("/");
+    await dismissScholarshipModalIfOpen(page);
 
-    await page.getByRole("button", { name: "Explore MBA" }).click();
-    const dialog = page.getByRole("dialog", { name: "MBA" });
-    await expect(dialog).toBeVisible();
-    await expect(dialog.getByText("Key Focus Areas")).toBeVisible();
-    await expect(dialog.getByText("Finance & Analytics")).toBeVisible();
+    const courses = page.locator("#top-courses");
+    await expect(courses).toBeVisible();
+    const ugBtn = courses.getByRole("button", { name: /UG Courses/i });
+    await ugBtn.click();
+    await expect(ugBtn).toHaveAttribute("aria-pressed", "true");
+    await expect(courses.locator('a[href="/courses/online-bba/"]').first()).toBeVisible();
   });
 
   test("apply enquiry dialog validates and submits form inputs", async ({ page }) => {
+    await page.route("**/counsellor-enquiry", async (route) => {
+      await route.fulfill({
+        status: 200,
+        contentType: "application/json",
+        body: JSON.stringify({ success: true, data: { leadId: "TEST-LEAD-001" } }),
+      });
+    });
+
     await page.goto("/");
 
-    await page.getByRole("banner").getByRole("button", { name: /Talk/ }).click();
-    const dialog = page.getByRole("dialog", { name: "Apply for Admission Guidance" });
+    await page.getByRole("banner").getByRole("button", { name: /Talk to a Counsellor/i }).click();
+    const dialog = page.getByRole("dialog", { name: /Talk to a counsellor/i });
     await expect(dialog).toBeVisible();
 
-    await dialog.getByRole("button", { name: /Submit Application/ }).click();
-    await expect(dialog.getByText("Enter your full name.")).toBeVisible();
+    await dialog.getByRole("button", { name: /Request a call back/i }).click();
+    await expect(dialog.getByText(/full name/i).first()).toBeVisible();
+    await expect(dialog.locator('[role="alert"]').first()).toBeVisible();
 
-    await dialog.getByRole("textbox", { name: /Full Name/ }).fill("Priya Dharshini");
-    await dialog.getByRole("textbox", { name: /Email/ }).fill("priya@example.com");
-    await dialog.getByRole("textbox", { name: /Mobile Number/ }).fill("9876543210");
+    await dialog.getByPlaceholder("Enter your full name").fill("Priya Dharshini");
+    await dialog.getByPlaceholder("you@example.com").fill("priya@example.com");
+    await dialog.getByPlaceholder("10-digit mobile number").fill("9876543210");
 
-    await dialog.getByRole("combobox", { name: /Preferred Course/ }).click();
-    await page.getByRole("option", { name: "MBA" }).click();
-
-    await dialog.getByRole("button", { name: /Submit Application/ }).click();
+    await dialog.getByRole("button", { name: /Request a call back/i }).click();
     await expect(dialog.getByRole("heading", { name: "Enquiry Submitted" })).toBeVisible();
+  });
+
+  test("footer mobile accordion toggles independently with mouse and keyboard", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/");
+
+    const footer = page.locator("#footer");
+    const onlineMbaToggle = footer.getByRole("button", { name: "Online MBA" });
+    const universitiesToggle = footer.getByRole("button", { name: "Universities" });
+
+    await expect(onlineMbaToggle).toHaveAttribute("aria-expanded", "true");
+    await expect(universitiesToggle).toHaveAttribute("aria-expanded", "false");
+
+    await universitiesToggle.click();
+    await expect(universitiesToggle).toHaveAttribute("aria-expanded", "true");
+    await expect(onlineMbaToggle).toHaveAttribute("aria-expanded", "true");
+
+    await onlineMbaToggle.focus();
+    await page.keyboard.press("Enter");
+    await expect(onlineMbaToggle).toHaveAttribute("aria-expanded", "false");
+    const panelId = await onlineMbaToggle.getAttribute("aria-controls");
+    expect(panelId).toBeTruthy();
+    await expect(page.locator(`#${panelId}`)).toHaveAttribute("data-open", "false");
+    await expect(page.locator(`#${panelId}`)).toHaveCSS("visibility", "hidden");
+
+    await page.keyboard.press("Space");
+    await expect(onlineMbaToggle).toHaveAttribute("aria-expanded", "true");
+    await expect(page.locator(`#${panelId}`)).toHaveCSS("visibility", "visible");
   });
 
   for (const viewport of [

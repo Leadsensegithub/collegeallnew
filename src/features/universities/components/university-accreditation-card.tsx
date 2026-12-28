@@ -32,7 +32,6 @@ export function AccreditationCard({ item }: AccreditationCardProps) {
               fill
               sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 320px"
               loading="lazy"
-              unoptimized
               onError={() => setImageFailed(true)}
               className="ush-img-contain"
             />

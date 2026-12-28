@@ -46,7 +46,6 @@ function SuggestedCardMedia({ item }: { readonly item: SuggestedCourseItem }) {
           src={item.coverImage}
           alt={item.universityName}
           fill
-          unoptimized
           sizes="120px"
           className="cb-sug-card-cover-img"
           onError={() => setImgFailed(true)}
@@ -62,7 +61,6 @@ function SuggestedCardMedia({ item }: { readonly item: SuggestedCourseItem }) {
           src={item.logoImage}
           alt={`${item.universityName} logo`}
           fill
-          unoptimized
           sizes="64px"
           className="cb-sug-card-logo-img"
           onError={() => setImgFailed(true)}
@@ -274,7 +272,7 @@ export function CourseSuggestedCarousel({
           </li>
           <li className="cb-sug-highlight-item">
             <Layers aria-hidden="true" size={15} strokeWidth={2} />
-            <span>Similar Specialization</span>
+            <span>Similar Specialisation</span>
           </li>
           <li className="cb-sug-highlight-item">
             <Users aria-hidden="true" size={15} strokeWidth={2} />

@@ -45,7 +45,7 @@ export function UniversityDetailDialog({ university, onClose }: UniversityDetail
                   alt={`${university.name} campus`}
                   width={1200}
                   height={520}
-                  unoptimized
+                  sizes="(max-width: 640px) 100vw, 560px"
                   className="h-full w-full object-cover"
                 />
               </div>
@@ -60,7 +60,7 @@ export function UniversityDetailDialog({ university, onClose }: UniversityDetail
                       alt={`${university.name} logo`}
                       width={48}
                       height={48}
-                      unoptimized
+                      sizes="48px"
                       className="h-10 w-auto max-w-full object-contain"
                     />
                   ) : (

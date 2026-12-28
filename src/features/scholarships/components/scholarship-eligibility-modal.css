@@ -349,7 +349,7 @@ a.cb-sch-check-btn:focus-visible {
 }
 
 .cb-sch116-input::placeholder {
-  color: #6b7a99;
+  color: #515f7d;
 }
 
 .cb-sch116-input:-webkit-autofill,
@@ -392,7 +392,7 @@ button.cb-sch116-select-trigger:focus-visible {
 }
 
 button.cb-sch116-select-trigger[data-placeholder] {
-  color: #6b7a99;
+  color: #515f7d;
 }
 
 .cb-sch116-select-content {
@@ -616,7 +616,7 @@ button.cb-sch116-submit:focus-visible {
   font-weight: 600;
   letter-spacing: 0.7px;
   line-height: 1.2;
-  color: #6b7a99;
+  color: #515f7d;
   text-transform: uppercase;
 }
 

@@ -105,13 +105,22 @@ export function UniversitySuggestionsExplorer() {
               id="discovery-grid-title"
               className="mt-1 text-xl font-bold text-ink-strong sm:text-2xl"
             >
-              Discover & Filter Universities
+              Find Your Ideal University
             </h2>
           </div>
           <p aria-live="polite" className="text-xs font-medium text-ink-muted sm:text-sm">
-            Showing <strong className="text-ink-strong">{filteredUniversities.length}</strong> of{" "}
-            <strong className="text-ink-strong">{UNIVERSITY_SUGGESTIONS.length}</strong>{" "}
-            universities
+            {hasActiveFilters ? (
+              <>
+                Showing <strong className="text-ink-strong">{filteredUniversities.length}</strong>{" "}
+                of <strong className="text-ink-strong">{UNIVERSITY_SUGGESTIONS.length}</strong>{" "}
+                {UNIVERSITY_SUGGESTIONS.length === 1 ? "University" : "Universities"}
+              </>
+            ) : (
+              <>
+                Showing <strong className="text-ink-strong">{filteredUniversities.length}</strong>{" "}
+                {filteredUniversities.length === 1 ? "University" : "Universities"}
+              </>
+            )}
           </p>
         </div>
 
@@ -280,7 +289,7 @@ export function UniversitySuggestionsExplorer() {
                 <UniversitySuggestionsCard
                   key={item.university.id}
                   item={item}
-                  priority={index < 4}
+                  priority={index < 2}
                 />
               ))}
             </div>

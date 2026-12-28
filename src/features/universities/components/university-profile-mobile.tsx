@@ -1,7 +1,7 @@
 "use client";
 
 import { ChevronDown, ChevronRight, Home, MapPin, Search } from "lucide-react";
-import Image from "next/image";
+import { OptimizedPicture } from "@/components/ui/optimized-picture";
 import Link from "next/link";
 import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 
@@ -179,11 +179,11 @@ export function UniversityProfileMobile({ bundle, videoSlot }: UniversityProfile
       <section className="m-hero" aria-label={`${university.name} overview`}>
         {resolvedCampusImage ? (
           <div className="m-hero-bg relative" aria-hidden="true">
-            <Image
+            <OptimizedPicture
               src={resolvedCampusImage}
               alt=""
               fill
-              loading="lazy"
+              loading="eager"
               fetchPriority="high"
               sizes="(max-width: 1023px) 100vw, 1px"
               className="object-cover object-center"

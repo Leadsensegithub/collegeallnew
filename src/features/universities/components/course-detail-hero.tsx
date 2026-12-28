@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { OptimizedPicture } from "@/components/ui/optimized-picture";
 
 import type { ResolvedCourseBundle } from "../types";
 import "./course-detail-hero.css";
@@ -55,11 +55,12 @@ export function CourseDetailHero({ bundle, heroImage }: CourseDetailHeroProps) {
 
         {resolvedHeroImage ? (
           <div className="cdh-photo-wrap">
-            <Image
+            <OptimizedPicture
               src={resolvedHeroImage}
               alt={`${program.name} — ${university.name}`}
               fill
-              preload
+              loading="eager"
+              fetchPriority="high"
               sizes="(min-width: 1024px) 720px, 100vw"
               className="cdh-photo-img"
             />

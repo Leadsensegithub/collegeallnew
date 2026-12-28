@@ -31,9 +31,9 @@ function FacultyAvatar({
         <Image
           src={photoUrl}
           alt={member.name}
-          width={84}
-          height={84}
-          unoptimized
+          fill
+          loading="lazy"
+          sizes="84px"
           onError={() => setImageError(true)}
           className="ufs-avatar-img"
         />

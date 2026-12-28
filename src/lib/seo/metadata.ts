@@ -16,6 +16,10 @@ export interface BuildMetadataInput {
   readonly noindex?: boolean | undefined;
   readonly follow?: boolean | undefined;
   readonly titleAbsolute?: boolean | undefined;
+  readonly ogTitle?: string | undefined;
+  readonly ogDescription?: string | undefined;
+  readonly preserveExactDescription?: boolean | undefined;
+  readonly canonicalUrl?: string | undefined;
 }
 
 const DEFAULT_META_DESCRIPTION =
@@ -171,14 +175,25 @@ export function buildMetadata({
   noindex = false,
   follow,
   titleAbsolute = false,
+  ogTitle: explicitOgTitle,
+  ogDescription: explicitOgDescription,
+  preserveExactDescription = false,
+  canonicalUrl,
 }: BuildMetadataInput): Metadata {
   const { NEXT_PUBLIC_SITE_NAME } = getPublicEnv();
   const safeTitle = title.trim() || NEXT_PUBLIC_SITE_NAME;
-  const safeDescription = truncateDescription(description, 155);
-  const canonical = buildCanonicalUrl(normalizeCanonicalPath(path));
-  const ogTitle = safeTitle.includes(NEXT_PUBLIC_SITE_NAME)
-    ? safeTitle
-    : `${safeTitle} | ${NEXT_PUBLIC_SITE_NAME}`;
+  const safeDescription = preserveExactDescription
+    ? normalizeDescriptionText(description) || DEFAULT_META_DESCRIPTION
+    : truncateDescription(description, 155);
+  const canonical = canonicalUrl?.trim() || buildCanonicalUrl(normalizeCanonicalPath(path));
+  const resolvedOgTitle =
+    explicitOgTitle?.trim() ||
+    (safeTitle.includes(NEXT_PUBLIC_SITE_NAME)
+      ? safeTitle
+      : `${safeTitle} | ${NEXT_PUBLIC_SITE_NAME}`);
+  const resolvedOgDescription = explicitOgDescription?.trim()
+    ? normalizeDescriptionText(explicitOgDescription)
+    : safeDescription;
 
   const siteAllowsIndexing = shouldIndexSite();
   const pageIndexable = isIndexable(record) && !noindex;
@@ -205,8 +220,8 @@ export function buildMetadata({
       canonical,
     },
     openGraph: {
-      title: ogTitle,
-      description: safeDescription,
+      title: resolvedOgTitle,
+      description: resolvedOgDescription,
       url: canonical,
       siteName: NEXT_PUBLIC_SITE_NAME,
       type,
@@ -215,8 +230,8 @@ export function buildMetadata({
     },
     twitter: {
       card: "summary_large_image",
-      title: ogTitle,
-      description: safeDescription,
+      title: resolvedOgTitle,
+      description: resolvedOgDescription,
       ...(ogImages ? { images: ogImages.map((img) => img.url) } : {}),
     },
     robots,

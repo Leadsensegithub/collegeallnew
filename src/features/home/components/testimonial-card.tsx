@@ -58,7 +58,6 @@ export function TestimonialCard({ testimonials, notice, className }: Testimonial
               alt={current.image.alt}
               fill
               sizes="144px"
-              unoptimized
               className="object-cover"
             />
           ) : (

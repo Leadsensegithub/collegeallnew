@@ -109,12 +109,22 @@ describe("Footer", () => {
 
     const onlineMbaToggle = screen.getByRole("button", { name: "Online MBA" });
     const universitiesToggle = screen.getByRole("button", { name: "Universities" });
+    const specialisationsToggle = screen.getByRole("button", { name: "Specialisations" });
     expect(onlineMbaToggle.getAttribute("aria-expanded")).toBe("true");
     expect(universitiesToggle.getAttribute("aria-expanded")).toBe("false");
+    expect(specialisationsToggle.getAttribute("aria-expanded")).toBe("true");
 
+    // Footer accordion sections toggle independently so users can compare groups.
     await user.click(universitiesToggle);
-    expect(onlineMbaToggle.getAttribute("aria-expanded")).toBe("false");
     expect(universitiesToggle.getAttribute("aria-expanded")).toBe("true");
+    expect(onlineMbaToggle.getAttribute("aria-expanded")).toBe("true");
+
+    // Keyboard activation collapses and re-expands individual sections.
+    onlineMbaToggle.focus();
+    await user.keyboard("{Enter}");
+    expect(onlineMbaToggle.getAttribute("aria-expanded")).toBe("false");
+    await user.keyboard(" ");
+    expect(onlineMbaToggle.getAttribute("aria-expanded")).toBe("true");
 
     for (const label of ["Facebook", "YouTube", "LinkedIn", "Instagram"]) {
       const links = screen.getAllByRole("link", {

@@ -7,6 +7,7 @@ import { UniversityLogoImage } from "@/components/ui/university-campus-media";
 import { getUniversityMedia } from "@/lib/university-media";
 
 import { resolveUniversityDestinationHref } from "../data/catalog";
+import { getUniversityClassificationLabel } from "../data/universities-data";
 import type { UniversitySuggestionItem } from "../data/suggestions-data";
 
 interface FeaturedUniversitiesStripProps {
@@ -29,7 +30,7 @@ export function FeaturedUniversitiesStrip({ items }: FeaturedUniversitiesStripPr
             id="featured-universities-title"
             className="mt-1 text-xl font-bold text-ink-strong sm:text-2xl"
           >
-            Recommended Partner Institutions
+            Our Featured University Partners
           </h2>
         </div>
         <Link
@@ -43,6 +44,7 @@ export function FeaturedUniversitiesStrip({ items }: FeaturedUniversitiesStripPr
       <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
         {items.map(({ university, profile, programCount }) => {
           const media = getUniversityMedia(university);
+          const classificationLabel = getUniversityClassificationLabel(university);
           const href = resolveUniversityDestinationHref(university);
           return (
             <Link key={university.id} href={href} className="group block h-full">
@@ -62,9 +64,11 @@ export function FeaturedUniversitiesStrip({ items }: FeaturedUniversitiesStripPr
 
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-1.5">
-                    <Badge variant="neutral" className="px-2 py-0 text-[0.625rem]">
-                      {university.universityType}
-                    </Badge>
+                    {classificationLabel ? (
+                      <Badge variant="neutral" className="px-2 py-0 text-[0.625rem]">
+                        {classificationLabel}
+                      </Badge>
+                    ) : null}
                     <span className="text-[0.6875rem] font-semibold text-primary">
                       {programCount} Courses
                     </span>

@@ -14,6 +14,7 @@ import {
   type TouchEvent,
 } from "react";
 
+import { getOptimizedSrcSets } from "@/lib/optimized-image-manifest";
 import { GopuramIllustration } from "@/components/brand/tamil-nadu-skyline";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/utils/cn";
@@ -26,7 +27,6 @@ import {
   type HeroSlide,
 } from "../data/hero-slides";
 import "./home-hero.css";
-import { ResilientHomeImage } from "./resilient-home-image";
 
 const SWIPE_THRESHOLD_PX = 40;
 
@@ -87,24 +87,11 @@ function HeroBottomWave() {
 }
 
 function DefaultHeroSlide({ isActive }: { isActive: boolean }) {
+  const desktopBanner = getOptimizedSrcSets("/images/home/banner-n-hd.webp");
+  const mobileTeam = getOptimizedSrcSets("/images/home/Ls-group-t-hd.webp");
+
   return (
     <div className="relative isolate overflow-hidden bg-surface-sky pt-20 sm:pt-24 lg:flex lg:h-full lg:flex-col lg:justify-center lg:pt-header">
-      {/* Desktop campus + team backdrop (preserved on xl+ where banner aspect aligns cleanly with 2 columns) */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none relative hidden xl:absolute xl:inset-0 xl:-z-2 xl:block"
-      >
-        <Image
-          src="/images/home/banner-n.webp"
-          alt=""
-          fill
-          loading="lazy"
-          fetchPriority="high"
-          sizes="(min-width: 1280px) 100vw, 1px"
-          className="object-cover object-right-bottom"
-        />
-      </div>
-
       {/* Mobile, tablet & 1024px sky-blue campus backdrop */}
       <div
         aria-hidden="true"
@@ -125,9 +112,9 @@ function DefaultHeroSlide({ isActive }: { isActive: boolean }) {
         className="pointer-events-none absolute inset-x-0 top-0 -z-10 h-44 bg-linear-to-b from-white/90 via-white/55 to-transparent lg:h-28 lg:from-white/80 lg:via-white/35"
       />
 
-      <div className="relative z-10 container-site grid items-end gap-2 sm:gap-4 lg:h-full lg:grid-cols-[minmax(0,0.45fr)_minmax(0,0.55fr)] lg:gap-4 xl:grid-cols-[minmax(0,0.42fr)_minmax(0,0.58fr)] xl:gap-8">
-        {/* Value proposition & primary CTA (centered on mobile/tablet, left-aligned on desktop) */}
-        <div className="flex flex-col items-center gap-3 pb-1 text-center sm:gap-4 sm:pb-2 lg:items-start lg:self-center lg:pt-4 lg:pb-16 lg:text-left xl:pt-6 xl:pb-24">
+      <div className="relative z-10 container-site grid items-end gap-2 sm:gap-4 lg:h-full lg:grid-cols-[minmax(0,0.45fr)_minmax(0,0.55fr)] lg:gap-4 lg:pl-11 xl:static xl:grid-cols-[minmax(0,0.42fr)_minmax(0,0.58fr)] xl:gap-8 xl:pl-12">
+        {/* Value proposition & primary CTA (centered on mobile/tablet, vertically centered left-aligned on desktop) */}
+        <div className="relative z-10 flex flex-col items-center gap-3 pb-1 text-center sm:gap-4 sm:pb-2 lg:items-start lg:self-center lg:py-8 lg:text-left xl:py-10">
           <p className="inline-flex max-w-full flex-wrap items-center justify-center gap-2 rounded-full border border-brand-200 bg-white/95 px-3 py-1 text-xs shadow-xs sm:px-3.5 sm:py-1.5 sm:text-sm">
             <GraduationCap aria-hidden="true" className="size-4 shrink-0 text-primary" />
 
@@ -136,7 +123,7 @@ function DefaultHeroSlide({ isActive }: { isActive: boolean }) {
             </span>
           </p>
 
-          <h1 className="text-[clamp(1.5rem,5.4vw,2.75rem)] leading-[1.12] font-bold tracking-tight text-ink-strong lg:text-[clamp(1.625rem,2.65vw,2.75rem)]">
+          <h1 className="text-[clamp(1.5rem,5.4vw,2.75rem)] leading-[1.12] font-bold tracking-tight text-ink-strong lg:text-[clamp(1.5rem,2.3vw,2.35rem)]">
             <span className="block">Find the right university.</span>
 
             <span className="mt-0.5 block text-[#E53945]">
@@ -161,7 +148,7 @@ function DefaultHeroSlide({ isActive }: { isActive: boolean }) {
             </span>
           </h1>
 
-          <p className="mt-1 max-w-md text-sm leading-relaxed font-medium text-ink-muted sm:text-base lg:max-w-[26rem] lg:text-[1.0625rem] xl:max-w-[31rem]">
+          <p className="mt-1 max-w-md text-sm leading-relaxed font-medium text-ink-muted sm:text-base lg:max-w-[24rem] lg:text-[1rem] xl:max-w-[26rem]">
             Take the next step towards your future with expert guidance and personalised
             counselling.
           </p>
@@ -173,21 +160,39 @@ function DefaultHeroSlide({ isActive }: { isActive: boolean }) {
           </Button>
         </div>
 
-        {/* Staff team cutout placed cleanly below CTA on <lg, and in right column at 1024px (lg) */}
-        <div className="relative -mx-2 flex items-end justify-center overflow-visible pt-1 pb-5 sm:mx-0 sm:pb-7 lg:mx-0 lg:justify-end lg:self-end lg:pt-0 lg:pb-10 xl:hidden">
-          <div className="relative w-full max-w-[30rem] sm:max-w-[38rem] lg:max-w-none">
-            <ResilientHomeImage
-              src="/images/home/Ls-group-t.webp"
-              alt="CollegeAll admissions counsellors and student guidance team"
-              fallbackLabel="CollegeAll team group image unavailable"
-              width={1280}
-              height={458}
-              loading="lazy"
-              fetchPriority="high"
-              sizes="(max-width: 1023px) 100vw, (max-width: 1279px) 55vw, 1px"
-              className="h-auto w-full object-contain object-bottom drop-shadow-[0_10px_22px_rgba(8,36,92,0.16)]"
+        {/* Single art-directed <picture> ensures eager LCP loading with ZERO competing downloads:
+            - xl+ renders banner-n.webp full-bleed across the hero root
+            - <xl renders Ls-group-t.webp cleanly inside column 2 below/beside CTA */}
+        <div className="relative -mx-2 flex items-end justify-center overflow-visible pt-1 pb-5 sm:mx-0 sm:pb-7 lg:mx-0 lg:justify-end lg:self-end lg:pt-0 lg:pb-10 xl:contents">
+          <picture className="block w-full max-w-[30rem] sm:max-w-[38rem] lg:max-w-none xl:contents">
+            {/* Serve high-quality WebP srcSet directly for these detailed group photographs
+                so HiDPI/desktop displays always receive full native 1920w / 1280w clarity
+                (exact original bytes at native width, zero generational blur). */}
+            <source
+              media="(min-width: 1280px)"
+              type="image/webp"
+              srcSet={desktopBanner.webpSrcSet ?? desktopBanner.fallbackSrc}
+              sizes="100vw"
             />
-          </div>
+            {mobileTeam.webpSrcSet ? (
+              <source
+                type="image/webp"
+                srcSet={mobileTeam.webpSrcSet}
+                sizes="(max-width: 1023px) 100vw, 55vw"
+              />
+            ) : null}
+            <img
+              src={mobileTeam.fallbackSrc}
+              width={1600}
+              height={573}
+              sizes="(max-width: 1023px) 100vw, 55vw"
+              alt="CollegeAll admissions counsellors and student guidance team"
+              loading="eager"
+              fetchPriority="high"
+              decoding="async"
+              className="h-auto w-full object-contain object-bottom drop-shadow-[0_10px_22px_rgba(8,36,92,0.16)] xl:pointer-events-none xl:absolute xl:inset-0 xl:-z-2 xl:h-full xl:w-full xl:object-cover xl:object-right-bottom xl:drop-shadow-none"
+            />
+          </picture>
         </div>
 
         {/* Desktop spacer column matching banner-n.webp composition (xl+) */}
@@ -208,7 +213,9 @@ interface VideoHeroSlideProps {
   slide: Extract<HeroSlide, { kind: "video" }>;
   isActive: boolean;
   mounted: boolean;
+  heroInView: boolean;
   reducedMotion: boolean;
+  isErrored: boolean;
   resolvedDimensions?: VideoDimensions | undefined;
   setVideoRef: (el: HTMLVideoElement | null) => void;
   onLoadedMetadata: (el: HTMLVideoElement) => void;
@@ -220,7 +227,9 @@ function VideoHeroSlide({
   slide,
   isActive,
   mounted,
+  heroInView,
   reducedMotion,
+  isErrored,
   resolvedDimensions,
   setVideoRef,
   onLoadedMetadata,
@@ -231,33 +240,45 @@ function VideoHeroSlide({
   const mobileAspect = resolvedDimensions
     ? `${resolvedDimensions.width} / ${resolvedDimensions.height}`
     : "16 / 9";
+  const shouldAttachSource = mounted && isActive && heroInView && !reducedMotion && !isErrored;
 
   return (
     <div className="relative flex w-full flex-col overflow-hidden bg-[#0a1230] pt-header-mobile lg:block lg:h-full lg:w-full lg:pt-0">
-      {/* Video layer: full 16:9 scene on mobile; full-bleed cover with 50% 60% crop on lg+ */}
+      {/* Video layer: full 16:9 scene on mobile; full-bleed cover on lg+ */}
       <div
         className="relative aspect-video w-full shrink-0 overflow-hidden bg-[#0a1230] lg:absolute lg:inset-0 lg:aspect-auto! lg:h-[560px] lg:w-full"
         style={{ aspectRatio: mobileAspect } as CSSProperties}
       >
-        {mounted ? (
+        {/* Lightweight poster stays visible immediately and acts as fallback on error / reduced motion */}
+        {slide.poster ? (
+          <Image
+            src={slide.poster}
+            alt=""
+            fill
+            loading="lazy"
+            sizes="100vw"
+            className="block h-full w-full object-contain lg:object-cover lg:object-center"
+          />
+        ) : null}
+
+        {mounted && !isErrored ? (
           <video
             ref={setVideoRef}
             muted
             playsInline
-            autoPlay={isActive && !reducedMotion}
+            autoPlay={shouldAttachSource}
             loop
-            preload={isActive ? "metadata" : "none"}
+            preload={shouldAttachSource ? "metadata" : "none"}
             width={resolvedDimensions?.width}
             height={resolvedDimensions?.height}
-            poster={slide.poster ?? `${slide.video}#t=0.1`}
+            poster={slide.poster}
+            src={shouldAttachSource ? slide.video : undefined}
             aria-hidden="true"
             onLoadedMetadata={(event) => onLoadedMetadata(event.currentTarget)}
             onPlaying={(event) => onPlaying(event.currentTarget)}
             onError={onError}
-            className="block h-auto w-full object-contain lg:absolute lg:inset-0 lg:h-full lg:w-full lg:object-cover lg:object-center"
-          >
-            <source src={slide.video} type="video/mp4" onError={onError} />
-          </video>
+            className="relative block h-auto w-full object-contain lg:absolute lg:inset-0 lg:h-full lg:w-full lg:object-cover lg:object-center"
+          />
         ) : null}
 
         {/* Mobile bottom 28px blend into #0a1230 text panel */}
@@ -338,6 +359,7 @@ function VideoHeroSlide({
 export function HomeHero() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [dotRestartKey, setDotRestartKey] = useState(0);
+  const [heroInView, setHeroInView] = useState(true);
   const [erroredSlideIds, setErroredSlideIds] = useState<Readonly<Record<string, boolean>>>({});
   const [slideDurationsMs, setSlideDurationsMs] = useState<Readonly<Record<string, number>>>({});
   const [slideDimensions, setSlideDimensions] = useState<Readonly<Record<string, VideoDimensions>>>(
@@ -360,6 +382,7 @@ export function HomeHero() {
     () => false,
   );
 
+  const sectionRef = useRef<HTMLElement | null>(null);
   const videoRefs = useRef<(HTMLVideoElement | null)[]>([]);
   const videoAdvanceTimerRef = useRef<number | null>(null);
   const videoSafetyTimerRef = useRef<number | null>(null);
@@ -368,7 +391,7 @@ export function HomeHero() {
 
   const slideCount = HERO_SLIDES.length;
   const activeSlide = HERO_SLIDES[activeIndex] ?? HERO_SLIDES[0]!;
-  const isPaused = isDocumentHidden || reducedMotion;
+  const isPaused = isDocumentHidden || reducedMotion || !heroInView;
   const isAutoplaying = !isPaused;
   const activeDurationMs =
     activeSlide.kind === "default"
@@ -406,6 +429,23 @@ export function HomeHero() {
 
   const goPrev = useCallback(() => goToSlide(activeIndex - 1), [activeIndex, goToSlide]);
   const goNext = useCallback(() => goToSlide(activeIndex + 1), [activeIndex, goToSlide]);
+
+  // Pause hero video playback whenever the hero scrolls out of the viewport
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const entry = entries[0];
+        if (entry) {
+          setHeroInView(entry.isIntersecting);
+        }
+      },
+      { threshold: 0.05 },
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   // Synchronize video playback state with active slide, tab visibility, and reduced motion (never hover)
   useEffect(() => {
@@ -549,6 +589,7 @@ export function HomeHero() {
 
   return (
     <section
+      ref={sectionRef}
       role="region"
       aria-roledescription="carousel"
       aria-label="Featured highlights"
@@ -587,7 +628,9 @@ export function HomeHero() {
                     slide={slide}
                     isActive={isActive}
                     mounted={mounted}
+                    heroInView={heroInView}
                     reducedMotion={reducedMotion}
+                    isErrored={Boolean(erroredSlideIds[slide.id])}
                     resolvedDimensions={slideDimensions[slide.id]}
                     setVideoRef={(el) => {
                       videoRefs.current[index] = el;
@@ -613,7 +656,7 @@ export function HomeHero() {
               type="button"
               aria-label="Previous slide"
               onClick={goPrev}
-              className="absolute top-1/2 left-3 z-30 hidden size-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-white/35 bg-[rgba(10,18,48,0.6)] text-white backdrop-blur-xs transition-colors duration-150 hover:bg-[rgba(10,18,48,0.85)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ffc22a] lg:inline-flex"
+              className="absolute top-1/2 left-1.5 z-30 hidden size-9 -translate-y-1/2 cursor-pointer items-center justify-center rounded-full border border-white/35 bg-[rgba(10,18,48,0.6)] text-white backdrop-blur-xs transition-colors duration-150 hover:bg-[rgba(10,18,48,0.85)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ffc22a] lg:inline-flex"
             >
               <ChevronLeft aria-hidden="true" className="size-4.5" />
             </button>

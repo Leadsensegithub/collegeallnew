@@ -68,7 +68,6 @@ function RecruiterLogoTile({ recruiter }: { readonly recruiter: NormalizedRecrui
             alt={recruiter.name}
             fill
             sizes="132px"
-            unoptimized
             onError={() => setImageFailed(true)}
             style={{
               objectFit: "contain",

@@ -46,7 +46,7 @@ function LogoTileContent({ item }: { readonly item: RecruiterLogoItem }) {
         alt={item.name}
         width={156}
         height={76}
-        unoptimized
+        sizes="156px"
         className="hp-rec-logo-img"
       />
     );

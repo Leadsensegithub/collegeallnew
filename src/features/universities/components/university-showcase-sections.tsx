@@ -205,7 +205,6 @@ export function UniversityShowcaseLearnerProfilesSection({
                         alt={item.name}
                         fill
                         sizes="60px"
-                        unoptimized
                         className="ush-img-cover"
                       />
                     ) : (

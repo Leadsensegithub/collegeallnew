@@ -20,5 +20,6 @@ export const notoSansTamil = Noto_Sans_Tamil({
   subsets: ["tamil"],
   weight: ["400", "500", "600", "700"],
   display: "swap",
+  preload: false,
   variable: "--font-noto-sans-tamil",
 });

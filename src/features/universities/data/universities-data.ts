@@ -9,6 +9,26 @@ export const UNIVERSITY_TYPE_OPTIONS: readonly UniversityTypeOption[] = [
   "Deemed University",
 ];
 
+/**
+ * Returns the verified legal classification display label for an institution
+ * without mutating the underlying filter enum (`UniversityTypeOption`).
+ */
+export function getUniversityClassificationLabel(
+  university: Pick<UniversityEntry, "slug" | "universityType">,
+): string | undefined {
+  switch (university.slug) {
+    case "liba":
+      return "Autonomous Business School";
+    case "bharathidasan-university":
+      return "State Public University";
+    case "amrita-university":
+    case "hindustan-university":
+      return "Deemed-to-be University";
+    default:
+      return university.universityType;
+  }
+}
+
 interface DoctorateUniversityMetadata {
   readonly city: string;
   readonly state: string;
@@ -35,7 +55,7 @@ const DOCTORATE_UNIVERSITY_METADATA: Readonly<Record<string, DoctorateUniversity
     courseCategory: "Business & Management",
     overview:
       "Swiss private business school delivering flexible online doctoral programmes for senior professionals, managers, and global executives.",
-    highlights: ["EduQua Certified Institution", "IACBE & ACBSP Member", "10+ DBA Specializations"],
+    highlights: ["EduQua Certified Institution", "IACBE & ACBSP Member", "10+ DBA Specialisations"],
   },
   "edgewood-university": {
     city: "Madison",
@@ -121,8 +141,8 @@ export const UNIVERSITIES_CATALOG: readonly UniversityEntry[] = [
     logo: "/images/universities/liba.webp",
     headerLogo: "/images/universities/header-logos/liba.webp",
     overview:
-      "Chennai-based Jesuit management institute (est. 1979) offering AICTE-approved Online PGDM, PGP programmes, On-Campus Executive Diplomas, and Full-Time PGDM.",
-    highlights: ["AICTE Approved PGDM", "NBA & SAQS Accredited", "AACSB Global Member"],
+      "Chennai-based private autonomous Jesuit business school (est. 1979; not a university) offering AICTE-approved Online PGDM, PGP programmes, On-Campus Executive Diplomas, and Full-Time PGDM.",
+    highlights: ["Autonomous Business School", "AICTE Approved PGDM", "NBA & SAQS Accredited"],
   },
   {
     id: "bharathidasan",
@@ -144,7 +164,7 @@ export const UNIVERSITIES_CATALOG: readonly UniversityEntry[] = [
   {
     id: "amrita-university",
     slug: "amrita-university",
-    name: "Amrita University",
+    name: "Amrita Vishwa Vidyapeetham",
     shortName: "AMRITA",
     city: "Coimbatore",
     state: "Tamil Nadu",
@@ -155,13 +175,13 @@ export const UNIVERSITIES_CATALOG: readonly UniversityEntry[] = [
     logo: "/images/universities/amirta-fav.png",
     headerLogo: "/images/universities/header-logos/amrita.webp",
     overview:
-      "Multi-campus deemed university providing engineering, sciences, business, and online degree options.",
+      "Multi-campus deemed-to-be university (UGC Act Section 3) providing engineering, sciences, business, and online degree options.",
     highlights: ["Deemed-to-be University", "Engineering & Sciences", "Kochi Campus"],
   },
   {
     id: "hindustan-university",
     slug: "hindustan-university",
-    name: "Hindustan University",
+    name: "Hindustan Institute of Technology and Science (HITS)",
     shortName: "HITS",
     city: "Chennai",
     state: "Tamil Nadu",
@@ -172,7 +192,7 @@ export const UNIVERSITIES_CATALOG: readonly UniversityEntry[] = [
     logo: "/images/universities/hindustan-logo.webp",
     headerLogo: "/images/universities/header-logos/hindustan.webp",
     overview:
-      "Chennai-based deemed university delivering undergraduate, postgraduate, and online programs in engineering and management.",
+      "Chennai-based deemed-to-be university (UGC Act Section 3) delivering undergraduate, postgraduate, and online programmes in engineering and management.",
     highlights: ["Deemed-to-be University", "Engineering & Aviation", "Chennai, Tamil Nadu"],
   },
   ...DOCTORATE_UNIVERSITIES,

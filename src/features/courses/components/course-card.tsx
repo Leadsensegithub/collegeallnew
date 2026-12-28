@@ -56,7 +56,7 @@ export function CourseCard({ course }: CourseCardProps) {
                   alt={`${course.universityName} logo`}
                   width={24}
                   height={24}
-                  unoptimized
+                  sizes="24px"
                   className="size-full object-contain"
                 />
               </span>

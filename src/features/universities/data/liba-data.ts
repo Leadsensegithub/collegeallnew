@@ -36,15 +36,15 @@ export const LIBA_PROGRAMS: readonly ProgramRecord[] = [
     department: "Management Studies · AICTE Approved Online PGDM",
     certificateAwarded: "AICTE-Approved Post Graduate Diploma in Management (LIBA)",
     intakeInfo:
-      "Working professionals & graduates · Academic Pathway to Golden Gate University, USA",
+      "Working professionals & graduates · Optional international pathway with Golden Gate University, USA (subject to admission & credit-transfer requirements)",
     overview:
-      "AICTE-approved 2-year online PGDM structured across 6 trimesters (96 credits) for working professionals, blending management fundamentals, ethical Jesuit leadership, 5 major specializations (with dual-specialization option), weekend masterclasses, and a mentored industry capstone project.",
+      "AICTE-approved 2-year online PGDM structured across 6 trimesters (96 credits) for working professionals, blending management fundamentals, ethical Jesuit leadership, 5 major specialisations (with dual-specialisation option), weekend masterclasses, and a mentored industry capstone project.",
     highlights: [
       "AICTE Approved 2-Year PGDM across 6 Trimesters (96 Credits)",
       "100% Online Delivery with Weekend Live Masterclasses & Campus Immersion Option",
-      "5 Specialization Tracks with Dual Specialization Flexibility (+12 Credits)",
+      "5 Specialisation Tracks with Dual Specialisation Flexibility (+12 Credits)",
       "Industry Capstone Project & Corporate Board Viva Defense",
-      "Golden Gate University (USA) International Study Pathway Option",
+      "Optional International Pathway to Golden Gate University (USA) — separate admission, credit-transfer & completion requirements apply (second degree not automatically awarded)",
     ],
     learningMethodology: [
       "Asynchronous LMS lectures paired with live weekend faculty masterclasses",
@@ -245,7 +245,7 @@ export const LIBA_PROGRAMS: readonly ProgramRecord[] = [
     certificateAwarded: "Post Graduate Diploma in Management (AICTE Approved & AIU MBA Equivalent)",
     intakeInfo: "Batch 2026–2028 Open (15% supernumerary quota for CIWGC, OCI & Foreign Nationals)",
     overview:
-      "LIBA's flagship 2-year Full-Time Residential PGDM at Loyola Campus, Chennai (AICTE approved, NBA accredited, AACSB member, NIRF #55, AIU MBA equivalent). Combines experiential outdoor training, C.K. Prahalad Centre rural immersion, plant field visits, Year-2 dual specializations, and an 8–10 week summer corporate internship.",
+      "LIBA's flagship 2-year Full-Time Residential PGDM at Loyola Campus, Chennai (AICTE approved, NBA accredited, AACSB member, NIRF #55, AIU MBA equivalent). Combines experiential outdoor training, C.K. Prahalad Centre rural immersion, plant field visits, Year-2 dual specialisations, and an 8–10 week summer corporate internship.",
     highlights: [
       "AICTE Approved, NBA Accredited & AIU MBA Equivalence (NIRF #55 Ranked)",
       "Full-Time Residential 2-Year Programme at Loyola Campus, Chennai",
@@ -642,7 +642,7 @@ export const LIBA_SPECIALIZATIONS: readonly SpecializationRecord[] = [
     name: "Healthcare Management",
     summary:
       "Healthcare delivery operations, policy frameworks, quality management, and hospital leadership.",
-    accreditationNote: "Dual Specialization (+12 Credits Option Available)",
+    accreditationNote: "Dual Specialisation (+12 Credits Option Available)",
     sourceUrl: "https://libaonline.com/courses/onlinepgdm/",
     verifiedOn: LIBA_VERIFIED_ON,
   },
@@ -756,7 +756,7 @@ export const LIBA_CURRICULUM: readonly CurriculumTermRecord[] = [
     universityId: LIBA_UNIVERSITY_ID,
     programId: "liba-online-pgdm",
     termLabel: "Trimester 4",
-    subtitle: "Specialization Major",
+    subtitle: "Specialisation Major",
     courses: [
       { title: "Marketing" },
       { title: "Finance" },
@@ -1364,9 +1364,9 @@ export const LIBA_ADDITIONAL_FEES: readonly AdditionalFeeRecord[] = [
     id: "liba-fee-refund-policy",
     universityId: LIBA_UNIVERSITY_ID,
     category: "other",
-    label: "Tuition Refund & LeadSense Billing Guarantee",
-    amountDisplay: "100% Tuition Refund (Policy Terms)",
-    frequency: "Within 45 days of payment OR 15 days from programme start (whichever is earlier)",
+    label: "Tuition Refund & Official Policy Terms",
+    amountDisplay: "Governed by Official LIBA Policy",
+    frequency: "Confirm applicable refund window & non-refundable fees for your programme prior to payment",
     refundable: true,
     notes:
       "Authorized online admissions & payment billing is managed by LeadSense Media India Pvt. Ltd. under formal LIBA MoU (signed 8 Dec 2020). Check exact deductions on registration fee in official terms.",
@@ -1660,7 +1660,7 @@ export const LIBA_FAQS: readonly FaqRecord[] = [
     category: "Accreditation & Pathway",
     question: "Is the LIBA Online PGDM AICTE approved and eligible for international pathways?",
     answer:
-      "Yes. According to libaonline.com/courses/onlinepgdm/, the 2-year (6-trimester, 96-credit) Online PGDM is AICTE approved and offers a pathway progression option with Golden Gate University, USA.",
+      "Yes. According to libaonline.com/courses/onlinepgdm/, the 2-year (6-trimester, 96-credit) Online PGDM is AICTE approved and includes an optional international pathway with Golden Gate University (USA). Participation is subject to applicable programme and admission requirements; a second degree is NOT automatically awarded and depends on Golden Gate University's admission, academic, credit-transfer, and completion requirements.",
     sourceUrl: "https://libaonline.com/courses/onlinepgdm/",
     verifiedOn: LIBA_VERIFIED_ON,
   },
@@ -1692,7 +1692,7 @@ export const LIBA_FAQS: readonly FaqRecord[] = [
     category: "On-Campus Executive Diplomas",
     question: "Are the 6 LIBA Executive Diplomas taught online or on campus?",
     answer:
-      "All 6 specializations on /courses/executive-diploma/ (HRM, Marketing, Investment Analysis, Logistics & SCM, Generative AI, and Corporate Finance) are delivered on campus at Loyola Campus, Nungambakkam, Chennai — either Mon–Thu evenings (6:45–8:30 PM) or Sat–Sun weekend sessions.",
+      "All 6 specialisations on /courses/executive-diploma/ (HRM, Marketing, Investment Analysis, Logistics & SCM, Generative AI, and Corporate Finance) are delivered on campus at Loyola Campus, Nungambakkam, Chennai — either Mon–Thu evenings (6:45–8:30 PM) or Sat–Sun weekend sessions.",
     sourceUrl: "https://libaonline.com/courses/executive-diploma/",
     verifiedOn: LIBA_VERIFIED_ON,
   },
@@ -1700,9 +1700,9 @@ export const LIBA_FAQS: readonly FaqRecord[] = [
     id: "liba-faq-billing-partner",
     universityId: LIBA_UNIVERSITY_ID,
     category: "Billing & Refund",
-    question: "Who processes online admissions and tuition billing for LIBA?",
+    question: "Who processes online admissions and tuition billing for LIBA, and what is the refund policy?",
     answer:
-      "LeadSense Media India Private Limited is LIBA's authorised partner under an MoU signed on 8 December 2020. Tuition refunds are governed by LIBA terms (100% tuition refund within 45 days of payment or 15 days of start, whichever is earlier).",
+      "LeadSense Media India Private Limited is LIBA's authorised partner under an MoU signed on 8 December 2020. Refund eligibility, applicable periods, deductions, and exceptions are governed by the applicable official LIBA programme refund policy. LIBA's published Terms & Conditions for non-accredited online learning programmes (liba.edu) list a 100% tuition refund within 45 days of payment or 15 days from commencement (whichever is earlier), no refund after 15 days, up to 30 working days for processing, and strictly non-refundable application/admission fees. Applicants for AICTE-approved Online PGDM and other programmes should verify the exact refund schedule in writing with LIBA admissions before paying.",
     sourceUrl: "https://libaonline.com/billing-partner/",
     verifiedOn: LIBA_VERIFIED_ON,
   },
@@ -1736,9 +1736,9 @@ export const LIBA_DISCREPANCIES: readonly DiscrepancyFlag[] = [
   {
     id: "liba-disc-ed-duration-count",
     universityId: LIBA_UNIVERSITY_ID,
-    title: "Executive Diploma Duration (11 Months vs 1 Year) & Specialization Count",
+    title: "Executive Diploma Duration (11 Months vs 1 Year) & Specialisation Count",
     description:
-      "Individual Executive Diploma pages display '11 Months' while the /courses/executive-diploma/ overview title reads '1 Year | 6 Specializations' and body copy mentions '7 industry-aligned specializations'.",
+      "Individual Executive Diploma pages display '11 Months' while the /courses/executive-diploma/ overview title reads '1 Year | 6 Specialisations' and body copy mentions '7 industry-aligned specialisations'.",
     sourceUrls: [
       "https://libaonline.com/courses/executive-diploma/",
       "https://libaonline.com/courses/executive-diploma/human-resource-management/",

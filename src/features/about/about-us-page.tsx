@@ -123,9 +123,9 @@ export function AboutUsPage() {
               src="/images/universities/campus.webp"
               alt="College students smiling together on a university campus"
               fill
-              unoptimized
-              priority
-              sizes="100vw"
+              loading="lazy"
+              fetchPriority="high"
+              sizes="(max-width: 1023px) 100vw, 1px"
               className="object-cover object-[50%_25%]"
             />
             <div aria-hidden="true" className="ab-mob-photo-scrim" />
@@ -259,9 +259,9 @@ export function AboutUsPage() {
                   src="/images/universities/campus.webp"
                   alt="College students smiling together on a university campus"
                   fill
-                  unoptimized
-                  priority
-                  sizes="(max-width: 1024px) 45vw, 580px"
+                  loading="lazy"
+                  fetchPriority="high"
+                  sizes="(min-width: 1024px) 580px, (min-width: 768px) 45vw, 1px"
                   className="object-cover object-[50%_30%]"
                 />
               </div>

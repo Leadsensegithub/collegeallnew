@@ -48,7 +48,7 @@ export function UniversityDirectoryDialog() {
                     fallbackLabel={uni.name}
                     width={56}
                     height={56}
-                    unoptimized
+                    sizes="56px"
                     className="h-10 w-auto max-w-full object-contain"
                   />
                 </div>

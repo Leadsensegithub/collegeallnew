@@ -133,7 +133,7 @@ export const HITS_PROGRAMS: readonly ProgramRecord[] = HITS_SEEDS.map((seed) => 
     verifiedTotalTuition: totalTuition,
     tuitionSummaryText: `${formatInr(totalTuition)} (${formatInr(seed.perSemesterFee)} × ${seed.semesterCount} Semesters)`,
     curriculumStatusNote:
-      "Detailed semester-wise subject syllabus is not itemized on hindustan.collegeall.in; request the official program brochure for the complete subject list.",
+      "Detailed semester-wise subject syllabus is not itemised on hindustan.collegeall.in; request the official programme brochure for the complete subject list.",
     sourceUrl: HITS_URL,
     verifiedOn: VERIFIED_ON,
   };
@@ -145,7 +145,7 @@ export const HITS_SPECIALIZATIONS: readonly SpecializationRecord[] = HITS_SEEDS.
     universityId: "hindustan-university",
     programId: seed.id,
     name: specName,
-    summary: `Listed specialization track under ${seed.name}.`,
+    summary: `Listed specialisation track under ${seed.name}.`,
     perSemesterFee: seed.perSemesterFee,
     totalTuitionFee: seed.perSemesterFee * seed.semesterCount,
     sourceUrl: HITS_URL,
@@ -178,7 +178,7 @@ export const HITS_ADDITIONAL_FEES: readonly AdditionalFeeRecord[] = [
     label: "Admission Registration Fee",
     amount: 1000,
     amountDisplay: "₹1,000 (One-Time)",
-    frequency: "One-time (applicable for all online programs during admission)",
+    frequency: "One-time (applicable for all online programmes during admission)",
     refundable: false,
     sourceUrl: HITS_URL,
     verifiedOn: VERIFIED_ON,
@@ -227,7 +227,7 @@ export const HITS_ADMISSIONS: readonly AdmissionProcessRecord[] = [
     id: "hits-adm-process",
     universityId: "hindustan-university",
     overview:
-      "Direct online admission in 4 steps based on program eligibility without an entrance exam.",
+      "Direct online admission in 4 steps based on programme eligibility without an entrance exam.",
     steps: [
       {
         stepNumber: 1,
@@ -237,7 +237,7 @@ export const HITS_ADMISSIONS: readonly AdmissionProcessRecord[] = [
       {
         stepNumber: 2,
         title: "Counselling Session",
-        description: "Our admission counsellor guides you in selecting the right online program.",
+        description: "Our admission counsellor guides you in selecting the right online programme.",
       },
       {
         stepNumber: 3,
@@ -264,17 +264,17 @@ export const HITS_FAQS: readonly FaqRecord[] = [
     category: "Accreditations",
     question: "Are Hindustan Online degrees UGC approved?",
     answer:
-      "Yes. Hindustan Online degree programs are UGC-entitled and recognized for higher education, government examinations, and employment opportunities as per applicable regulations.",
+      "Yes. Hindustan Online degree programmes are UGC-entitled and recognised for higher education, government examinations, and employment opportunities as per applicable regulations.",
     sourceUrl: HITS_URL,
     verifiedOn: VERIFIED_ON,
   },
   {
     id: "hits-faq-2",
     universityId: "hindustan-university",
-    category: "Programs & Duration",
-    question: "What is the duration of Hindustan Online programs?",
+    category: "Programmes & Duration",
+    question: "What is the duration of Hindustan Online programmes?",
     answer:
-      "Undergraduate programs (BBA, BCA, B.Com) are 3 years (6 semesters), while postgraduate programs (MBA, MCA, MA, M.Sc) are 2 years (4 semesters).",
+      "Undergraduate programmes (BBA, BCA, B.Com) are 3 years (6 semesters), while postgraduate programmes (MBA, MCA, MA, M.Sc) are 2 years (4 semesters).",
     sourceUrl: HITS_URL,
     verifiedOn: VERIFIED_ON,
   },
@@ -284,7 +284,7 @@ export const HITS_FAQS: readonly FaqRecord[] = [
     category: "Admissions",
     question: "Is there any entrance exam for admission?",
     answer:
-      "No. Admission is based on the eligibility criteria of the selected program. Eligible candidates can apply directly online.",
+      "No. Admission is based on the eligibility criteria of the selected programme. Eligible candidates can apply directly online.",
     sourceUrl: HITS_URL,
     verifiedOn: VERIFIED_ON,
   },

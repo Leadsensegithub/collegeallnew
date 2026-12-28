@@ -11,6 +11,8 @@
     "start": "next start",
     "start:production": "next start",
     "start:standalone": "node .next/standalone/server.js",
+    "images:generate": "node scripts/optimize-images.mjs",
+    "images:generate:force": "node scripts/optimize-images.mjs --force",
     "lint": "eslint . --max-warnings=0",
     "lint:fix": "eslint . --fix",
     "typecheck": "next typegen && tsc --noEmit",

@@ -627,7 +627,7 @@ export function CourseBentoBody({
   const tabs: readonly CourseTabItem[] = [
     { id: overviewId, label: "Overview", icon: "overview" },
     ...(hasSpecializations
-      ? [{ id: specializationsId, label: "Specializations", icon: "specializations" as const }]
+      ? [{ id: specializationsId, label: "Specialisations", icon: "specializations" as const }]
       : []),
     ...(hasAccreditation
       ? [{ id: accreditationId, label: "Accreditation", icon: "accreditation" as const }]
@@ -799,7 +799,6 @@ export function CourseBentoBody({
                         src={aboutProgram.image}
                         alt={aboutProgram.imageAlt}
                         fill
-                        unoptimized
                         sizes="(min-width: 1024px) 300px, (min-width: 768px) 38vw, 100vw"
                         className="cb-about-photo"
                       />
@@ -819,7 +818,7 @@ export function CourseBentoBody({
               <CourseSectionCard
                 id={specializationsId}
                 headingId={`${specializationsId}-heading`}
-                title="Specializations"
+                title="Specialisations"
               >
                 <ul className="cb-spec-pills">
                   {specializations.map((spec) => {
@@ -887,7 +886,6 @@ export function CourseBentoBody({
                             src={card.image}
                             alt={card.alt || card.title}
                             fill
-                            unoptimized
                             sizes="(min-width: 1024px) 244px, (min-width: 640px) 46vw, 100vw"
                             className="cb-aud-img"
                           />
@@ -961,7 +959,7 @@ export function CourseBentoBody({
                             alt={degreeHighlight.certificateAlt}
                             width={640}
                             height={460}
-                            unoptimized
+                            sizes="(max-width: 768px) 100vw, 480px"
                             className="cb-degree-cert-img"
                           />
                         </div>
@@ -1090,23 +1088,25 @@ export function CourseBentoBody({
                                   <Image
                                     src={asset.src}
                                     alt={asset.alt}
-                                    width={100}
-                                    height={44}
-                                    unoptimized
+                                    fill
+                                    loading="lazy"
+                                    sizes="100px"
                                     className="cb-acc-logo-img"
                                   />
                                 </span>
                               ))}
                             </div>
                           ) : logoAssets[0] ? (
-                            <Image
-                              src={logoAssets[0].src}
-                              alt={logoAssets[0].alt}
-                              width={140}
-                              height={50}
-                              unoptimized
-                              className="cb-acc-logo-img"
-                            />
+                            <span className="cb-acc-logo-single">
+                              <Image
+                                src={logoAssets[0].src}
+                                alt={logoAssets[0].alt}
+                                fill
+                                loading="lazy"
+                                sizes="140px"
+                                className="cb-acc-logo-img"
+                              />
+                            </span>
                           ) : (
                             <span className="cb-acc-shortword">{meta.shortWordmark}</span>
                           )}

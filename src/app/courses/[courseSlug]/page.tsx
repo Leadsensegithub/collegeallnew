@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
 import { JsonLd } from "@/components/seo/json-ld";
+import { getHandoverSeoByPath } from "@/config/seo-handover";
 import {
   CourseGroupView,
   getAllGroupedCourseStaticParams,
@@ -42,11 +43,32 @@ export async function generateMetadata({
   ]);
 
   const previewImage = course.programmes.find((p) => p.universityImage)?.universityImage;
+  const coursePath = `/courses/${course.slug}/`;
+  const handoverSeo = getHandoverSeoByPath(coursePath);
+
+  if (handoverSeo) {
+    return buildMetadata({
+      title: handoverSeo.seoTitle,
+      titleAbsolute: true,
+      description: handoverSeo.metaDescription,
+      preserveExactDescription: true,
+      ogTitle: handoverSeo.ogTitle,
+      ogDescription: handoverSeo.ogDescription,
+      path: coursePath,
+      canonicalUrl: handoverSeo.canonicalUrl,
+      type: handoverSeo.ogType,
+      ...(previewImage ? { image: previewImage, imageAlt: course.shortName } : {}),
+      record: {
+        slug: course.slug,
+        published: true,
+      },
+    });
+  }
 
   return buildMetadata({
     title,
     description,
-    path: `/courses/${course.slug}/`,
+    path: coursePath,
     ...(previewImage ? { image: previewImage, imageAlt: course.shortName } : {}),
     record: {
       slug: course.slug,

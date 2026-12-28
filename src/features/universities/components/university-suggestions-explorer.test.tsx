@@ -54,7 +54,7 @@ describe("UniversitySuggestionsExplorer & filter logic", () => {
     expect(
       screen.getByRole("heading", {
         level: 1,
-        name: /Find the University That Fits Your Future\./,
+        name: /Find the University That Matches Your Goals\./,
       }),
     ).toBeDefined();
 
@@ -65,14 +65,16 @@ describe("UniversitySuggestionsExplorer & filter logic", () => {
     expect(
       featuredScoped.getByText("Loyola Institute of Business Administration (LIBA)"),
     ).toBeDefined();
-    expect(featuredScoped.getByText("Amrita University")).toBeDefined();
-    expect(featuredScoped.getByText("Hindustan University")).toBeDefined();
+    expect(featuredScoped.getByText("Amrita Vishwa Vidyapeetham")).toBeDefined();
+    expect(
+      featuredScoped.getByText("Hindustan Institute of Technology and Science (HITS)"),
+    ).toBeDefined();
 
     const grid = container.querySelector("#university-discovery-grid");
     expect(grid).not.toBeNull();
     const gridScoped = within(grid as HTMLElement);
 
-    const exploreLinks = gridScoped.getAllByRole("link", { name: /Explore University/ });
+    const exploreLinks = gridScoped.getAllByRole("link", { name: /View University Details/ });
     expect(exploreLinks.length).toBe(10);
     expect(exploreLinks.slice(0, 6).map((a) => a.getAttribute("href"))).toEqual([
       "/universities/liba/",
@@ -107,19 +109,19 @@ describe("UniversitySuggestionsExplorer & filter logic", () => {
     const searchInput = gridScoped.getByRole("searchbox", { name: "Search by university name" });
     fireEvent.change(searchInput, { target: { value: "LIBA" } });
 
-    expect(gridScoped.getAllByRole("link", { name: /Explore University/ }).length).toBe(1);
+    expect(gridScoped.getAllByRole("link", { name: /View University Details/ }).length).toBe(1);
     expect(
       gridScoped.getByText("Loyola Institute of Business Administration (LIBA)"),
     ).toBeDefined();
 
     fireEvent.click(gridScoped.getByRole("button", { name: /Clear All Filters/ }));
-    expect(gridScoped.getAllByRole("link", { name: /Explore University/ }).length).toBe(10);
+    expect(gridScoped.getAllByRole("link", { name: /View University Details/ }).length).toBe(10);
 
     // Filter by location section button (Coimbatore city filter)
     const locationSection = container.querySelector("#explore-by-location") as HTMLElement;
     fireEvent.click(within(locationSection).getByRole("button", { name: "Show Coimbatore only" }));
-    expect(gridScoped.getAllByRole("link", { name: /Explore University/ }).length).toBe(1);
-    expect(gridScoped.getByText("Amrita University")).toBeDefined();
+    expect(gridScoped.getAllByRole("link", { name: /View University Details/ }).length).toBe(1);
+    expect(gridScoped.getByText("Amrita Vishwa Vidyapeetham")).toBeDefined();
   }, 15_000);
 
   it("evaluates filterUniversitySuggestions accurately across dataset dimensions", () => {

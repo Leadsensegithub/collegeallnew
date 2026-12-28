@@ -14,7 +14,7 @@ export function PopularCourses() {
         align="center"
         ruled
         title="Popular Courses in Tamil Nadu"
-        description="Choose from a wide range of programs across top universities"
+        description="Choose from a wide range of programmes across top universities"
       />
       <ul className="mt-7 grid grid-cols-1 gap-4 min-[420px]:grid-cols-2 sm:gap-5 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
         {COURSE_CONCEPTS.map(({ title, description, icon, image, summary, highlights }) => (
@@ -26,7 +26,6 @@ export function PopularCourses() {
                   alt=""
                   fallbackLabel={`${title} image unavailable`}
                   fill
-                  unoptimized
                   sizes="(max-width: 419px) 100vw, (max-width: 767px) 50vw, (max-width: 1023px) 33vw, (max-width: 1279px) 25vw, 20vw"
                   className="object-cover transition-transform duration-300 group-hover:scale-105"
                 />

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
 import { JsonLd } from "@/components/seo/json-ld";
+import { getHandoverSeoByPath } from "@/config/seo-handover";
 import {
   UniversityProfileView,
   getAllUniversityStaticParams,
@@ -48,10 +49,33 @@ export async function generateMetadata({
     "Compare fees and admissions on CollegeAll",
   ]);
 
+  const uniPath = `/universities/${university.slug}/`;
+  const handoverSeo = getHandoverSeoByPath(uniPath);
+
+  if (handoverSeo) {
+    return buildMetadata({
+      title: handoverSeo.seoTitle,
+      titleAbsolute: true,
+      description: handoverSeo.metaDescription,
+      preserveExactDescription: true,
+      ogTitle: handoverSeo.ogTitle,
+      ogDescription: handoverSeo.ogDescription,
+      path: uniPath,
+      canonicalUrl: handoverSeo.canonicalUrl,
+      type: handoverSeo.ogType,
+      image: university.campusImage ?? university.logo,
+      imageAlt: `${university.name} campus`,
+      record: {
+        slug: university.slug,
+        published: true,
+      },
+    });
+  }
+
   return buildMetadata({
     title,
     description,
-    path: `/universities/${university.slug}/`,
+    path: uniPath,
     image: university.campusImage ?? university.logo,
     imageAlt: `${university.name} campus`,
     record: {

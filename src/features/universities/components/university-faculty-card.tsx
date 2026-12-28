@@ -57,7 +57,6 @@ export function FacultyCard({
               fill
               sizes="64px"
               loading="lazy"
-              unoptimized
               onError={() => setPhotoFailed(true)}
               className="ush-fac-avatar-img"
             />
@@ -73,10 +72,9 @@ export function FacultyCard({
               <Image
                 src={orgLogoSrc}
                 alt={`${orgName} logo`}
-                width={136}
-                height={26}
+                fill
                 loading="lazy"
-                unoptimized
+                sizes="136px"
                 onError={() => setLogoFailed(true)}
                 className="ush-fac-org-logo"
               />

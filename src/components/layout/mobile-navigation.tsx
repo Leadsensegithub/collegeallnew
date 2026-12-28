@@ -211,7 +211,6 @@ export function MobileNavigation({
                   src="/images/home/hero-student.webp"
                   alt="CollegeAll admission counselling student"
                   fill
-                  unoptimized
                   sizes="120px"
                   className="object-cover object-[58%_15%]"
                 />

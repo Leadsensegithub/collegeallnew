@@ -21,7 +21,7 @@ const SCHOLARSHIP_OPEN_EVENT = "ca:scholarship-open";
 const SCHOLARSHIP_DONE_TTL_MS = 24 * 60 * 60 * 1000;
 const SCHOLARSHIP_COUNTDOWN_MS = 12 * 60 * 60 * 1000;
 const SCHOLARSHIP_COUNTDOWN_MAX_SECONDS = 12 * 60 * 60;
-const AUTO_OPEN_DELAY_MS = 1200;
+const AUTO_OPEN_DELAY_MS = 2200;
 
 /** Opens the shared global ScholarshipEligibilityModal mounted in RootLayout. */
 export function openScholarshipEligibilityModal(): void {

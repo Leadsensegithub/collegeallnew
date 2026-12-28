@@ -73,7 +73,7 @@ export const COURSE_CONCEPTS: readonly {
     icon: BriefcaseBusiness,
     image: "/images/home/course-mba.webp",
     summary:
-      "Master of Business Administration programs focused on strategic leadership, finance, marketing, and operations for career acceleration.",
+      "Master of Business Administration programmes focused on strategic leadership, finance, marketing, and operations for career acceleration.",
     highlights: ["Finance & Analytics", "Marketing Strategy", "Human Resources", "Operations"],
   },
   {

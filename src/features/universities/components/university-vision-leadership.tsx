@@ -131,9 +131,9 @@ export function UniversityVisionLeadershipSection({
               <Image
                 src={director.photoUrl}
                 alt={director.name}
-                width={250}
-                height={310}
-                unoptimized
+                fill
+                loading="lazy"
+                sizes="250px"
                 onError={() => setImageError(true)}
                 className="uvl-portrait-img"
               />

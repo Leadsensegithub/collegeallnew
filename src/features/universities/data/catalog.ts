@@ -13,7 +13,6 @@ import type {
   SourceReference,
   SpecializationRecord,
   UniversityEntry,
-  UniversityProfile,
 } from "../types";
 import {
   AMRITA_ADMISSIONS,
@@ -280,34 +279,63 @@ export function getAllCourseStaticParams(): { universitySlug: string; courseSlug
   });
 }
 
-function getProfileForUniversity(universityId: string): UniversityProfile | undefined {
-  return UNIVERSITY_PROFILES.find((p) => p.universityId === universityId);
+function groupByKey<T>(
+  items: readonly T[],
+  getKey: (item: T) => string,
+): Map<string, readonly T[]> {
+  const map = new Map<string, T[]>();
+  for (const item of items) {
+    const key = getKey(item);
+    const list = map.get(key);
+    if (list) {
+      list.push(item);
+    } else {
+      map.set(key, [item]);
+    }
+  }
+  return map;
 }
+
+const UNIVERSITY_BY_SLUG = new Map(UNIVERSITIES_CATALOG.map((u) => [u.slug, u]));
+const PROFILE_BY_UNIVERSITY_ID = new Map(UNIVERSITY_PROFILES.map((p) => [p.universityId, p]));
+const PROGRAMS_BY_UNIVERSITY_ID = groupByKey(PROGRAMS_CATALOG, (p) => p.universityId);
+const SPECS_BY_UNIVERSITY_ID = groupByKey(SPECIALIZATIONS_CATALOG, (s) => s.universityId);
+const SEMESTER_FEES_BY_UNIVERSITY_ID = groupByKey(SEMESTER_FEES_CATALOG, (f) => f.universityId);
+const ADDITIONAL_FEES_BY_UNIVERSITY_ID = groupByKey(ADDITIONAL_FEES_CATALOG, (f) => f.universityId);
+const SCHOLARSHIPS_BY_UNIVERSITY_ID = groupByKey(SCHOLARSHIPS_CATALOG, (s) => s.universityId);
+const ELIGIBILITY_BY_UNIVERSITY_ID = groupByKey(ELIGIBILITY_CATALOG, (e) => e.universityId);
+const ADMISSIONS_BY_UNIVERSITY_ID = groupByKey(ADMISSIONS_CATALOG, (a) => a.universityId);
+const FAQS_BY_UNIVERSITY_ID = groupByKey(FAQS_CATALOG, (q) => q.universityId);
+const DISCREPANCIES_BY_UNIVERSITY_ID = groupByKey(DISCREPANCIES_CATALOG, (d) => d.universityId);
+const SOURCES_BY_UNIVERSITY_ID = groupByKey(SOURCE_REFERENCES_CATALOG, (r) => r.universityId);
+
+const SPECS_BY_PROGRAM_ID = groupByKey(SPECIALIZATIONS_CATALOG, (s) => s.programId);
+const CURRICULUM_BY_PROGRAM_ID = groupByKey(CURRICULUM_CATALOG, (c) => c.programId);
+const SEMESTER_FEES_BY_PROGRAM_ID = groupByKey(SEMESTER_FEES_CATALOG, (f) => f.programId);
+const ELIGIBILITY_BY_PROGRAM_ID = new Map(ELIGIBILITY_CATALOG.map((e) => [e.programId, e]));
 
 export function getUniversityBundleBySlug(
   universitySlug: string,
 ): ResolvedUniversityBundle | undefined {
-  const university: UniversityEntry | undefined = UNIVERSITIES_CATALOG.find(
-    (u) => u.slug === universitySlug,
-  );
+  const university = UNIVERSITY_BY_SLUG.get(universitySlug);
   if (!university) return undefined;
 
-  const profile = getProfileForUniversity(university.id);
+  const profile = PROFILE_BY_UNIVERSITY_ID.get(university.id);
   if (!profile) return undefined;
 
   return {
     university,
     profile,
-    programs: PROGRAMS_CATALOG.filter((p) => p.universityId === university.id),
-    specializations: SPECIALIZATIONS_CATALOG.filter((s) => s.universityId === university.id),
-    semesterFees: SEMESTER_FEES_CATALOG.filter((f) => f.universityId === university.id),
-    additionalFees: ADDITIONAL_FEES_CATALOG.filter((f) => f.universityId === university.id),
-    scholarships: SCHOLARSHIPS_CATALOG.filter((s) => s.universityId === university.id),
-    eligibilityRecords: ELIGIBILITY_CATALOG.filter((e) => e.universityId === university.id),
-    admissions: ADMISSIONS_CATALOG.filter((a) => a.universityId === university.id),
-    faqs: FAQS_CATALOG.filter((q) => q.universityId === university.id),
-    discrepancies: DISCREPANCIES_CATALOG.filter((d) => d.universityId === university.id),
-    sourceReferences: SOURCE_REFERENCES_CATALOG.filter((r) => r.universityId === university.id),
+    programs: PROGRAMS_BY_UNIVERSITY_ID.get(university.id) ?? [],
+    specializations: SPECS_BY_UNIVERSITY_ID.get(university.id) ?? [],
+    semesterFees: SEMESTER_FEES_BY_UNIVERSITY_ID.get(university.id) ?? [],
+    additionalFees: ADDITIONAL_FEES_BY_UNIVERSITY_ID.get(university.id) ?? [],
+    scholarships: SCHOLARSHIPS_BY_UNIVERSITY_ID.get(university.id) ?? [],
+    eligibilityRecords: ELIGIBILITY_BY_UNIVERSITY_ID.get(university.id) ?? [],
+    admissions: ADMISSIONS_BY_UNIVERSITY_ID.get(university.id) ?? [],
+    faqs: FAQS_BY_UNIVERSITY_ID.get(university.id) ?? [],
+    discrepancies: DISCREPANCIES_BY_UNIVERSITY_ID.get(university.id) ?? [],
+    sourceReferences: SOURCES_BY_UNIVERSITY_ID.get(university.id) ?? [],
   };
 }
 
@@ -344,12 +372,12 @@ export function getCourseBundleBySlugs(
     university,
     profile,
     program,
-    specializations: SPECIALIZATIONS_CATALOG.filter((s) => s.programId === program.id),
-    curriculum: CURRICULUM_CATALOG.filter((c) => c.programId === program.id),
-    semesterFees: SEMESTER_FEES_CATALOG.filter((f) => f.programId === program.id),
+    specializations: SPECS_BY_PROGRAM_ID.get(program.id) ?? [],
+    curriculum: CURRICULUM_BY_PROGRAM_ID.get(program.id) ?? [],
+    semesterFees: SEMESTER_FEES_BY_PROGRAM_ID.get(program.id) ?? [],
     additionalFees,
     scholarships,
-    eligibility: ELIGIBILITY_CATALOG.find((e) => e.programId === program.id),
+    eligibility: ELIGIBILITY_BY_PROGRAM_ID.get(program.id),
     admissions,
     faqs,
     discrepancies,

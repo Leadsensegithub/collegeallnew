@@ -45,7 +45,7 @@ export function UniversityShowcase() {
                   fallbackLabel={uni.name}
                   width={120}
                   height={64}
-                  unoptimized
+                  sizes="128px"
                   className="h-14 w-auto max-w-[8rem] object-contain"
                 />
               </div>

@@ -1,6 +1,6 @@
 import { MotionReveal } from "@/components/marketing/editorial/motion-reveal";
 
-import { HOMEPAGE_TESTIMONIALS } from "../data/homepage-sections-data";
+import { getUniqueHomepageTestimonials } from "../data/homepage-sections-data";
 import { TestimonialCarousel } from "./testimonial-carousel";
 
 /**
@@ -54,7 +54,7 @@ export function StudentTestimonialsSection() {
           </p>
         </MotionReveal>
 
-        <TestimonialCarousel testimonials={HOMEPAGE_TESTIMONIALS} />
+        <TestimonialCarousel testimonials={getUniqueHomepageTestimonials()} />
       </div>
     </section>
   );

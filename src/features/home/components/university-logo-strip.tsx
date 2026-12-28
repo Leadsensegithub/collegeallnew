@@ -33,7 +33,7 @@ export function UniversityLogoStrip({ universities }: UniversityLogoStripProps) 
                 alt={`${university.name} logo`}
                 width={40}
                 height={40}
-                unoptimized
+                sizes="40px"
                 className="size-9 shrink-0 object-contain sm:size-10"
               />
               <span className="text-sm font-bold tracking-wide text-ink-strong uppercase transition-colors group-hover:text-primary">
