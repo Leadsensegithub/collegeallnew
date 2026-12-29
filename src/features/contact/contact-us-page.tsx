@@ -1,290 +1,195 @@
-import {
-  ArrowRight,
-  BookOpen,
-  Building2,
-  ClipboardCheck,
-  Compass,
-  Headset,
-  MessageSquare,
-} from "lucide-react";
-import Link from "next/link";
+import { ArrowRight, Check, Clock, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
 
-import { SOCIAL_NETWORKS } from "@/components/brand/social-icons";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
-import {
-  CounsellingCtaBand,
-  EditorialFaqAccordion,
-  EditorialHero,
-  MotionReveal,
-  type EditorialFaqItem,
-} from "@/components/marketing/editorial";
-import { Button } from "@/components/ui/button";
-import { SOCIAL_LINKS } from "@/config/navigation";
-import { ApplyEnquiryDialog } from "@/features/home/components/apply-enquiry-dialog";
-import { cn } from "@/utils/cn";
 
+import { CONTACT_INFO, CONTACT_WHY_ITEMS } from "./contact-data";
 import { ContactEnquiryForm } from "./contact-enquiry-form";
-
-const CONTACT_FAQS: readonly EditorialFaqItem[] = [
-  {
-    id: "ct-details",
-    question: "What details should I include in my enquiry message?",
-    answer:
-      "Share your highest completed qualification, whether you are looking for UG, PG, or Online study, and any preferred universities or specialisations so guidance can be directly relevant.",
-  },
-  {
-    id: "ct-decided",
-    question: "What if I have not finalised my course or university yet?",
-    answer:
-      "Select 'Undecided / Need Counselling' in the course field or 'Open to Suggestions' for university preference. Our team helps narrow options based on your goals.",
-  },
-  {
-    id: "ct-fee-details",
-    question: "Can I ask about fee schedules and admission documents?",
-    answer:
-      "Yes. You can check verified fee schedules directly on university and course pages or request clarification on registration fees and document checklists through this form.",
-  },
-];
+import "./contact-us-page.css";
 
 export function ContactUsPage() {
   return (
-    <div className="flex min-h-full flex-col bg-surface-page">
+    <div className="flex min-h-full flex-col">
       <Header currentPath="/contact-us/" />
 
-      <main className="flex-1">
-        <EditorialHero
-          variant="light"
-          breadcrumbs={[{ label: "Home", href: "/" }, { label: "Contact Us" }]}
-          eyebrow="Connect With CollegeAll"
-          headingLead="Let's Plan Your Future"
-          headingHighlight="Together."
-          description="Have questions about universities, courses or admissions? Our team is ready to help you take the next step."
-          image={{
-            src: "/images/universities/bharathidasan.webp",
-            alt: "Recognised university entrance and lush green campus",
-            objectPositionClass: "object-center",
-          }}
-        />
+      <main className="ct-page-main flex-1">
+        {/* 1. CENTERED HEADER */}
+        <header className="ct-header">
+          <span className="ct-pill">
+            <MessageCircle aria-hidden="true" className="ct-pill-icon" strokeWidth={2.2} />
+            <span>GET IN TOUCH</span>
+          </span>
 
-        {/* Two-column Contact Intro + Enquiry Form */}
-        <section
-          aria-labelledby="contact-section-heading"
-          className="container-site py-12 sm:py-16"
-        >
-          <MotionReveal className="grid gap-8 lg:grid-cols-12 lg:items-start lg:gap-10">
-            {/* Left Info Column */}
-            <div className="space-y-6 lg:col-span-5">
-              <div>
-                <p className="text-eyebrow tracking-[0.14em] text-primary uppercase">
-                  Student Enquiry & Support
-                </p>
-                <h2
-                  id="contact-section-heading"
-                  className="mt-2 text-2xl font-bold text-navy sm:text-3xl"
-                >
-                  Reach Out to Our Counselling Team
+          <h1 className="ct-hero-title">
+            Contact{" "}
+            <span className="ct-hero-title-accent">
+              Us
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 92 14"
+                fill="none"
+                preserveAspectRatio="none"
+                className="ct-hero-underline"
+              >
+                <path
+                  d="M3 10.5 C26 2.5, 64 2.5, 89 9.5"
+                  stroke="#fbbf1d"
+                  strokeWidth="4.2"
+                  strokeLinecap="round"
+                />
+              </svg>
+            </span>
+          </h1>
+
+          <p className="ct-hero-sub">
+            Get in touch with our counselling team for guidance on universities, courses,
+            scholarships and admissions.
+          </p>
+        </header>
+
+        {/* 2. SPLIT CARD */}
+        <section aria-label="Contact information and enquiry form" className="ct-split-wrap">
+          <div className="ct-split-card">
+            {/* Left Blue Info Panel */}
+            <aside aria-labelledby="ct-info-heading" className="ct-blue-panel">
+              <div aria-hidden="true" className="ct-panel-circle ct-panel-circle-top" />
+              <div aria-hidden="true" className="ct-panel-circle ct-panel-circle-bottom" />
+
+              <div className="ct-panel-content">
+                <h2 id="ct-info-heading" className="ct-panel-title">
+                  Contact Information
                 </h2>
-                <p className="mt-3 text-sm leading-relaxed text-ink-muted sm:text-base">
-                  Whether you are comparing online degrees for working professionals or selecting an
-                  on-campus undergraduate programme, share your questions and we will help bring
-                  clarity to your decision.
-                </p>
-              </div>
+                <p className="ct-panel-sub">Reach our counselling team the way that suits you.</p>
 
-              <div className="space-y-4">
-                <article className="rounded-2xl border border-border bg-surface p-5 shadow-xs">
-                  <div className="flex items-start gap-3.5">
-                    <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-surface-sky text-primary">
-                      <MessageSquare aria-hidden="true" className="size-5" />
-                    </span>
-                    <div>
-                      <h3 className="text-base font-bold text-ink-strong">
-                        General Enquiry Information
-                      </h3>
-                      <p className="mt-1 text-sm leading-relaxed text-ink-muted">
-                        Use the enquiry form for course comparisons, eligibility clarifications,
-                        university fee questions, or document checklist help.
-                      </p>
+                <ul className="ct-panel-rows">
+                  <li>
+                    <a href={CONTACT_INFO.phoneHref} className="ct-panel-row is-link">
+                      <span aria-hidden="true" className="ct-panel-tile">
+                        <Phone className="ct-panel-tile-icon" strokeWidth={1.9} />
+                      </span>
+                      <div className="ct-panel-row-copy">
+                        <span className="ct-panel-label">Call Us</span>
+                        <span className="ct-panel-value">{CONTACT_INFO.phoneDisplay}</span>
+                      </div>
+                    </a>
+                  </li>
+
+                  <li>
+                    <a href={CONTACT_INFO.emailHref} className="ct-panel-row is-link">
+                      <span aria-hidden="true" className="ct-panel-tile">
+                        <Mail className="ct-panel-tile-icon" strokeWidth={1.9} />
+                      </span>
+                      <div className="ct-panel-row-copy">
+                        <span className="ct-panel-label">Email Us</span>
+                        <span className="ct-panel-value">{CONTACT_INFO.emailDisplay}</span>
+                      </div>
+                    </a>
+                  </li>
+
+                  <li>
+                    <div className="ct-panel-row">
+                      <span aria-hidden="true" className="ct-panel-tile">
+                        <Clock className="ct-panel-tile-icon" strokeWidth={1.9} />
+                      </span>
+                      <div className="ct-panel-row-copy">
+                        <span className="ct-panel-label">Working Hours</span>
+                        <span className="ct-panel-value">{CONTACT_INFO.workingHoursDisplay}</span>
+                      </div>
                     </div>
-                  </div>
-                </article>
+                  </li>
 
-                <article className="rounded-2xl border border-border bg-surface p-5 shadow-xs">
-                  <div className="flex items-start gap-3.5">
-                    <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-surface-sky text-primary">
-                      <Headset aria-hidden="true" className="size-5" />
-                    </span>
-                    <div>
-                      <h3 className="text-base font-bold text-ink-strong">Counselling Support</h3>
-                      <p className="mt-1 text-sm leading-relaxed text-ink-muted">
-                        Prefer a guided quick request? Use the Talk to a Counsellor dialog anytime
-                        from any CollegeAll page to share your preferred programme.
-                      </p>
+                  <li className="ct-panel-office-row">
+                    <div className="ct-panel-row">
+                      <span aria-hidden="true" className="ct-panel-tile">
+                        <MapPin className="ct-panel-tile-icon" strokeWidth={1.9} />
+                      </span>
+                      <div className="ct-panel-row-copy">
+                        <span className="ct-panel-label">Visit Our Office</span>
+                        <span className="ct-panel-value">{CONTACT_INFO.officeSummary}</span>
+                      </div>
                     </div>
-                  </div>
-                </article>
+                  </li>
+                </ul>
 
-                <article className="rounded-2xl border border-brand-200 bg-surface-sky/55 p-5 shadow-2xs">
-                  <h3 className="text-sm font-bold tracking-wide text-navy uppercase">
-                    Official Social Channels
-                  </h3>
-                  <p className="mt-1 text-xs leading-relaxed text-ink-muted sm:text-sm">
-                    Follow CollegeAll across our verified official channels for announcements and
-                    student resources:
-                  </p>
-                  <ul className="mt-3 flex flex-wrap gap-2.5">
-                    {SOCIAL_LINKS.map(({ network, href }) => {
-                      const { label, Glyph, className: tone } = SOCIAL_NETWORKS[network];
-                      return (
-                        <li key={network}>
-                          <a
-                            href={href}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            aria-label={`CollegeAll on ${label} (opens in a new tab)`}
-                            className={cn(
-                              "inline-flex items-center gap-2 rounded-full px-3 py-1.5 text-xs font-semibold text-ink-inverse shadow-xs transition-transform hover:scale-105",
-                              tone,
-                            )}
-                          >
-                            <Glyph className="size-3.5" />
-                            <span>{label}</span>
-                          </a>
-                        </li>
-                      );
-                    })}
+                <div className="ct-panel-why">
+                  <p className="ct-panel-why-title">Why connect with us?</p>
+                  <ul className="ct-panel-why-list">
+                    {CONTACT_WHY_ITEMS.map((item) => (
+                      <li key={item} className="ct-panel-why-item">
+                        <Check aria-hidden="true" className="ct-panel-check" strokeWidth={2.8} />
+                        <span>{item}</span>
+                      </li>
+                    ))}
                   </ul>
-                </article>
+                </div>
               </div>
-            </div>
+            </aside>
 
-            {/* Right Interactive Form Column */}
-            <div className="lg:col-span-7">
+            {/* Right Form Area */}
+            <div className="ct-form-area">
               <ContactEnquiryForm />
             </div>
-          </MotionReveal>
-        </section>
-
-        {/* Contact FAQs */}
-        <section
-          aria-labelledby="contact-faq-heading"
-          className="border-y border-border/80 bg-surface py-12 sm:py-16"
-        >
-          <div className="container-site">
-            <MotionReveal className="mx-auto max-w-3xl">
-              <div className="text-center">
-                <p className="text-eyebrow tracking-[0.14em] text-primary uppercase">
-                  Common Questions
-                </p>
-                <h2
-                  id="contact-faq-heading"
-                  className="mt-2 text-2xl font-bold text-navy sm:text-3xl"
-                >
-                  Enquiry & Counselling FAQs
-                </h2>
-              </div>
-
-              <EditorialFaqAccordion items={CONTACT_FAQS} className="mt-7" />
-            </MotionReveal>
           </div>
         </section>
 
-        {/* Closing Resource Directory Links */}
-        <section aria-labelledby="closing-links-heading" className="container-site pt-12 pb-4">
-          <MotionReveal>
-            <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
+        {/* 3. VISIT OUR OFFICE BAR */}
+        <section aria-labelledby="ct-office-heading" className="ct-office-wrap">
+          <div className="ct-office-bar">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 520 124"
+              preserveAspectRatio="xMaxYMid slice"
+              className="ct-office-map-svg"
+            >
+              <g stroke="#d6e1f5" strokeWidth="2" fill="none">
+                <path d="M0 32 H520" />
+                <path d="M0 68 H520" />
+                <path d="M0 100 H520" />
+                <path d="M64 0 V124" />
+                <path d="M148 0 V124" />
+                <path d="M238 0 V124" />
+                <path d="M336 0 V124" />
+                <path d="M432 0 V124" />
+                <path d="M20 124 L210 0" />
+                <path d="M280 124 L470 0" />
+              </g>
+            </svg>
+            <MapPin aria-hidden="true" className="ct-office-deco-pin" strokeWidth={1.8} />
+
+            <div className="ct-office-intro">
+              <span aria-hidden="true" className="ct-office-circle">
+                <MapPin className="ct-office-pin" strokeWidth={1.9} />
+              </span>
               <div>
-                <h2 id="closing-links-heading" className="text-xl font-bold text-navy sm:text-2xl">
-                  Helpful Guides While You Explore
+                <h2 id="ct-office-heading" className="ct-office-title">
+                  Visit Our Office
                 </h2>
-                <p className="mt-1 text-sm text-ink-muted">
-                  Jump directly to our curated university directories and student resources.
-                </p>
+                <p className="ct-office-sub">{CONTACT_INFO.officeSummary}</p>
               </div>
             </div>
 
-            <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-              {[
-                {
-                  label: "Explore Universities",
-                  desc: "Browse recognised institutions",
-                  href: "/universities/",
-                  icon: Building2,
-                },
-                {
-                  label: "Explore All Courses",
-                  desc: "Compare UG, PG & online tracks",
-                  href: "/courses/",
-                  icon: BookOpen,
-                },
-                {
-                  label: "Admission Guide",
-                  desc: "6-step process & documents",
-                  href: "/admission-guide/",
-                  icon: ClipboardCheck,
-                },
-                {
-                  label: "Career Guidance",
-                  desc: "Match interests to degrees",
-                  href: "/career-guidance/",
-                  icon: Compass,
-                },
-              ].map((link) => {
-                const Icon = link.icon;
-                return (
-                  <Link
-                    key={link.href}
-                    href={link.href}
-                    className="group flex items-center justify-between gap-3 rounded-2xl border border-border bg-surface p-4 shadow-xs transition-all hover:border-brand-300 hover:bg-surface-sky/40 hover:shadow-card"
-                  >
-                    <span className="flex items-center gap-3">
-                      <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-surface-sky text-primary">
-                        <Icon aria-hidden="true" className="size-5" />
-                      </span>
-                      <span>
-                        <span className="block text-sm font-bold text-ink-strong group-hover:text-primary">
-                          {link.label}
-                        </span>
-                        <span className="block text-xs text-ink-muted">{link.desc}</span>
-                      </span>
-                    </span>
-                    <ArrowRight
-                      aria-hidden="true"
-                      className="size-4 shrink-0 text-ink-subtle transition-transform group-hover:translate-x-0.5 group-hover:text-primary"
-                    />
-                  </Link>
-                );
-              })}
-            </div>
-          </MotionReveal>
-        </section>
+            <span aria-hidden="true" className="ct-office-divider" />
 
-        <CounsellingCtaBand
-          heading="Ready to Discuss Your Study Options?"
-          description="Open our quick counselling request modal or explore recommended university matches right now."
-          actions={
-            <>
-              <ApplyEnquiryDialog
-                triggerLabel="Talk to a Counsellor"
-                triggerVariant="accent"
-                triggerSize="lg"
-                title="Talk to a Counsellor"
-                description="Share your academic preferences and our team will guide you through university options."
-              />
-              <Button
-                asChild
-                variant="outline"
-                size="lg"
-                className="border-white/55 bg-white/10 text-ink-inverse hover:border-white hover:bg-white/20 hover:text-ink-inverse"
+            {CONTACT_INFO.mapUrl ? (
+              <a
+                href={CONTACT_INFO.mapUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="ct-office-btn"
               >
-                <Link href="/universities/">
-                  Explore Universities <ArrowRight aria-hidden="true" />
-                </Link>
-              </Button>
-            </>
-          }
-        />
+                <MapPin aria-hidden="true" className="ct-office-btn-icon" strokeWidth={2} />
+                <span>View Location on Google Maps</span>
+                <ArrowRight aria-hidden="true" className="ct-office-btn-icon" strokeWidth={2.2} />
+              </a>
+            ) : (
+              <span aria-disabled="true" className="ct-office-btn is-disabled">
+                <MapPin aria-hidden="true" className="ct-office-btn-icon" strokeWidth={2} />
+                <span>View Location on Google Maps</span>
+                <ArrowRight aria-hidden="true" className="ct-office-btn-icon" strokeWidth={2.2} />
+              </span>
+            )}
+          </div>
+        </section>
       </main>
 
       <Footer />

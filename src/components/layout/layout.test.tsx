@@ -57,13 +57,54 @@ describe("Header", () => {
     expect(screen.getByRole("dialog", { name: "Talk to a Counsellor" })).toBeDefined();
   });
 
-  it("displays the university logo and profile link on university routes and falls back gracefully", () => {
-    const { rerender } = render(<Header currentPath="/universities/" universitySlug="liba" />);
+  it("displays the respective university logo on university and programme routes and falls back to CollegeAll", () => {
+    const { rerender } = render(<Header currentPath="/universities/" />);
+    const listingLogos = screen.getAllByAltText("CollegeAll home");
+    expect(listingLogos).toHaveLength(1);
+    expect(listingLogos[0]?.closest("a")?.getAttribute("href")).toBe("/");
+
+    rerender(
+      <Header
+        currentPath="/universities/bharathidasan-university/"
+        universitySlug="bharathidasan-university"
+      />,
+    );
+    const bduLogos = screen.getAllByAltText("Bharathidasan University logo");
+    expect(bduLogos).toHaveLength(1);
+    expect(bduLogos[0]?.closest("a")?.getAttribute("href")).toBe(
+      "/universities/bharathidasan-university/",
+    );
+
+    rerender(<Header currentPath="/universities/liba/" universitySlug="liba" />);
     const libaLogos = screen.getAllByAltText(
       "Loyola Institute of Business Administration (LIBA) logo",
     );
-    expect(libaLogos.length).toBeGreaterThanOrEqual(1);
+    expect(libaLogos).toHaveLength(1);
     expect(libaLogos[0]?.closest("a")?.getAttribute("href")).toBe("/universities/liba/");
+
+    rerender(
+      <Header
+        currentPath="/universities/amrita-university/online-mba/"
+        universitySlug="amrita-university"
+      />,
+    );
+    const amritaLogos = screen.getAllByAltText("Amrita Vishwa Vidyapeetham logo");
+    expect(amritaLogos).toHaveLength(1);
+    expect(amritaLogos[0]?.closest("a")?.getAttribute("href")).toBe(
+      "/universities/amrita-university/",
+    );
+
+    rerender(
+      <Header
+        currentPath="/universities/golden-gate-university/online-dba/"
+        universitySlug="golden-gate-university"
+      />,
+    );
+    const gguLogos = screen.getAllByAltText("Golden Gate University logo");
+    expect(gguLogos).toHaveLength(1);
+    expect(gguLogos[0]?.closest("a")?.getAttribute("href")).toBe(
+      "/universities/golden-gate-university/",
+    );
 
     rerender(
       <Header
@@ -72,14 +113,14 @@ describe("Header", () => {
       />,
     );
     const rbsLogos = screen.getAllByAltText("Rushford Business School logo");
-    expect(rbsLogos.length).toBeGreaterThanOrEqual(1);
+    expect(rbsLogos).toHaveLength(1);
     expect(rbsLogos[0]?.closest("a")?.getAttribute("href")).toBe(
       "/universities/rushford-business-school/",
     );
 
     rerender(<Header currentPath="/universities/" universitySlug="unknown-university" />);
     const fallbackLogos = screen.getAllByAltText("CollegeAll home");
-    expect(fallbackLogos.length).toBeGreaterThanOrEqual(1);
+    expect(fallbackLogos).toHaveLength(1);
     expect(fallbackLogos[0]?.closest("a")?.getAttribute("href")).toBe("/");
 
     expect(extractUniversitySlugFromPath("/universities/amrita-university/")).toBe(

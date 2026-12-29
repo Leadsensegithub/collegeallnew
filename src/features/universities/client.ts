@@ -1,4 +1,11 @@
 export { CourseDetailView } from "./components/course-detail-view";
+export { UniversityLogo, type UniversityLogoProps } from "./components/university-logo";
+export {
+  UNIVERSITY_LOGO_PRESENTATION,
+  getUniversityLogoPresentation,
+  type LogoBoxAdjustment,
+  type UniversityLogoPresentation,
+} from "./data/logo-presentation";
 export {
   ADDITIONAL_FEES_CATALOG,
   ADMISSIONS_CATALOG,

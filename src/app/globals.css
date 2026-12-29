@@ -145,6 +145,16 @@
   --animate-sheet-out-right: sheet-out-right 180ms ease-in;
   --animate-sheet-in-left: sheet-in-left 240ms cubic-bezier(0.16, 1, 0.3, 1);
   --animate-sheet-out-left: sheet-out-left 180ms ease-in;
+  --animate-skeleton-shimmer: skeleton-shimmer 1.8s ease-in-out infinite;
+
+  @keyframes skeleton-shimmer {
+    0% {
+      background-position: 200% 0;
+    }
+    100% {
+      background-position: -200% 0;
+    }
+  }
 
   @keyframes fade-in {
     from {

@@ -1342,16 +1342,6 @@ export const AMRITA_FAQS: readonly FaqRecord[] = [
     verifiedOn: VERIFIED_ON,
   },
   {
-    id: "amrita-faq-2",
-    universityId: "amrita-university",
-    category: "Fees & EMI",
-    question: "Is Zero Cost EMI available for Amrita Online degrees?",
-    answer:
-      "Yes. Students can split semester fees into monthly Zero Cost EMI installments with no interest (starting from ₹3,792/month for B.Com up to ₹11,292/month for MBA International Finance).",
-    sourceUrl: AMRITA_HOME,
-    verifiedOn: VERIFIED_ON,
-  },
-  {
     id: "amrita-faq-3",
     universityId: "amrita-university",
     programId: "amrita-bcom-international",

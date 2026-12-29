@@ -1,3 +1,4 @@
+import { getUniversityLogoPresentation } from "./logo-presentation";
 import { UNIVERSITIES_CATALOG } from "./universities-data";
 
 export interface ResolvedNavbarBrand {
@@ -33,7 +34,8 @@ export function resolveUniversityBrandBySlug(
   if (!universitySlug) return null;
 
   const university = UNIVERSITIES_CATALOG.find((entry) => entry.slug === universitySlug);
-  const logoSrc = university?.headerLogo ?? university?.logo;
+  const presentation = university ? getUniversityLogoPresentation(university.slug) : undefined;
+  const logoSrc = presentation?.navbarSrc ?? university?.headerLogo ?? university?.logo;
   if (!university || !logoSrc) return null;
 
   return {

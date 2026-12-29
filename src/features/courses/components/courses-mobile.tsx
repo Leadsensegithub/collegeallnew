@@ -92,7 +92,7 @@ export function CoursesMobile({
             src="/images/heroes/hero-courses.webp"
             alt=""
             fill
-            loading="lazy"
+            loading="eager"
             fetchPriority="high"
             sizes="(max-width: 1023px) 100vw, 1px"
             className="object-cover object-center"

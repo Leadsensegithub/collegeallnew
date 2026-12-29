@@ -1,0 +1,577 @@
+/* Scoped minimal UI styles for /courses/online-mba/ */
+
+.omba-scope {
+  width: 100%;
+  background-color: #ffffff;
+  color: #0b1b4d;
+  font-family: var(--font-sans);
+  padding: 28px 16px 48px;
+}
+
+.omba-container {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.omba-scope a:focus-visible,
+.omba-scope button:focus-visible {
+  outline: 2px solid #fbbf1d;
+  outline-offset: 2px;
+}
+
+/* ------------------------------------------------------------------- Hero */
+.omba-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid #e3eafb;
+}
+
+.omba-hero-main {
+  min-width: 0;
+}
+
+.omba-breadcrumb ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #7c8bab;
+}
+
+.omba-breadcrumb-link {
+  color: #7c8bab;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.omba-breadcrumb-link:hover {
+  color: #0b57d0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.omba-breadcrumb-sep {
+  color: #7c8bab;
+  user-select: none;
+}
+
+.omba-breadcrumb-current {
+  color: #0b1b4d;
+  font-weight: 600;
+}
+
+.omba-title-wrap {
+  position: relative;
+  display: inline-block;
+  margin-top: 12px;
+}
+
+.omba-title {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  line-height: 1.1;
+  color: #0b1b4d;
+}
+
+.omba-title-accent {
+  color: #0b57d0;
+}
+
+.omba-title-bar {
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 64px;
+  height: 4px;
+  border-radius: 999px;
+  background-color: #fbbf1d;
+}
+
+.omba-subtitle {
+  margin: 22px 0 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #44537a;
+}
+
+.omba-facts {
+  margin: 14px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: #55657f;
+}
+
+.omba-facts strong {
+  font-weight: 700;
+  color: #0b1b4d;
+}
+
+.omba-fact-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background-color: #b7c4e2;
+  flex-shrink: 0;
+}
+
+.omba-hero-side {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.omba-offered-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.omba-offered-label {
+  display: none;
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.3;
+  color: #7c8bab;
+}
+
+.omba-logo-stack {
+  display: flex;
+  align-items: center;
+}
+
+.omba-logo-circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background-color: #ffffff;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1px #e3eafb;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 4px;
+  flex-shrink: 0;
+}
+
+.omba-logo-circle + .omba-logo-circle {
+  margin-left: -10px;
+}
+
+.omba-logo-circle-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.omba-compare-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 999px;
+  background-color: #0b57d0;
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 8px 16px rgba(11, 87, 208, 0.25);
+  transition: filter 200ms ease-out;
+}
+
+.omba-compare-btn:hover {
+  filter: brightness(0.95);
+}
+
+.omba-compare-icon {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+
+/* ------------------------------------------- Scoped Toolbar Overrides */
+.omba-scope .uc-toolbar-block {
+  margin-top: 24px;
+  margin-bottom: 0;
+}
+
+.omba-scope .uc-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.omba-scope .uc-toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.omba-scope .uc-mode-label {
+  display: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #55657f;
+}
+
+.omba-scope .uc-mode-chips {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.omba-scope .uc-mode-chip {
+  height: 38px;
+  min-height: 38px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid #dbe5f8;
+  background-color: #ffffff;
+  color: #0b1b4d;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  box-shadow: none;
+  white-space: nowrap;
+}
+
+.omba-scope .uc-mode-chip.is-active {
+  background-color: #0b57d0;
+  border-color: #0b57d0;
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.omba-scope .uc-toolbar-right {
+  flex-shrink: 0;
+}
+
+.omba-scope .uc-help-link {
+  font-size: 14px;
+  font-weight: 600;
+  color: #0b57d0;
+  min-height: 38px;
+}
+
+.omba-scope .uc-help-desktop {
+  display: none;
+}
+
+.omba-scope .uc-mobile-help-row {
+  margin-top: 6px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.omba-scope .uc-mobile-help-row .uc-help-link {
+  font-size: 13px;
+  min-height: 32px;
+}
+
+/* ------------------------------------------------------------------- Grid */
+.omba-grid {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+/* ------------------------------------------------------------------ Cards */
+.omba-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #ffffff;
+  border: 1px solid #e3eafb;
+  border-radius: 18px;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition:
+    transform 250ms ease-out,
+    box-shadow 250ms ease-out;
+}
+
+.omba-card.uc-card-hidden {
+  display: none;
+}
+
+.omba-card-media {
+  position: relative;
+  height: 132px;
+  width: 100%;
+  overflow: hidden;
+  flex-shrink: 0;
+  background-color: #eaf1fc;
+}
+
+.omba-card-photo {
+  object-position: center 40% !important;
+  object-fit: cover !important;
+}
+
+.omba-mode-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 24px;
+  padding: 0 10px;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.95);
+  color: #0b57d0;
+  font-size: 11.5px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.omba-mode-icon {
+  width: 12px;
+  height: 12px;
+  color: #0b57d0;
+  flex-shrink: 0;
+}
+
+.omba-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 16px 18px;
+}
+
+.omba-uni-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  padding-bottom: 12px;
+}
+
+.omba-logo-tile {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border: 1px solid #e3eafb;
+  border-radius: 10px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 4px;
+}
+
+.omba-logo-img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.omba-uni-name {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #0b1b4d;
+  min-height: 42px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  align-content: center;
+}
+
+.omba-meta-row {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid #eef2fb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.omba-meta-left {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 6px;
+  min-width: 0;
+  font-size: 12.5px;
+  line-height: 1.3;
+  color: #55657f;
+}
+
+.omba-meta-clock {
+  width: 14px;
+  height: 14px;
+  color: #0b57d0;
+  flex-shrink: 0;
+}
+
+.omba-meta-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.omba-meta-dot {
+  width: 3px;
+  height: 3px;
+  border-radius: 999px;
+  background-color: #b7c4e2;
+  flex-shrink: 0;
+}
+
+.omba-view-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  color: #0b57d0;
+  white-space: nowrap;
+}
+
+.omba-view-arrow {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+@media (hover: hover) {
+  .omba-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(10, 26, 82, 0.08);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .omba-card,
+  .omba-compare-btn {
+    transition: none;
+  }
+
+  .omba-card:hover {
+    transform: none;
+  }
+}
+
+/* ----------------------------------------------------- Tablet (640-1023px) */
+@media (min-width: 640px) {
+  .omba-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .omba-card-media {
+    height: 140px;
+  }
+}
+
+/* ------------------------------------------------------ Desktop (>=768px) */
+@media (min-width: 768px) {
+  .omba-scope {
+    padding: 36px 24px 56px;
+  }
+
+  .omba-hero {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    padding-bottom: 28px;
+  }
+
+  .omba-title {
+    font-size: 52px;
+  }
+
+  .omba-subtitle {
+    font-size: 16px;
+  }
+
+  .omba-facts {
+    font-size: 15px;
+  }
+
+  .omba-hero-side {
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-end;
+    gap: 12px;
+    flex-shrink: 0;
+  }
+
+  .omba-offered-group {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+  }
+
+  .omba-offered-label {
+    display: block;
+  }
+
+  .omba-logo-circle {
+    width: 44px;
+    height: 44px;
+    padding: 5px;
+  }
+
+  .omba-logo-circle + .omba-logo-circle {
+    margin-left: -12px;
+  }
+
+  .omba-scope .uc-mode-label {
+    display: inline;
+  }
+
+  .omba-scope .uc-help-desktop {
+    display: inline-flex;
+  }
+
+  .omba-scope .uc-mobile-help-row {
+    display: none;
+  }
+}
+
+/* ----------------------------------------------------- Desktop (>=1024px) */
+@media (min-width: 1024px) {
+  .omba-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+  }
+}

@@ -35,7 +35,7 @@ export function CoursesHero({
           src="/images/heroes/hero-courses.webp"
           alt=""
           fill
-          loading="lazy"
+          loading="eager"
           fetchPriority="high"
           sizes="(min-width: 1024px) 100vw, 1px"
           className="object-cover object-right"

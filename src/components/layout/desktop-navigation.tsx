@@ -14,7 +14,7 @@ interface DesktopNavigationProps {
 }
 
 const itemClass =
-  "inline-flex items-center gap-1 rounded-full px-2 py-[6px] text-[13px] font-medium whitespace-nowrap text-ink-strong transition-colors hover:bg-surface-sky hover:text-primary";
+  "inline-flex items-center gap-1 rounded-full px-2 py-[6px] text-[14.5px] font-medium whitespace-nowrap text-ink-strong transition-colors hover:bg-surface-sky hover:text-primary";
 const activeClass =
   "bg-[#0b57d0] px-[15px] py-[6px] text-white hover:bg-primary-hover hover:text-white";
 

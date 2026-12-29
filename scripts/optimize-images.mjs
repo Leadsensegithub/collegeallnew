@@ -31,18 +31,21 @@ const FORCE_REBUILD = process.argv.includes("--force");
  */
 const HIGH_QUALITY_HERO_OVERRIDES = {
   "/images/home/banner-n-hd.webp": {
-    widths: [1080, 1440, 1920, 2880, 3840],
-    webpQuality: 88,
-    webpEffort: 5,
-    smartSubsample: true,
+    widths: [2400, 3200, 3840],
+    webpQuality: 95,
+    webpEffort: 6,
+    alphaQuality: 100,
+    smartSubsample: false,
+    preserveOriginalAtNativeWidth: true,
     skipAvif: true,
   },
   "/images/home/Ls-group-t-hd.webp": {
-    widths: [640, 960, 1280, 1600],
-    webpQuality: 88,
-    webpEffort: 5,
-    alphaQuality: 95,
-    smartSubsample: true,
+    widths: [960, 1280, 1600, 2000],
+    webpQuality: 95,
+    webpEffort: 6,
+    alphaQuality: 100,
+    smartSubsample: false,
+    preserveOriginalAtNativeWidth: true,
     skipAvif: true,
   },
   "/images/home/banner-n.webp": {

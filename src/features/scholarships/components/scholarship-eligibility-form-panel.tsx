@@ -85,6 +85,7 @@ interface ScholarshipEligibilityFormFieldsBodyProps {
   clearFieldError: (field: ScholarshipFieldKey) => void;
   onSubmit: (event: FormEvent<HTMLFormElement>) => void;
   submitLabel?: string | undefined;
+  showExperienceChips?: boolean | undefined;
 }
 
 export function ScholarshipEligibilityFormFieldsBody({
@@ -98,6 +99,7 @@ export function ScholarshipEligibilityFormFieldsBody({
   clearFieldError,
   onSubmit,
   submitLabel = "Check My Eligibility",
+  showExperienceChips = true,
 }: ScholarshipEligibilityFormFieldsBodyProps) {
   return (
     <form
@@ -354,30 +356,32 @@ export function ScholarshipEligibilityFormFieldsBody({
       </div>
 
       {/* Row 6: Quick-pick Work Experience Chips synced with select */}
-      <div className="cb-sch116-chips" role="group" aria-label="Quick select work experience">
-        {WORK_EXPERIENCE_CHIPS.map((chip) => {
-          const selected = values.workExperience === chip.value;
-          return (
-            <button
-              key={chip.value}
-              type="button"
-              disabled={isSubmitting}
-              aria-pressed={selected}
-              onClick={() => {
-                setters.setWorkExperience(chip.value);
-                clearFieldError("workExperience");
-              }}
-              className={cn(
-                "cb-sch116-chip-btn",
-                chip.value === "Nil" && "is-nil",
-                selected && "is-selected",
-              )}
-            >
-              {chip.label}
-            </button>
-          );
-        })}
-      </div>
+      {showExperienceChips ? (
+        <div className="cb-sch116-chips" role="group" aria-label="Quick select work experience">
+          {WORK_EXPERIENCE_CHIPS.map((chip) => {
+            const selected = values.workExperience === chip.value;
+            return (
+              <button
+                key={chip.value}
+                type="button"
+                disabled={isSubmitting}
+                aria-pressed={selected}
+                onClick={() => {
+                  setters.setWorkExperience(chip.value);
+                  clearFieldError("workExperience");
+                }}
+                className={cn(
+                  "cb-sch116-chip-btn",
+                  chip.value === "Nil" && "is-nil",
+                  selected && "is-selected",
+                )}
+              >
+                {chip.label}
+              </button>
+            );
+          })}
+        </div>
+      ) : null}
 
       {submitError ? (
         <div role="alert" className="cb-sch116-submit-err">

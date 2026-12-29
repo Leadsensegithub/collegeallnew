@@ -1,9 +1,11 @@
 "use client";
 
-import Image from "next/image";
-import { useState } from "react";
+import { useState, type CSSProperties } from "react";
 
+import { OptimizedPicture } from "@/components/ui/optimized-picture";
 import { cn } from "@/utils/cn";
+
+import { getUniversityLogoPresentation } from "../data/logo-presentation";
 
 export function getUniversityInitials(shortName: string, fullName: string): string {
   const cleanShort = shortName.replace(/[^A-Za-z0-9]/g, "").trim();
@@ -25,10 +27,11 @@ export function getUniversityInitials(shortName: string, fullName: string): stri
 
 export interface UniversityLogoProps {
   src?: string | null | undefined;
+  universitySlug?: string | null | undefined;
   name: string;
   shortName?: string | undefined;
   alt?: string | undefined;
-  variant?: "inline-badge" | "square-tile";
+  variant?: "navbar" | "hero" | "inline-badge" | "square-tile";
   priority?: boolean;
   className?: string;
   imageClassName?: string;
@@ -36,11 +39,16 @@ export interface UniversityLogoProps {
 }
 
 /**
- * Displays a university's authentic brand mark inside a clean container that protects contrast
- * on both light and dark hero surfaces and falls back cleanly to university initials on error.
+ * Reusable university logo presentation component shared across the desktop navbar,
+ * mobile navbar, university profile heroes, nested programme pages, and catalog tiles.
+ *
+ * Uses explicit `w-full h-full object-contain object-center` inside fixed flex containers
+ * via `<OptimizedPicture>` so aspect ratio is strictly preserved, logos never stretch or
+ * crop, and `srcSet` width descriptors can never collapse rendered dimensions.
  */
 export function UniversityLogo({
   src,
+  universitySlug,
   name,
   shortName = "",
   alt,
@@ -52,16 +60,89 @@ export function UniversityLogo({
 }: UniversityLogoProps) {
   const [failedSrc, setFailedSrc] = useState<string | null>(null);
   const resolvedAlt = alt ?? `${name} logo`;
-  const hasValidImage = Boolean(src && failedSrc !== src);
+  const presentation = getUniversityLogoPresentation(universitySlug);
+
+  const effectiveSrc =
+    variant === "navbar"
+      ? (presentation?.navbarSrc ?? src)
+      : (presentation?.heroSrc ?? src);
+
+  const hasValidImage = Boolean(effectiveSrc && failedSrc !== effectiveSrc);
   const initials = getUniversityInitials(shortName, name);
 
-  if (!hasValidImage) {
-    if (variant === "square-tile") {
+  if (variant === "navbar") {
+    const adj = presentation?.navbar;
+    const containerStyle: CSSProperties | undefined = adj?.padding
+      ? { padding: adj.padding }
+      : undefined;
+    const imgStyle: CSSProperties | undefined =
+      adj?.maxWidth || adj?.maxHeight
+        ? {
+            ...(adj.maxWidth ? { maxWidth: adj.maxWidth } : {}),
+            ...(adj.maxHeight ? { maxHeight: adj.maxHeight } : {}),
+          }
+        : undefined;
+
+    if (!hasValidImage) {
+      return (
+        <span
+          aria-label={resolvedAlt}
+          data-uni-logo-variant="navbar"
+          className={cn(
+            "flex h-8 w-auto max-w-[8.75rem] shrink-0 items-center justify-start overflow-hidden rounded-lg bg-white px-2 text-xs font-bold text-navy min-[400px]:h-9 min-[400px]:max-w-[10.5rem] sm:h-10 sm:max-w-[12.5rem] lg:h-11 lg:max-w-[13rem] xl:h-12 xl:max-w-[14.5rem]",
+            fallbackClassName ?? className,
+          )}
+        >
+          <span className="truncate">{shortName || initials}</span>
+        </span>
+      );
+    }
+
+    return (
+      <span
+        data-uni-logo-variant="navbar"
+        style={containerStyle}
+        className={cn(
+          "flex h-8 w-auto max-w-[8.75rem] shrink-0 items-center justify-start overflow-hidden min-[400px]:h-9 min-[400px]:max-w-[10.5rem] sm:h-10 sm:max-w-[12.5rem] lg:h-11 lg:max-w-[13rem] xl:h-12 xl:max-w-[14.5rem]",
+          className,
+        )}
+      >
+        <OptimizedPicture
+          src={effectiveSrc!}
+          alt={resolvedAlt}
+          sizes="(min-width: 1280px) 232px, (min-width: 1024px) 208px, (min-width: 640px) 200px, 168px"
+          loading={priority ? "eager" : "lazy"}
+          fetchPriority={priority ? "high" : undefined}
+          onError={() => setFailedSrc(effectiveSrc ?? null)}
+          style={imgStyle}
+          className={cn("block h-full w-auto max-w-full object-contain object-left", imageClassName)}
+        />
+      </span>
+    );
+  }
+
+  if (variant === "hero" || variant === "square-tile") {
+    const isHero = variant === "hero";
+    const adj = presentation?.hero;
+    const containerStyle: CSSProperties | undefined = adj?.padding
+      ? { padding: adj.padding }
+      : undefined;
+    const imgStyle: CSSProperties | undefined =
+      adj?.maxWidth || adj?.maxHeight
+        ? {
+            ...(adj.maxWidth ? { maxWidth: adj.maxWidth } : {}),
+            ...(adj.maxHeight ? { maxHeight: adj.maxHeight } : {}),
+          }
+        : undefined;
+
+    if (!hasValidImage) {
       return (
         <div
           aria-label={resolvedAlt}
+          data-uni-logo-variant={variant}
           className={cn(
-            "flex shrink-0 items-center justify-center rounded-2xl border border-white/40 bg-white font-bold tracking-wider text-primary shadow-md",
+            "flex shrink-0 items-center justify-center rounded-2xl border border-white/40 bg-white font-bold tracking-wider text-primary shadow-[0_10px_24px_rgba(4,18,66,0.28)]",
+            isHero && "size-[76px] text-base md:size-[96px] md:text-lg",
             fallbackClassName ?? className,
           )}
         >
@@ -71,8 +152,34 @@ export function UniversityLogo({
     }
 
     return (
+      <div
+        data-uni-logo-variant={variant}
+        style={containerStyle}
+        className={cn(
+          "flex shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-white/40 bg-white shadow-[0_10px_24px_rgba(4,18,66,0.28)]",
+          isHero ? "size-[76px] p-2 md:size-[96px] md:p-2.5" : "p-1.5",
+          className,
+        )}
+      >
+        <OptimizedPicture
+          src={effectiveSrc!}
+          alt={resolvedAlt}
+          sizes={isHero ? "(min-width: 768px) 96px, 76px" : "96px"}
+          loading={priority ? "eager" : "lazy"}
+          fetchPriority={priority ? "high" : undefined}
+          onError={() => setFailedSrc(effectiveSrc ?? null)}
+          style={imgStyle}
+          className={cn("block h-full w-full object-contain object-center", imageClassName)}
+        />
+      </div>
+    );
+  }
+
+  if (!hasValidImage) {
+    return (
       <span
         aria-label={resolvedAlt}
+        data-uni-logo-variant="inline-badge"
         className={cn(
           "inline-flex h-10 shrink-0 items-center justify-center rounded-xl border border-border/80 bg-white px-3 text-sm font-bold text-navy shadow-xs",
           fallbackClassName ?? className,
@@ -83,44 +190,22 @@ export function UniversityLogo({
     );
   }
 
-  if (variant === "square-tile") {
-    return (
-      <div
-        className={cn(
-          "flex shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-white/40 bg-white p-1.5 shadow-[0_10px_24px_rgba(4,18,66,0.28)]",
-          className,
-        )}
-      >
-        <Image
-          src={src!}
-          alt={resolvedAlt}
-          width={200}
-          height={200}
-          sizes="96px"
-          preload={priority}
-          onError={() => setFailedSrc(src ?? null)}
-          className={cn("h-auto max-h-full w-auto max-w-full object-contain", imageClassName)}
-        />
-      </div>
-    );
-  }
-
   return (
     <div
+      data-uni-logo-variant="inline-badge"
       className={cn(
         "inline-flex h-11 max-w-36 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-border/80 bg-white px-2.5 py-1.5 shadow-xs",
         className,
       )}
     >
-      <Image
-        src={src!}
+      <OptimizedPicture
+        src={effectiveSrc!}
         alt={resolvedAlt}
-        width={200}
-        height={200}
         sizes="128px"
-        preload={priority}
-        onError={() => setFailedSrc(src ?? null)}
-        className={cn("h-auto max-h-8 w-auto max-w-28 object-contain", imageClassName)}
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : undefined}
+        onError={() => setFailedSrc(effectiveSrc ?? null)}
+        className={cn("block h-full w-full object-contain object-center", imageClassName)}
       />
     </div>
   );

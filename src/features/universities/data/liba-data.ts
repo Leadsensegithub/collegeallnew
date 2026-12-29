@@ -1665,28 +1665,6 @@ export const LIBA_FAQS: readonly FaqRecord[] = [
     verifiedOn: LIBA_VERIFIED_ON,
   },
   {
-    id: "liba-faq-opgdm-gst",
-    universityId: LIBA_UNIVERSITY_ID,
-    programId: "liba-online-pgdm",
-    category: "Fees & GST",
-    question: "Does ₹3,50,000 include GST and registration fee for Online PGDM?",
-    answer:
-      "The total published fee is ₹3,50,000 plus a ₹3,100 registration fee, and GST invoicing is supported for corporate reimbursements. The FAQ recommends confirming exact GST treatment and payment schedules before enrolling.",
-    sourceUrl: "https://libaonline.com/courses/onlinepgdm/",
-    verifiedOn: LIBA_VERIFIED_ON,
-  },
-  {
-    id: "liba-faq-algo-gst",
-    universityId: LIBA_UNIVERSITY_ID,
-    programId: "liba-algo-trading",
-    category: "Fees & Schedule",
-    question: "What is the exact fee and delivery mode for Algorithmic Trading?",
-    answer:
-      "The published tuition is ₹1,11,642 + GST alongside a ₹1,991 initial registration fee. Unlike the Nungambakkam Executive Diplomas, this 11-month, 3-term course runs via 100% live online classes.",
-    sourceUrl: "https://libaonline.com/courses/algorithmic-trading/",
-    verifiedOn: LIBA_VERIFIED_ON,
-  },
-  {
     id: "liba-faq-exec-mode",
     universityId: LIBA_UNIVERSITY_ID,
     category: "On-Campus Executive Diplomas",
@@ -1694,27 +1672,6 @@ export const LIBA_FAQS: readonly FaqRecord[] = [
     answer:
       "All 6 specialisations on /courses/executive-diploma/ (HRM, Marketing, Investment Analysis, Logistics & SCM, Generative AI, and Corporate Finance) are delivered on campus at Loyola Campus, Nungambakkam, Chennai — either Mon–Thu evenings (6:45–8:30 PM) or Sat–Sun weekend sessions.",
     sourceUrl: "https://libaonline.com/courses/executive-diploma/",
-    verifiedOn: LIBA_VERIFIED_ON,
-  },
-  {
-    id: "liba-faq-billing-partner",
-    universityId: LIBA_UNIVERSITY_ID,
-    category: "Billing & Refund",
-    question: "Who processes online admissions and tuition billing for LIBA, and what is the refund policy?",
-    answer:
-      "LeadSense Media India Private Limited is LIBA's authorised partner under an MoU signed on 8 December 2020. Refund eligibility, applicable periods, deductions, and exceptions are governed by the applicable official LIBA programme refund policy. LIBA's published Terms & Conditions for non-accredited online learning programmes (liba.edu) list a 100% tuition refund within 45 days of payment or 15 days from commencement (whichever is earlier), no refund after 15 days, up to 30 working days for processing, and strictly non-refundable application/admission fees. Applicants for AICTE-approved Online PGDM and other programmes should verify the exact refund schedule in writing with LIBA admissions before paying.",
-    sourceUrl: "https://libaonline.com/billing-partner/",
-    verifiedOn: LIBA_VERIFIED_ON,
-  },
-  {
-    id: "liba-faq-ftpgdm-fee",
-    universityId: LIBA_UNIVERSITY_ID,
-    programId: "liba-full-time-pgdm",
-    category: "Full-Time PGDM",
-    question: "Why is the Full-Time PGDM tuition fee shown as Contact for Fee Details?",
-    answer:
-      "LIBA's official Full-Time PGDM page does not publish exact semester or total rupee fees online — it directs applicants to request the official fee brochure or call +91 94440 28418.",
-    sourceUrl: "https://libaonline.com/courses/fulltime-pgdm/",
     verifiedOn: LIBA_VERIFIED_ON,
   },
 ];

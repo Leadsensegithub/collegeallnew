@@ -4,6 +4,8 @@ export interface ScholarshipCategoryCard {
   readonly id: string;
   readonly accent: ScholarshipCategoryAccent;
   readonly title: string;
+  readonly tag: string;
+  readonly imageSrc: string;
   readonly description: string;
   readonly ctaLabel: string;
 }
@@ -12,6 +14,7 @@ export interface ScholarshipProcessStep {
   readonly number: string;
   readonly title: string;
   readonly description: string;
+  readonly imageSrc: string;
   readonly isFinal?: boolean | undefined;
 }
 
@@ -21,31 +24,54 @@ export interface ScholarshipFaqItem {
 }
 
 export const SCHOLARSHIP_HERO_DATA = {
-  pill: "Scholarships 2026",
-  titlePrefix: "Find the scholarship ",
-  titleHighlight: "you qualify for",
+  announcement:
+    "Scholarship Applications Open for 2027–28 | Apply Early & Secure Your Opportunity",
+  pill: "2027-28 SCHOLARSHIP OPPORTUNITIES",
+  titleLine1: "College Scholarships,",
+  titleLine2Prefix: "Straight to ",
+  titleHighlight: "Your Path.",
   description:
-    "Check your eligibility in two minutes. A counsellor guides you through every step, from the form to your admission.",
-  primaryCtaLabel: "Check eligibility",
-  secondaryCtaLabel: "See how it works",
-  ticks: ["Takes 2 minutes", "Counsellor support", "Step-by-step help"] as const,
+    "Discover the right scholarships you may be eligible for, get clarity on required documents, and receive personalised guidance from our expert counsellors, all in one place.",
+  jarImageSrc: "/images/scholarship/scholarship-jar.webp",
+  jarImageAlt: "Scholarship opportunities 2027-28 jar of money with graduation cap",
+  formTitle: "Check Your Eligibility",
+  formSubmitLabel: "Check My Eligibility",
+  formDoneLabel: "Check another application",
 } as const;
+
+export const SCHOLARSHIP_HERO_STATS = [
+  {
+    id: "grant-categories",
+    value: "6",
+    label: "Grant categories",
+  },
+  {
+    id: "eligible-levels",
+    value: "UG & PG",
+    label: "Both levels eligible",
+  },
+  {
+    id: "documents-required",
+    value: "3",
+    label: "Documents required on average",
+  },
+] as const;
 
 export const SCHOLARSHIP_HERO_STRIP = [
   {
     id: "quick-check",
-    title: "Quick eligibility check",
-    subtitle: "Share your basic academic profile",
+    title: "Quick Eligibility Check",
+    subtitle: "Find scholarships that match your profile.",
   },
   {
     id: "counsellor-call",
-    title: "Personal counsellor call",
-    subtitle: "Guided matching with verified options",
+    title: "Personalised Counselling",
+    subtitle: "Get expert guidance on your options.",
   },
   {
     id: "admission-support",
-    title: "Support till admission",
-    subtitle: "Help with forms, documents, and next steps",
+    title: "Admission Assistance",
+    subtitle: "Support with applications, documents, and next steps.",
   },
 ] as const;
 
@@ -59,7 +85,9 @@ export const SCHOLARSHIP_CATEGORIES: readonly ScholarshipCategoryCard[] = [
   {
     id: "merit",
     accent: "blue",
-    title: "Merit scholarship",
+    title: "Merit Scholarship",
+    tag: "Academic Excellence",
+    imageSrc: "/images/scholarship/scholarship-type-merit.webp",
     description:
       "Designed for students with strong academic records and consistent performance in previous qualifying exams.",
     ctaLabel: "Learn more",
@@ -67,7 +95,9 @@ export const SCHOLARSHIP_CATEGORIES: readonly ScholarshipCategoryCard[] = [
   {
     id: "need-based",
     accent: "red",
-    title: "Need-based scholarship",
+    title: "Need-based Scholarship",
+    tag: "Financial Support",
+    imageSrc: "/images/scholarship/scholarship-type-need-based.webp",
     description:
       "Financial support options evaluated for students who require tuition assistance based on family income.",
     ctaLabel: "Learn more",
@@ -75,7 +105,9 @@ export const SCHOLARSHIP_CATEGORIES: readonly ScholarshipCategoryCard[] = [
   {
     id: "early-application",
     accent: "amber",
-    title: "Early application",
+    title: "Early Application",
+    tag: "Apply Early & Benefit",
+    imageSrc: "/images/scholarship/scholarship-type-early-application.webp",
     description:
       "Fee concession opportunities available when you complete your eligibility check and apply in an early intake round.",
     ctaLabel: "Learn more",
@@ -83,7 +115,9 @@ export const SCHOLARSHIP_CATEGORIES: readonly ScholarshipCategoryCard[] = [
   {
     id: "special-category",
     accent: "green",
-    title: "Special category",
+    title: "Special Category",
+    tag: "Inclusive Opportunities",
+    imageSrc: "/images/scholarship/scholarship-type-special-category.webp",
     description:
       "Dedicated provisions across participating universities for eligible special, defence, sports, or community categories.",
     ctaLabel: "Learn more",
@@ -91,50 +125,98 @@ export const SCHOLARSHIP_CATEGORIES: readonly ScholarshipCategoryCard[] = [
 ];
 
 export const SCHOLARSHIP_PROCESS_HEADER = {
-  title: "How the scholarship process works",
-  subtitle: "Five simple steps from your query to your scholarship.",
+  pill: "STEP BY STEP PROCESS",
+  titleLine1: "How the Scholarship",
+  titleHighlight: "Process Works",
+  subtitle:
+    "From your first enquiry to a confirmed scholarship — here's how it works, in 5 simple steps.",
+  ctaLabel: "Check My Scholarship Eligibility",
+  doodleSrc: "/images/scholarship/scholarship-step-cap-doodle.webp",
 } as const;
 
 export const SCHOLARSHIP_PROCESS_STEPS: readonly ScholarshipProcessStep[] = [
   {
     number: "01",
-    title: "Fill the form",
-    description: "Share your contact details and basic academic background in under two minutes.",
+    title: "Fill the Form",
+    description: "Share your contact details and academic background.",
+    imageSrc: "/images/scholarship/scholarship-step-form.webp",
   },
   {
     number: "02",
-    title: "Counsellor call",
-    description: "An admission advisor calls you to understand your preferred course and goals.",
+    title: "Counsellor Call",
+    description:
+      "An admission advisor connects with you to understand your goals and preferences.",
+    imageSrc: "/images/scholarship/scholarship-step-call.webp",
   },
   {
     number: "03",
-    title: "Eligibility check",
-    description: "Your profile is reviewed against current partner university scholarship criteria.",
+    title: "Eligibility Check",
+    description: "Your profile is reviewed against our partner university scholarship criteria.",
+    imageSrc: "/images/scholarship/scholarship-step-eligibility.webp",
   },
   {
     number: "04",
-    title: "Choose a university",
-    description: "Compare matched programmes, fee structures, and available concession options.",
+    title: "Choose a University",
+    description: "Compare suitable programmes, fee structures, and available concessions.",
+    imageSrc: "/images/scholarship/scholarship-step-university.webp",
   },
   {
     number: "05",
-    title: "Get your scholarship",
-    description: "Submit your verified documents with guidance and lock in your admission offer.",
+    title: "Get Your Scholarship",
+    description:
+      "Submit your verified documents with guidance and receive your admission offer.",
+    imageSrc: "/images/scholarship/scholarship-step-scholarship.webp",
     isFinal: true,
   },
 ];
 
+export type ScholarshipDocumentId =
+  | "id-proof"
+  | "marksheets"
+  | "passport-photo"
+  | "income-certificate"
+  | "category-certificate";
+
+export interface ScholarshipDocumentItem {
+  readonly id: ScholarshipDocumentId;
+  readonly title: string;
+  readonly description: string;
+}
+
 export const SCHOLARSHIP_DOCUMENTS_DATA = {
-  pill: "BEFORE YOU APPLY",
-  title: "Documents you may need",
-  subtitle: "Keep these ready to speed up your application.",
+  pill: "Before You Apply",
+  title: "Documents You May Need",
+  subtitle: "Keep these ready to make your scholarship application faster and smoother.",
+  noteLabel: "Note:",
+  noteText:
+    "The required documents may vary based on the scholarship type and university. Our counsellor will guide you with the exact list.",
   items: [
-    "ID proof (Aadhaar or similar)",
-    "Marksheets of your last qualification",
-    "Passport-size photograph",
-    "Income certificate (for need-based)",
-    "Category certificate (if applicable)",
-  ] as const,
+    {
+      id: "id-proof",
+      title: "ID Proof",
+      description: "Aadhaar or similar government ID.",
+    },
+    {
+      id: "marksheets",
+      title: "Marksheets",
+      description: "Your latest qualification mark sheets.",
+    },
+    {
+      id: "passport-photo",
+      title: "Passport Photo",
+      description: "A recent, clear passport-size photo.",
+    },
+    {
+      id: "income-certificate",
+      title: "Income Certificate",
+      description: "For need-based scholarships.",
+    },
+    {
+      id: "category-certificate",
+      title: "Category Certificate",
+      description: "If applicable (SC / ST / OBC / EWS / others).",
+    },
+  ] as readonly ScholarshipDocumentItem[],
 } as const;
 
 export const SCHOLARSHIP_QUICK_FORM_COPY = {

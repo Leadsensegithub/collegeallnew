@@ -298,16 +298,6 @@ export const HITS_FAQS: readonly FaqRecord[] = [
     sourceUrl: HITS_URL,
     verifiedOn: VERIFIED_ON,
   },
-  {
-    id: "hits-faq-5",
-    universityId: "hindustan-university",
-    category: "Fees",
-    question: "Can I pay the fees semester-wise?",
-    answer:
-      "Yes. Students can pay semester-wise as per the fee structure. A one-time registration fee of ₹1,000 applies during admission.",
-    sourceUrl: HITS_URL,
-    verifiedOn: VERIFIED_ON,
-  },
 ];
 
 export const HITS_DISCREPANCIES: readonly DiscrepancyFlag[] = [];

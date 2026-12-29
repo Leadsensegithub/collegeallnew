@@ -85,12 +85,12 @@ describe("UniversityProfileView programme filters & links", () => {
     expect(faqSection).not.toBeNull();
     const scopedFaq = within(faqSection);
 
-    expect(scopedFaq.getByText("6 Verified Answers")).toBeDefined();
+    expect(scopedFaq.getByText("2 Verified Answers")).toBeDefined();
     const firstFaqBtn = scopedFaq
       .getByText("Is the LIBA Online PGDM AICTE approved and eligible for international pathways?")
       .closest("button");
     const secondFaqBtn = scopedFaq
-      .getByText("Does ₹3,50,000 include GST and registration fee for Online PGDM?")
+      .getByText("Are the 6 LIBA Executive Diplomas taught online or on campus?")
       .closest("button");
     expect(firstFaqBtn?.getAttribute("aria-expanded")).toBe("true");
     expect(secondFaqBtn?.getAttribute("aria-expanded")).toBe("false");

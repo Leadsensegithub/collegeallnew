@@ -2,10 +2,17 @@
 
 .ca-sch-fab-wrap {
   position: fixed;
-  left: 14px;
-  bottom: calc(88px + env(safe-area-inset-bottom));
+  left: 12px;
+  bottom: calc(16px + env(safe-area-inset-bottom));
   z-index: 45;
   animation: caSchFabIn 220ms ease-out;
+}
+
+/* Keep clear of the mobile sticky Apply bar on university detail pages when visible */
+@media (max-width: 768px) {
+  body:has(.m-bottom-bar:not(.is-hidden)) .ca-sch-fab-wrap {
+    bottom: calc(94px + env(safe-area-inset-bottom));
+  }
 }
 
 .ca-sch-widget-btn {
@@ -209,8 +216,8 @@
 
 @media (min-width: 768px) and (max-width: 1023px) {
   .ca-sch-fab-wrap {
-    left: 18px;
-    bottom: calc(92px + env(safe-area-inset-bottom));
+    left: 16px;
+    bottom: calc(20px + env(safe-area-inset-bottom));
   }
 }
 

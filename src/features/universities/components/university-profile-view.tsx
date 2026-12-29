@@ -13,6 +13,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 
 import { UniversityViewTracker } from "@/components/analytics/view-trackers";
+import { VideoPlayerSkeleton } from "@/components/ui/skeletons";
 import { ApplyEnquiryDialog } from "@/features/home/components/apply-enquiry-dialog";
 import { getUniversityMedia } from "@/lib/university-media";
 
@@ -166,11 +167,11 @@ export function UniversityProfileView({ bundle }: UniversityProfileViewProps) {
                     <div className="flex shrink-0 items-center justify-center sm:pt-1">
                       <UniversityLogo
                         src={resolvedLogo}
+                        universitySlug={university.slug}
                         name={university.name}
                         shortName={university.shortName}
-                        variant="square-tile"
-                        className="size-20 sm:size-24"
-                        fallbackClassName="size-20 text-lg sm:size-24"
+                        variant="hero"
+                        priority
                       />
                     </div>
 
@@ -311,7 +312,7 @@ export function UniversityProfileView({ bundle }: UniversityProfileViewProps) {
             </>
           ) : null}
 
-          <Suspense key="desktop-video-slot" fallback={null}>
+          <Suspense key="desktop-video-slot" fallback={<VideoPlayerSkeleton />}>
             <UniversityVideoSection university={university} profile={profile} />
           </Suspense>
 
@@ -345,7 +346,7 @@ export function UniversityProfileView({ bundle }: UniversityProfileViewProps) {
       <UniversityProfileMobile
         bundle={bundle}
         videoSlot={
-          <Suspense key="m-video-slot" fallback={null}>
+          <Suspense key="m-video-slot" fallback={<VideoPlayerSkeleton />}>
             <UniversityVideoSection
               university={university}
               profile={profile}

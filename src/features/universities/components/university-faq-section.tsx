@@ -57,7 +57,7 @@ export function UniversityFaqSection({ faqs }: { faqs: readonly FaqRecord[] }) {
             </h2>
 
             <p className="mt-2 text-sm leading-relaxed text-ink-muted">
-              Verified answers on approvals, fees, learning modes, billing, and admissions.
+              Verified answers on approvals, learning modes, and admissions.
             </p>
 
             <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-border/80 pt-4">

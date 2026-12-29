@@ -183,8 +183,8 @@ function DefaultHeroSlide({ isActive }: { isActive: boolean }) {
             ) : null}
             <img
               src={mobileTeam.fallbackSrc}
-              width={1600}
-              height={573}
+              width={2000}
+              height={716}
               sizes="(max-width: 1023px) 100vw, 55vw"
               alt="CollegeAll admissions counsellors and student guidance team"
               loading="eager"

@@ -481,16 +481,6 @@ export const BDU_FAQS: readonly FaqRecord[] = [
     sourceUrl: BDU_URL,
     verifiedOn: VERIFIED_ON,
   },
-  {
-    id: "bdu-faq-2",
-    universityId: "bharathidasan",
-    category: "Fees & Registration",
-    question: "Is the ₹500 registration fee included in the total programme fee?",
-    answer:
-      "No. The ₹500 registration fee applies separately across all Bharathidasan University programmes and is not included in the Year-wise tuition totals (₹90,800 Online BBA, ₹45,800 Online BA English, ₹91,000 Online MBA, ₹76,000 MA programmes).",
-    sourceUrl: BDU_URL,
-    verifiedOn: VERIFIED_ON,
-  },
 ];
 
 export const BDU_DISCREPANCIES: readonly DiscrepancyFlag[] = [

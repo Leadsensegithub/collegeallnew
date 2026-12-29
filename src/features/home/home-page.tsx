@@ -83,6 +83,7 @@ export function HomePage() {
                 src="/images/home/admission-banner.webp"
                 alt=""
                 fill
+                loading="lazy"
                 sizes="(max-width: 1023px) 100vw, 65vw"
                 className="object-cover object-center"
               />
@@ -130,6 +131,7 @@ export function HomePage() {
                 src="/images/home/admission-banner.webp"
                 alt=""
                 fill
+                loading="lazy"
                 sizes="45vw"
                 className="object-cover object-bottom"
               />

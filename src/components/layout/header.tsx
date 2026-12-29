@@ -44,14 +44,7 @@ export function Header({
       )}
     >
       <div className="container-site flex h-header-mobile items-center gap-2 sm:gap-4 lg:h-header lg:gap-3 xl:gap-8">
-        <Logo priority brand={universityBrand} href={logoHref} className="xl:hidden" size="sm" />
-        <Logo
-          priority
-          brand={universityBrand}
-          href={logoHref}
-          className="hidden xl:inline-flex"
-          size="md"
-        />
+        <Logo priority brand={universityBrand} href={logoHref} size="sm" />
 
         <DesktopNavigation
           items={items}

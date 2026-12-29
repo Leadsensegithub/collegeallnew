@@ -9,6 +9,7 @@ import { cn } from "@/utils/cn";
 import type { GroupedCourseProgramme, GroupedCourseSummary } from "../data/grouped-courses-data";
 import { CourseCounsellorButton, CourseGroupToolbar } from "./course-group-controls";
 import "./course-group-view.css";
+import { OnlineMbaView } from "./online-mba-view";
 
 interface CourseGroupViewProps {
   course: GroupedCourseSummary;
@@ -60,6 +61,10 @@ function renderHeroTitleParts(shortName: string) {
  * sorted server-side by lowest verified total fee ascending.
  */
 export function CourseGroupView({ course }: CourseGroupViewProps) {
+  if (course.slug === "online-mba") {
+    return <OnlineMbaView course={course} />;
+  }
+
   const gridId = `uc-grid-${course.slug}`;
   const logoByUniversityId = new Map(course.universities.map((u) => [u.id, u.logo]));
 

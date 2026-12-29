@@ -12,6 +12,7 @@ import { useScholarshipApplication } from "@/features/scholarships/hooks/use-sch
 import { GENERAL_SCHOLARSHIP_PROGRAMME_CONTEXT } from "@/features/scholarships/programme-context";
 
 import {
+  SCHOLARSHIP_HERO_DATA,
   SCHOLARSHIP_QUICK_FORM_COPY,
   type ScholarshipFaqItem,
 } from "./scholarship-page-data";
@@ -49,6 +50,95 @@ export function ScholarshipProcessScrollButton({
     <button type="button" onClick={handleScroll} className={className}>
       {children}
     </button>
+  );
+}
+
+export function ScholarshipHeroEligibilityCard() {
+  const formRef = useRef<HTMLFormElement>(null);
+  const doneBtnRef = useRef<HTMLButtonElement>(null);
+  const copyTimerRef = useRef<number | null>(null);
+  const [copiedRefId, setCopiedRefId] = useState(false);
+
+  const {
+    values,
+    setters,
+    errors,
+    submitError,
+    isSubmitting,
+    submittedRecord,
+    clearFieldError,
+    submitApplication,
+    resetForm,
+  } = useScholarshipApplication({
+    programme: GENERAL_SCHOLARSHIP_PROGRAMME_CONTEXT,
+    placement: "scholarship_page_hero_form",
+    idPrefix: "sch-hero-",
+    showSuccessToast: false,
+  });
+
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
+    event.preventDefault();
+    await submitApplication(GENERAL_SCHOLARSHIP_PROGRAMME_CONTEXT, "all");
+  }
+
+  async function handleCopyReference() {
+    if (!submittedRecord) return;
+    try {
+      await navigator.clipboard?.writeText(submittedRecord.referenceId);
+      setCopiedRefId(true);
+      if (copyTimerRef.current !== null) {
+        window.clearTimeout(copyTimerRef.current);
+      }
+      copyTimerRef.current = window.setTimeout(() => {
+        setCopiedRefId(false);
+        copyTimerRef.current = null;
+      }, 1500);
+    } catch {
+      // Ignore clipboard permission errors in restricted contexts.
+    }
+  }
+
+  function handleDone() {
+    resetForm();
+    formRef.current?.reset();
+    setCopiedRefId(false);
+  }
+
+  return (
+    <div id="hero-eligibility-form" className="sp-hero-form-card">
+      {submittedRecord ? (
+        <div className="sp-hero-success-wrap">
+          <ScholarshipEligibilitySuccessPanel
+            firstName={values.firstName}
+            submittedRecord={submittedRecord}
+            copiedRefId={copiedRefId}
+            onCopyReference={handleCopyReference}
+            doneBtnRef={doneBtnRef}
+            doneLabel={SCHOLARSHIP_HERO_DATA.formDoneLabel}
+            onDone={handleDone}
+          />
+        </div>
+      ) : (
+        <>
+          <h2 className="sp-hero-form-title">{SCHOLARSHIP_HERO_DATA.formTitle}</h2>
+          <div className="sp-hero-form-body">
+            <ScholarshipEligibilityFormFieldsBody
+              formRef={formRef}
+              idPrefix="sch-hero-"
+              values={values}
+              setters={setters}
+              errors={errors}
+              submitError={submitError}
+              isSubmitting={isSubmitting}
+              clearFieldError={clearFieldError}
+              onSubmit={handleSubmit}
+              submitLabel={SCHOLARSHIP_HERO_DATA.formSubmitLabel}
+              showExperienceChips={false}
+            />
+          </div>
+        </>
+      )}
+    </div>
   );
 }
 
@@ -186,6 +276,27 @@ export function ScholarshipFaqAccordion({ items }: { readonly items: readonly Sc
         );
       })}
     </div>
+  );
+}
+
+export function ScholarshipCategoryCardTrigger({
+  className,
+  accent,
+  children,
+}: {
+  readonly className?: string | undefined;
+  readonly accent: string;
+  readonly children: ReactNode;
+}) {
+  return (
+    <button
+      type="button"
+      data-accent={accent}
+      onClick={openScholarshipEligibilityModal}
+      className={className}
+    >
+      {children}
+    </button>
   );
 }
 

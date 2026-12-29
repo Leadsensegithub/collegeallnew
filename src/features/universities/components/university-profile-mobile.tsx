@@ -219,12 +219,13 @@ export function UniversityProfileMobile({ bundle, videoSlot }: UniversityProfile
           <div className="m-hero-brand-row">
             <UniversityLogo
               src={resolvedLogo}
+              universitySlug={university.slug}
               name={university.name}
               shortName={university.shortName}
-              variant="square-tile"
+              variant="hero"
               priority
               className="m-hero-logo-box"
-              fallbackClassName="m-hero-logo-box text-lg"
+              fallbackClassName="m-hero-logo-box text-base"
             />
             {heroBadge ? <span className="m-hero-badge">{heroBadge}</span> : null}
           </div>
