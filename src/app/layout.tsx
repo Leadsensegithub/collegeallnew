@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 import { Suspense } from "react";
 
 import { GoogleAnalytics } from "@/components/analytics/google-analytics";
@@ -44,6 +45,8 @@ export function generateMetadata(): Metadata {
   };
 }
 
+const GTM_CONTAINER_ID = "GTM-K62JGSBH";
+
 export const viewport: Viewport = {
   themeColor: "#0755d9",
 };
@@ -85,6 +88,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         />
       </head>
       <body className="flex min-h-full flex-col">
+        <noscript>
+          <iframe
+            title="Google Tag Manager"
+            src={`https://www.googletagmanager.com/ns.html?id=${GTM_CONTAINER_ID}`}
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
         <JsonLd data={rootStructuredData} />
         {children}
         <Suspense fallback={null}>
@@ -92,6 +104,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </Suspense>
         <Toaster />
         <GoogleAnalytics />
+        <Script id="google-tag-manager" strategy="afterInteractive">
+          {`(function(w,d,s,l,i){if(w.__gtmInitialized)return;w.__gtmInitialized=true;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_CONTAINER_ID}');`}
+        </Script>
+        <Script
+          id="emovur-whatsapp-widget"
+          src="https://wa-widget.emovur.com/widget.js?v=9&wid=49a851df-aa57-426b-8ee9-618675d2b90b"
+          strategy="afterInteractive"
+          data-widget-id="49a851df-aa57-426b-8ee9-618675d2b90b"
+        />
       </body>
     </html>
   );
