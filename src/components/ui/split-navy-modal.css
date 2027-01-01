@@ -534,10 +534,92 @@ button.cb-sch-btn-primary:focus-visible {
 }
 
 /* ----------------------------------------------------------- Success Screen */
+.cb-sch-modal-overlay.is-success-mode {
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.cb-sch-modal-content.is-success-mode {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  max-height: calc(100dvh - 40px);
+  border-radius: 24px;
+  background-color: #ffffff;
+  box-shadow: 0 24px 60px rgba(10, 26, 82, 0.22);
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.cb-sch-modal-content.is-success-mode[data-state="open"] {
+  animation: cbModalCardIn 180ms ease-out;
+}
+
+.cb-sch-modal-content.is-success-mode[data-state="closed"] {
+  animation: cbModalCardOut 140ms ease-in;
+}
+
+.cb-sch-right-panel.is-success-mode {
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+}
+
+.cb-sch-success-card {
+  position: relative;
+  width: 100%;
+  padding: 40px 24px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.cb-sch-success-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid #e3eafb;
+  background-color: #f4f7fd;
+  color: #33456b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease,
+    border-color 150ms ease;
+}
+
+.cb-sch-success-close::after {
+  content: "";
+  position: absolute;
+  inset: -6px;
+}
+
+.cb-sch-success-close:hover {
+  background-color: #e6eefc;
+  border-color: #cfe0fb;
+  color: #0b1b4d;
+}
+
+.cb-sch-success-close:focus-visible {
+  outline: 3px solid #0b57d0;
+  outline-offset: 2px;
+}
+
 .cb-sch-success-body {
-  padding: 18px 8px 10px;
-  flex: 1 1 auto;
-  min-height: 0;
+  position: relative;
+  z-index: 1;
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -546,61 +628,77 @@ button.cb-sch-btn-primary:focus-visible {
 }
 
 .cb-sch-success-circle {
-  width: 56px;
-  height: 56px;
+  width: 68px;
+  height: 68px;
   border-radius: 999px;
-  background-color: #e6f6ee;
-  color: #0b7f58;
+  background-color: #e6f7ef;
+  color: #0f8a55;
+  box-shadow: 0 0 0 8px #f2fbf6;
   display: inline-flex;
   align-items: center;
   justify-content: center;
 }
 
 .cb-sch-success-circle svg {
-  width: 30px;
-  height: 30px;
+  width: 34px;
+  height: 34px;
 }
 
 .cb-sch-success-title {
-  margin: 14px 0 0;
-  font-size: 19px;
+  margin: 22px 0 0;
+  font-size: 22px;
   font-weight: 800;
-  line-height: 1.25;
+  line-height: 1.22;
+  letter-spacing: -0.4px;
   color: #0b1b4d;
 }
 
 .cb-sch-success-desc {
-  margin: 8px 0 0;
-  font-size: 13px;
-  line-height: 1.55;
-  color: #55657f;
-  max-width: 360px;
-}
-
-.cb-sch-success-chip {
-  margin-top: 14px;
-  display: inline-flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 12px;
-  border-radius: 999px;
-  background-color: #eef5ff;
-  border: 1px solid #cfe0fb;
-  font-size: 11.5px;
-  font-weight: 600;
-  color: #0b1b4d;
-}
-
-.cb-sch-success-ref {
-  color: #0b57d0;
-  font-weight: 700;
+  margin: 10px 0 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #4a5878;
+  max-width: 340px;
 }
 
 .cb-sch-success-footer {
-  margin-top: auto;
-  padding-top: 16px;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  margin-top: 26px;
+}
+
+.cb-sch-success-footer .cb-sch-footer-actions {
+  width: 100%;
+}
+
+.cb-sch-success-footer button.cb-sch-btn-primary {
+  width: 100%;
+  height: 48px;
+  min-height: 48px;
+  font-size: 15px;
+  border-radius: 12px;
+}
+
+.cb-sch-success-wave {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 52px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@media (min-width: 640px) {
+  .cb-sch-success-card {
+    padding: 44px 36px 40px;
+  }
+
+  .cb-sch-success-title {
+    font-size: 24px;
+  }
 }
 
 /* -------------------------------------------------- Desktop Split Layout (lg+) */
@@ -628,6 +726,16 @@ button.cb-sch-btn-primary:focus-visible {
 
   .cb-sch-modal-content[data-state="closed"] {
     animation: cbModalCardOut 140ms ease-in;
+  }
+
+  .cb-sch-modal-content.is-success-mode {
+    width: 100%;
+    max-width: 440px;
+    flex-direction: column;
+  }
+
+  .cb-sch-right-panel.is-success-mode {
+    padding: 0;
   }
 
   .cb-sch-mob-handle,
@@ -925,6 +1033,7 @@ button.cb-sch-btn-primary:focus-visible {
 
   .cb-sch-close-btn,
   .cb-sch-mob-close,
+  .cb-sch-success-close,
   .cb-modal-input,
   button.cb-modal-select,
   button.cb-sch-btn-secondary,

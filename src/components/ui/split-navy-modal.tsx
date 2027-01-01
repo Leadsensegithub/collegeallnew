@@ -28,6 +28,7 @@ interface SplitNavyModalProps {
   mobileChipIcon: ReactNode;
   mobileSubcopy: string;
   hideMobileBanner?: boolean;
+  isSuccess?: boolean;
   singleStep?: boolean;
   rightPanelClassName?: string | undefined;
   children: ReactNode;
@@ -37,6 +38,7 @@ interface SplitNavyModalProps {
  * Shared accessible modal shell (Radix Dialog):
  * - Desktop (`lg+`): 900px centered split card (340px navy panel + white form panel).
  * - Mobile (`< lg`): bottom sheet with 18px handle strip + slim navy banner.
+ * - Success mode: standalone single-column centered white card (no left panel or banner).
  */
 export function SplitNavyModal({
   open,
@@ -53,6 +55,7 @@ export function SplitNavyModal({
   mobileChipIcon,
   mobileSubcopy,
   hideMobileBanner = false,
+  isSuccess = false,
   singleStep = false,
   rightPanelClassName,
   children,
@@ -61,7 +64,9 @@ export function SplitNavyModal({
     <DialogPrimitive.Root open={open} onOpenChange={onOpenChange}>
       {trigger}
       <DialogPrimitive.Portal>
-        <DialogPrimitive.Overlay className="cb-sch-modal-overlay">
+        <DialogPrimitive.Overlay
+          className={cn("cb-sch-modal-overlay", isSuccess && "is-success-mode")}
+        >
           <DialogPrimitive.Content
             aria-describedby={undefined}
             onCloseAutoFocus={
@@ -72,48 +77,52 @@ export function SplitNavyModal({
                   }
                 : undefined
             }
-            className="cb-sch-modal-content"
+            className={cn("cb-sch-modal-content", isSuccess && "is-success-mode")}
           >
-            {/* Desktop Left Navy Panel (lg and up) */}
-            <aside aria-hidden="true" className="cb-sch-left-panel">
-              <span className="cb-sch-deco-circle cb-sch-deco-circle-tr" />
-              <span className="cb-sch-deco-circle cb-sch-deco-circle-bl" />
+            {/* Desktop Left Navy Panel (omitted entirely in success mode) */}
+            {!isSuccess ? (
+              <aside aria-hidden="true" className="cb-sch-left-panel">
+                <span className="cb-sch-deco-circle cb-sch-deco-circle-tr" />
+                <span className="cb-sch-deco-circle cb-sch-deco-circle-bl" />
 
-              <div className="cb-sch-left-inner">
-                <div className="cb-sch-left-chip">
-                  {chipIcon}
-                  <span>{chipLabel}</span>
+                <div className="cb-sch-left-inner">
+                  <div className="cb-sch-left-chip">
+                    {chipIcon}
+                    <span>{chipLabel}</span>
+                  </div>
+
+                  <p className="cb-sch-left-title">{headline}</p>
+
+                  <p className="cb-sch-left-sub">{subcopy}</p>
+
+                  <div className="cb-sch-left-ticks">
+                    {tickItems.map((item) => (
+                      <span key={item} className="cb-sch-tick-chip">
+                        <Check
+                          aria-hidden="true"
+                          size={12}
+                          strokeWidth={2.6}
+                          className="text-[#ffc22a]"
+                        />
+                        <span>{item}</span>
+                      </span>
+                    ))}
+                  </div>
+
+                  <div className="cb-sch-left-art">{desktopIllustration}</div>
                 </div>
+              </aside>
+            ) : null}
 
-                <p className="cb-sch-left-title">{headline}</p>
-
-                <p className="cb-sch-left-sub">{subcopy}</p>
-
-                <div className="cb-sch-left-ticks">
-                  {tickItems.map((item) => (
-                    <span key={item} className="cb-sch-tick-chip">
-                      <Check
-                        aria-hidden="true"
-                        size={12}
-                        strokeWidth={2.6}
-                        className="text-[#ffc22a]"
-                      />
-                      <span>{item}</span>
-                    </span>
-                  ))}
-                </div>
-
-                <div className="cb-sch-left-art">{desktopIllustration}</div>
+            {/* Mobile Top Handle Strip (omitted in success mode) */}
+            {!isSuccess ? (
+              <div aria-hidden="true" className="cb-sch-mob-handle">
+                <span className="cb-sch-mob-handle-pill" />
               </div>
-            </aside>
+            ) : null}
 
-            {/* Mobile Top Handle Strip (below lg) */}
-            <div aria-hidden="true" className="cb-sch-mob-handle">
-              <span className="cb-sch-mob-handle-pill" />
-            </div>
-
-            {/* Mobile Slim Navy Banner (below lg) */}
-            {!hideMobileBanner ? (
+            {/* Mobile Slim Navy Banner (below lg, omitted in success mode) */}
+            {!isSuccess && !hideMobileBanner ? (
               <div className="cb-sch-mob-banner">
                 {mobileBadgeIcon}
 
@@ -132,11 +141,12 @@ export function SplitNavyModal({
               </div>
             ) : null}
 
-            {/* White Form / Confirmation Right Panel */}
+            {/* White Form / Confirmation Panel */}
             <div
               className={cn(
                 "cb-sch-right-panel",
                 singleStep && "is-single-step",
+                isSuccess && "is-success-mode",
                 rightPanelClassName,
               )}
             >
@@ -217,21 +227,41 @@ export function SplitNavyModalSuccess({
   action,
 }: SplitNavyModalSuccessProps) {
   return (
-    <>
+    <div className="cb-sch-success-card">
+      <DialogPrimitive.Close aria-label="Close modal" className="cb-sch-success-close">
+        <X aria-hidden="true" size={16} strokeWidth={2.2} />
+      </DialogPrimitive.Close>
+
       <div className="cb-sch-success-body" role="status" aria-live="polite">
         <DialogPrimitive.Title className="sr-only">{srTitle}</DialogPrimitive.Title>
         <span className="cb-sch-success-circle" aria-hidden="true">
-          <CheckCircle2 strokeWidth={2} />
+          <CheckCircle2 strokeWidth={2.1} />
         </span>
         <h2 className="cb-sch-success-title">{heading}</h2>
         <p className="cb-sch-success-desc">{description}</p>
         {chip}
       </div>
 
-      <div className="cb-sch-modal-footer cb-sch-success-footer">
+      <div className="cb-sch-success-footer">
         <div className="cb-sch-footer-actions">{action}</div>
       </div>
-    </>
+
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 440 72"
+        preserveAspectRatio="none"
+        className="cb-sch-success-wave"
+      >
+        <path
+          d="M0 34 C95 8, 195 58, 310 30 C372 16, 412 20, 440 28 V72 H0 Z"
+          fill="#edf4ff"
+        />
+        <path
+          d="M0 48 C110 24, 215 66, 335 42 C384 32, 418 36, 440 42 V72 H0 Z"
+          fill="#dfeaff"
+        />
+      </svg>
+    </div>
   );
 }
 

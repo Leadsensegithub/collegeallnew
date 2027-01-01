@@ -636,22 +636,34 @@
 
 /* ----------------------------------------------------- 4c) CEO NOTE */
 .about-page .ab-ceo-card {
-  border-radius: 30px;
-  border: 1.5px solid #e3eafb;
+  border-radius: 24px;
+  border: 1px solid #dce6f5;
   background-color: #ffffff;
-  box-shadow: 0 14px 30px rgba(10, 26, 82, 0.06);
-  padding: 18px;
+  box-shadow: 0 12px 32px rgba(20, 43, 85, 0.05);
+  padding: 20px;
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 24px;
+}
+
+.about-page .ab-ceo-profile {
+  border-radius: 20px;
+  border: 1px solid #e4ecf8;
+  background-color: #f3f7fd;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex-shrink: 0;
 }
 
 .about-page .ab-ceo-photo-wrap {
   width: 100%;
-  height: 300px;
-  border-radius: 28px;
+  aspect-ratio: 4 / 5;
+  max-height: 360px;
+  border-radius: 16px;
   overflow: hidden;
-  box-shadow: 0 16px 34px rgba(10, 26, 82, 0.14);
+  background-color: #e6eef9;
   flex-shrink: 0;
 }
 
@@ -663,75 +675,137 @@
   display: block;
 }
 
+.about-page .ab-ceo-profile-meta {
+  padding: 2px 4px 2px;
+  text-align: center;
+}
+
+.about-page .ab-ceo-profile-name {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #142b55;
+}
+
+.about-page .ab-ceo-profile-role {
+  margin: 3px 0 0;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.45;
+  color: #526482;
+}
+
 .about-page .ab-ceo-copy {
   min-width: 0;
 }
 
+.about-page .ab-ceo-eyebrow {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #2563eb;
+}
+
 .about-page .ab-ceo-title {
-  margin: 10px 0 0;
+  margin: 8px 0 0;
   font-size: 26px;
-  font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -0.5px;
-  color: #0b1b4d;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: #142b55;
 }
 
-.about-page .ab-ceo-quote-box {
-  position: relative;
-  margin-top: 28px;
-  border-radius: 22px;
-  background-color: #f3f7ff;
-  border: 1.5px solid #e3eafb;
-  padding: 18px;
+.about-page .ab-ceo-divider {
+  margin-top: 16px;
+  height: 1px;
+  width: 100%;
+  background-color: #e3ebf6;
 }
 
-.about-page .ab-ceo-quote-badge {
-  position: absolute;
-  top: -18px;
-  right: 20px;
-  width: 44px;
-  height: 44px;
-  border-radius: 14px;
-  background-color: #ffc22a;
-  color: #0b1b4d;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 8px 18px rgba(255, 194, 42, 0.35);
-}
-
-.about-page .ab-ceo-quote-icon {
-  width: 22px;
-  height: 22px;
-  color: #0b1b4d;
+.about-page .ab-ceo-body {
+  margin-top: 20px;
 }
 
 .about-page .ab-ceo-message {
   margin: 0;
-  font-size: 15px;
-  line-height: 1.75;
-  color: #2c3a5e;
+  font-size: 15.5px;
+  line-height: 1.72;
+  color: #3a4c6a;
+}
+
+.about-page .ab-ceo-message + .ab-ceo-message {
+  margin-top: 14px;
+}
+
+.about-page .ab-ceo-highlight {
+  margin-top: 22px;
+  border-radius: 14px;
+  border: 1px solid #d9e6fa;
+  background-color: #f1f6fe;
+  padding: 15px 18px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.about-page .ab-ceo-highlight-icon-wrap {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background-color: #e1ecfc;
+  color: #1d4ed8;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.about-page .ab-ceo-highlight-icon {
+  width: 17px;
+  height: 17px;
+}
+
+.about-page .ab-ceo-highlight-text {
+  margin: 0;
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.55;
+  color: #142b55;
 }
 
 .about-page .ab-ceo-sig {
-  margin-top: 22px;
-  border-left: 3px solid #fbbf1d;
+  margin-top: 24px;
+  border-left: 3px solid #2563eb;
   padding-left: 16px;
+}
+
+.about-page .ab-ceo-signoff {
+  margin: 0 0 4px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #5b6d8a;
 }
 
 .about-page .ab-ceo-name {
   margin: 0;
-  font-size: 20px;
-  font-weight: 800;
-  line-height: 1.25;
-  color: #0b1b4d;
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #142b55;
 }
 
 .about-page .ab-ceo-role {
-  margin: 3px 0 0;
-  font-size: 14.5px;
-  line-height: 1.4;
-  color: #55657f;
+  margin: 2px 0 0;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.45;
+  color: #526482;
 }
 
 .about-page .ab-ceo-linkedin {
@@ -739,9 +813,9 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 14px;
-  font-weight: 700;
-  color: #0b57d0;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #1d4ed8;
   text-decoration: none;
   transition: opacity 200ms ease;
 }
@@ -753,8 +827,8 @@
 }
 
 .about-page .ab-ceo-linkedin-icon {
-  width: 16px;
-  height: 16px;
+  width: 15px;
+  height: 15px;
   flex-shrink: 0;
 }
 
@@ -903,6 +977,26 @@
   .about-page .ab-values-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
+  }
+
+  .about-page .ab-ceo-card {
+    padding: 28px;
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  .about-page .ab-ceo-photo-wrap {
+    max-height: none;
+  }
+
+  .about-page .ab-ceo-title {
+    font-size: 29px;
+  }
+
+  .about-page .ab-ceo-message {
+    font-size: 16px;
   }
 
   .about-page .ab-closing-actions {
@@ -1210,28 +1304,46 @@
 
   /* 4c) CEO Note */
   .about-page .ab-ceo-card {
-    padding: 34px 40px;
+    padding: 40px 44px;
     display: grid;
-    grid-template-columns: 340px minmax(0, 1fr);
+    grid-template-columns: 316px minmax(0, 1fr);
     gap: 48px;
-    align-items: center;
+    align-items: start;
+  }
+
+  .about-page .ab-ceo-profile {
+    padding: 18px;
+    gap: 16px;
   }
 
   .about-page .ab-ceo-photo-wrap {
-    width: 340px;
-    height: 360px;
+    width: 100%;
+    max-height: none;
   }
 
   .about-page .ab-ceo-title {
-    font-size: 36px;
+    font-size: 32px;
   }
 
-  .about-page .ab-ceo-quote-box {
-    padding: 26px 28px;
+  .about-page .ab-ceo-body {
+    margin-top: 22px;
   }
 
   .about-page .ab-ceo-message {
-    font-size: 17px;
+    font-size: 16.5px;
+  }
+
+  .about-page .ab-ceo-message + .ab-ceo-message {
+    margin-top: 16px;
+  }
+
+  .about-page .ab-ceo-highlight {
+    margin-top: 24px;
+    padding: 16px 20px;
+  }
+
+  .about-page .ab-ceo-highlight-text {
+    font-size: 16px;
   }
 
   /* 5) What We Stand For */

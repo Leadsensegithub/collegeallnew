@@ -7,7 +7,6 @@ import {
   Heart,
   Layers,
   Phone,
-  Quote,
   Search,
   ShieldCheck,
   Target,
@@ -37,12 +36,20 @@ const ABOUT_STATS: readonly { readonly label: string; readonly value: string }[]
 const CEO: {
   readonly name: string;
   readonly title: string;
-  readonly message: string;
+  readonly signOff: string;
+  readonly message: readonly string[];
+  readonly closingLine: string;
   readonly linkedin: string;
 } = {
   name: "John Keats",
-  title: "Founder and CEO, CollegeAll",
-  message: "",
+  title: "Founder & CEO, CollegeAll",
+  signOff: "Warm regards,",
+  message: [
+    "At CollegeAll, we believe every student deserves the opportunity to build a brighter future through the right education.",
+    "Choosing a university or course is one of the most important decisions in a student's life. Our vision is to make that journey simpler by bringing reliable university information, course details, scholarship opportunities and expert guidance together in one place.",
+    "We are committed to helping students and parents make informed decisions with greater clarity and confidence. Every student's ambition matters, and we want to be a trusted companion throughout their educational journey.",
+  ],
+  closingLine: "Your dreams deserve the right direction. We are here to help you find it.",
   linkedin: "",
 };
 
@@ -118,7 +125,9 @@ const VALUES = [
 export function AboutUsPage() {
   const visibleStats = ABOUT_STATS.filter((stat) => stat.value.trim().length > 0);
   const showNumbersSection = visibleStats.length >= 4;
-  const ceoMessage = CEO.message.trim();
+  const ceoParagraphs = CEO.message.map((p) => p.trim()).filter((p) => p.length > 0);
+  const ceoClosingLine = CEO.closingLine.trim();
+  const hasCeoMessage = ceoParagraphs.length > 0 || ceoClosingLine.length > 0;
   const ceoLinkedin = CEO.linkedin.trim();
 
   return (
@@ -388,39 +397,20 @@ export function AboutUsPage() {
         <section aria-labelledby="about-ceo-heading" className="ab-section">
           <div className="ab-container">
             <div className="ab-ceo-card">
-              <div className="ab-ceo-photo-wrap">
-                <Image
-                  src="/images/about/about-ceo.webp"
-                  alt="John Keats, Founder and CEO of CollegeAll"
-                  width={1122}
-                  height={1402}
-                  unoptimized
-                  className="ab-ceo-photo"
-                />
-              </div>
-
-              <div className="ab-ceo-copy">
-                <p className="ab-story-eyebrow">
-                  <span>FROM OUR CEO</span>
-                  <span aria-hidden="true" className="ab-eyebrow-short-line" />
-                </p>
-
-                <h2 id="about-ceo-heading" className="ab-ceo-title">
-                  A note from our CEO
-                </h2>
-
-                {ceoMessage.length > 0 ? (
-                  <div className="ab-ceo-quote-box">
-                    <span aria-hidden="true" className="ab-ceo-quote-badge">
-                      <Quote className="ab-ceo-quote-icon" strokeWidth={2.2} />
-                    </span>
-                    <p className="ab-ceo-message">{ceoMessage}</p>
-                  </div>
-                ) : null}
-
-                <div className="ab-ceo-sig">
-                  <p className="ab-ceo-name">{CEO.name}</p>
-                  <p className="ab-ceo-role">{CEO.title}</p>
+              <div className="ab-ceo-profile">
+                <div className="ab-ceo-photo-wrap">
+                  <Image
+                    src="/images/about/about-ceo.webp"
+                    alt="John Keats, Founder and CEO of CollegeAll"
+                    width={1122}
+                    height={1402}
+                    unoptimized
+                    className="ab-ceo-photo"
+                  />
+                </div>
+                <div className="ab-ceo-profile-meta">
+                  <p className="ab-ceo-profile-name">{CEO.name}</p>
+                  <p className="ab-ceo-profile-role">{CEO.title}</p>
                   {ceoLinkedin.length > 0 ? (
                     <a
                       href={ceoLinkedin}
@@ -432,6 +422,41 @@ export function AboutUsPage() {
                       <span>LinkedIn</span>
                     </a>
                   ) : null}
+                </div>
+              </div>
+
+              <div className="ab-ceo-copy">
+                <p className="ab-ceo-eyebrow">FROM OUR CEO</p>
+
+                <h2 id="about-ceo-heading" className="ab-ceo-title">
+                  A note from our CEO
+                </h2>
+
+                <div aria-hidden="true" className="ab-ceo-divider" />
+
+                {hasCeoMessage ? (
+                  <div className="ab-ceo-body">
+                    {ceoParagraphs.map((paragraph) => (
+                      <p key={paragraph} className="ab-ceo-message">
+                        {paragraph}
+                      </p>
+                    ))}
+                  </div>
+                ) : null}
+
+                {ceoClosingLine.length > 0 ? (
+                  <div className="ab-ceo-highlight">
+                    <span aria-hidden="true" className="ab-ceo-highlight-icon-wrap">
+                      <GraduationCap className="ab-ceo-highlight-icon" strokeWidth={2} />
+                    </span>
+                    <p className="ab-ceo-highlight-text">{ceoClosingLine}</p>
+                  </div>
+                ) : null}
+
+                <div className="ab-ceo-sig">
+                  {CEO.signOff ? <p className="ab-ceo-signoff">{CEO.signOff}</p> : null}
+                  <p className="ab-ceo-name">{CEO.name}</p>
+                  <p className="ab-ceo-role">{CEO.title}</p>
                 </div>
               </div>
             </div>

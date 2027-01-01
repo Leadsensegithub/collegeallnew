@@ -3,7 +3,6 @@
 import { AlertCircle, ArrowRight, GraduationCap, Headset, Loader2 } from "lucide-react";
 import { Dialog as DialogPrimitive } from "radix-ui";
 import { useRef, useState, type FormEvent, type ReactNode } from "react";
-import { toast } from "sonner";
 
 import { Button, type ButtonProps } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -105,7 +104,20 @@ export function ApplyEnquiryDialog({
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submittedState, setSubmittedState] = useState<ConfirmedEnquiryState | null>(null);
+  const [prevOpen, setPrevOpen] = useState(open);
   const submittingLockRef = useRef(false);
+
+  // Reset form/success state only when opening (false -> true) so the original form
+  // and split panel never re-mount during the success modal's closing transition.
+  if (open !== prevOpen) {
+    setPrevOpen(open);
+    if (open) {
+      setErrors({});
+      setSubmitError(null);
+      setIsSubmitting(false);
+      setSubmittedState(null);
+    }
+  }
 
   const isApply = variant === "apply";
   const resolvedShortProgram = programShortName?.trim() || defaultCourse.trim() || "Programme";
@@ -128,18 +140,26 @@ export function ApplyEnquiryDialog({
   }
 
   function handleOpenChange(nextOpen: boolean) {
+    if (nextOpen) {
+      submittingLockRef.current = false;
+      setErrors({});
+      setSubmitError(null);
+      setIsSubmitting(false);
+      setSubmittedState(null);
+    }
     if (openProp === undefined) {
       setInternalOpen(nextOpen);
     }
     onOpenChangeProp?.(nextOpen);
-    if (!nextOpen) {
-      setErrors({});
-      setSubmitError(null);
-      setIsSubmitting(false);
-      submittingLockRef.current = false;
-      setSubmittedState(null);
-    }
   }
+
+  const dialogState: "form" | "success" | "closed" = !open
+    ? "closed"
+    : submittedState
+      ? "success"
+      : "form";
+  const showSuccessView =
+    dialogState === "success" || (dialogState === "closed" && submittedState !== null);
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -261,14 +281,6 @@ export function ApplyEnquiryDialog({
         course_id: resolvedCourseId,
         placement,
       });
-
-      toast.success(
-        isCourseApplication
-          ? "Course application submitted! Our admission counsellor will reach out shortly."
-          : isUniversityApplication
-            ? "University application submitted! Our admission counsellor will reach out shortly."
-            : "Enquiry submitted! Our counsellor will call you back shortly.",
-      );
     } catch (error) {
       const fallbackMsg =
         "Unable to submit your request right now. Please check your details and try again.";
@@ -331,13 +343,6 @@ export function ApplyEnquiryDialog({
       : "Share your details and our counsellor will guide you through your admission."
     : "Share your details and we will get back to you with personalised admission guidance.";
 
-  const confirmedTarget =
-    submittedState?.courseName ||
-    submittedState?.universityName ||
-    defaultCourse ||
-    defaultUniversity ||
-    "your preferred programme";
-
   return (
     <SplitNavyModal
       open={open}
@@ -362,22 +367,16 @@ export function ApplyEnquiryDialog({
       mobileBadgeIcon={isApply ? <ApplicationMobileBadgeIcon /> : <CounsellorMobileBadgeIcon />}
       mobileChipIcon={<ScholarshipSparkleIcon size={10} />}
       mobileSubcopy={isApply ? "Quick form · Counsellor support" : "Free guidance · No obligation"}
-      hideMobileBanner={submittedState !== null}
+      hideMobileBanner={showSuccessView}
+      isSuccess={showSuccessView}
       singleStep
       rightPanelClassName={isApply ? "is-apply-variant" : undefined}
     >
-      {submittedState ? (
+      {showSuccessView ? (
         <SplitNavyModalSuccess
           srTitle={headerTitle}
           heading="Enquiry Submitted"
-          description={`Thank you for reaching out to CollegeAll. An admission counsellor will connect with you regarding ${confirmedTarget}.`}
-          chip={
-            submittedState.leadId ? (
-              <p className="mt-2 font-mono text-xs font-semibold text-primary">
-                Reference ID: {submittedState.leadId}
-              </p>
-            ) : undefined
-          }
+          description="Thank you for reaching out to CollegeAll. Our admission counsellor will connect with you shortly."
           action={
             <button
               type="button"

@@ -46,6 +46,7 @@ export function generateMetadata(): Metadata {
 }
 
 const GTM_CONTAINER_ID = "GTM-K62JGSBH";
+const GTM_SECONDARY_CONTAINER_ID = "GTM-WCPND7HZ";
 
 export const viewport: Viewport = {
   themeColor: "#0755d9",
@@ -106,6 +107,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <GoogleAnalytics />
         <Script id="google-tag-manager" strategy="afterInteractive">
           {`(function(w,d,s,l,i){if(w.__gtmInitialized)return;w.__gtmInitialized=true;w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_CONTAINER_ID}');`}
+        </Script>
+        <Script
+          id="gtm-wcpnd7hz-src"
+          src={`https://www.googletagmanager.com/gtm.js?id=${GTM_SECONDARY_CONTAINER_ID}`}
+          strategy="afterInteractive"
+        />
+        <Script id="gtm-wcpnd7hz-init" strategy="afterInteractive">
+          {`(function(w){w.dataLayer=w.dataLayer||[];if(typeof w.gtag!=='function'){w.gtag=function(){w.dataLayer.push(arguments);};}if(!w.__gtmWcpnd7hzInitialized){w.__gtmWcpnd7hzInitialized=true;if(!w.__gaInitialized){w.gtag('js',new Date());}}})(window);`}
         </Script>
         <Script
           id="emovur-whatsapp-widget"

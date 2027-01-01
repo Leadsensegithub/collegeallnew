@@ -56,7 +56,27 @@ describe("ApplyEnquiryDialog production API integration", () => {
     });
 
     expect(fetchMock).toHaveBeenCalledTimes(1);
-    expect(within(dialog).getByText("Reference ID: 1179231")).toBeDefined();
+    expect(dialog.classList.contains("is-success-mode")).toBe(true);
+    expect(dialog.querySelector(".cb-sch-left-panel")).toBeNull();
+    expect(within(dialog).getByRole("button", { name: "Close modal" })).toBeDefined();
+    expect(within(dialog).getByText("Thank you for reaching out to CollegeAll. Our admission counsellor will connect with you shortly.")).toBeDefined();
+    expect(within(dialog).queryByText(/Reference ID/i)).toBeNull();
+
+    // Clicking Done transitions directly from success to closed without flickering back to form
+    fireEvent.click(within(dialog).getByRole("button", { name: "Done" }));
+    const closingDialog = screen.queryByRole("dialog");
+    if (closingDialog) {
+      expect(closingDialog.classList.contains("is-success-mode")).toBe(true);
+      expect(closingDialog.querySelector(".cb-sch-left-panel")).toBeNull();
+      expect(within(closingDialog).queryByLabelText(/Full Name/i)).toBeNull();
+    }
+
+    // Reopening resets cleanly back to a fresh form
+    fireEvent.click(screen.getByRole("button", { name: /Talk to a Counsellor/i }));
+    const reopened = await waitFor(() => screen.getByRole("dialog"));
+    expect(reopened.classList.contains("is-success-mode")).toBe(false);
+    expect(within(reopened).getByLabelText(/Full Name/i)).toBeDefined();
+    expect(within(reopened).queryByRole("heading", { name: "Enquiry Submitted" })).toBeNull();
 
     const [url, init] = fetchMock.mock.calls[0]! as [string, RequestInit];
     expect(url).toBe(`${LEAD_API_BASE_URL}/counsellor-enquiry`);
@@ -148,7 +168,27 @@ describe("ApplyEnquiryDialog production API integration", () => {
     await waitFor(() => {
       expect(within(dialog).getByRole("heading", { name: "Enquiry Submitted" })).toBeDefined();
     });
-    expect(within(dialog).getByText("Reference ID: 1179232")).toBeDefined();
+    expect(dialog.classList.contains("is-success-mode")).toBe(true);
+    expect(dialog.querySelector(".cb-sch-left-panel")).toBeNull();
+    expect(within(dialog).getByRole("button", { name: "Close modal" })).toBeDefined();
+    expect(within(dialog).getByText("Thank you for reaching out to CollegeAll. Our admission counsellor will connect with you shortly.")).toBeDefined();
+    expect(within(dialog).queryByText(/Reference ID/i)).toBeNull();
+
+    // Clicking Done transitions directly from success to closed without flickering back to form
+    fireEvent.click(within(dialog).getByRole("button", { name: "Done" }));
+    const closingDialog = screen.queryByRole("dialog");
+    if (closingDialog) {
+      expect(closingDialog.classList.contains("is-success-mode")).toBe(true);
+      expect(closingDialog.querySelector(".cb-sch-left-panel")).toBeNull();
+      expect(within(closingDialog).queryByLabelText(/Full Name/i)).toBeNull();
+    }
+
+    // Reopening resets cleanly back to a fresh form
+    fireEvent.click(screen.getByRole("button", { name: /Apply Now/i }));
+    const reopened = await waitFor(() => screen.getByRole("dialog"));
+    expect(reopened.classList.contains("is-success-mode")).toBe(false);
+    expect(within(reopened).getByLabelText(/Full Name/i)).toBeDefined();
+    expect(within(reopened).queryByRole("heading", { name: "Enquiry Submitted" })).toBeNull();
 
     const [secondUrl, secondInit] = fetchMock.mock.calls[1]! as [string, RequestInit];
     expect(secondUrl).toBe(`${LEAD_API_BASE_URL}/course-application`);
